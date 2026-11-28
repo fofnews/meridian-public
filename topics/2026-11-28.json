@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Explosion School",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "explosion",
+      "school",
+      "kills",
+      "eastern",
+      "afghanistan",
+      "wounds"
+    ]
+  },
+  {
     "label": "Argentina Bid",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "explosion",
       "afghanistan",
       "injured"
-    ]
-  },
-  {
-    "label": "Military Repelled",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "military",
-      "repelled",
-      "drones",
-      "airbase",
-      "month",
-      "reuters"
     ]
   }
 ]
