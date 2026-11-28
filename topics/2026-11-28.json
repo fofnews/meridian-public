@@ -1,5 +1,18 @@
 [
   {
+    "label": "Iowa Lead",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "iowa",
+      "lead",
+      "detonation",
+      "epa",
+      "drinking",
+      "water"
+    ]
+  },
+  {
     "label": "Thanksgiving Day",
     "count": 5,
     "sources": 5,
@@ -10,19 +23,6 @@
       "day",
       "postponed",
       "2026"
-    ]
-  },
-  {
-    "label": "Iowa Lead",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "iowa",
-      "lead",
-      "detonation",
-      "epa",
-      "drinking",
-      "water"
     ]
   },
   {
