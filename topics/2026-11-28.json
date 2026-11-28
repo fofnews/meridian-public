@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "United Fidelity",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "bank",
+      "united",
+      "fidelity",
+      "failure",
+      "years",
+      "shut"
+    ]
+  },
+  {
     "label": "Argentina Bid",
     "count": 4,
     "sources": 4,
@@ -49,19 +62,6 @@
       "epa",
       "drinking",
       "water"
-    ]
-  },
-  {
-    "label": "United Fidelity",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "bank",
-      "united",
-      "fidelity",
-      "shut",
-      "failure",
-      "years"
     ]
   },
   {
