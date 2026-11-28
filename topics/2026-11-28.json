@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Bronson Reed",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "dies",
+      "bronson",
+      "reed",
+      "wwe",
+      "aged",
+      "medical"
+    ]
+  },
+  {
     "label": "Students Killed",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "lakers",
       "spurs",
       "exchange"
-    ]
-  },
-  {
-    "label": "Bronson Reed",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "dies",
-      "bronson",
-      "reed",
-      "aged",
-      "wwe",
-      "australian"
     ]
   }
 ]
