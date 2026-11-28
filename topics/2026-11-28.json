@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Los Angeles",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "earthquake",
+      "los",
+      "angeles",
+      "magnitude",
+      "large",
+      "rocks"
+    ]
+  },
+  {
     "label": "United Fidelity",
     "count": 4,
     "sources": 4,
@@ -65,16 +78,16 @@
     ]
   },
   {
-    "label": "Los Angeles",
+    "label": "Thanksgiving Parade",
     "count": 4,
-    "sources": 4,
+    "sources": 3,
     "keywords": [
-      "earthquake",
-      "los",
-      "angeles",
-      "magnitude",
-      "large",
-      "rocks"
+      "thanksgiving",
+      "parade",
+      "macy",
+      "delay",
+      "newsmax",
+      "day"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "wwe",
       "aged",
       "medical"
-    ]
-  },
-  {
-    "label": "Students Killed",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "students",
-      "killed",
-      "school",
-      "explosion",
-      "afghanistan",
-      "injured"
     ]
   }
 ]
