@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Los Angeles",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "earthquake",
+      "los",
+      "angeles",
+      "magnitude",
+      "large",
+      "rocks"
+    ]
+  },
+  {
     "label": "Bronson Reed",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "airbase",
       "month",
       "reuters"
-    ]
-  },
-  {
-    "label": "Explosion School",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "explosion",
-      "school",
-      "kills",
-      "eastern",
-      "afghanistan",
-      "wounds"
     ]
   }
 ]
