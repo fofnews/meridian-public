@@ -1614,5 +1614,48 @@
     "categories": [],
     "collectRun": "2026-11-29T11:15:00.000Z",
     "collectedAt": "2026-11-29T11:15:03.112Z"
+  },
+  {
+    "title": "More than 150,000 civil servants still chasing pensions a year after admin switch",
+    "description": "Adele Dolby, from Bradford, is among thousands still waiting to receive their civil service pension.",
+    "link": "https://www.bbc.co.uk/news/articles/cvlyj6ljk4y2o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sun, 29 Nov 2026 07:16:34 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-11-29T11:30:00.000Z",
+    "collectedAt": "2026-11-29T11:30:01.689Z"
+  },
+  {
+    "title": "GOP, Trump on course to clash over chip export controls",
+    "description": "President Trump’s extraordinary alliance with Nvidia CEO Jensen Huang is setting the stage for a lame-duck clash between Republicans in the Capitol and the White House over China policy, executive trade authority, and the global battle for AI dominance. Huang was reinstated as Nvidia’s CEO last week after Trump intervened on his behalf. But the…",
+    "link": "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/",
+    "pubDate": "\n\t\tSun, 29 Nov 2026 11:00:00 +0000\t\t",
+    "source": "The Hill",
+    "categories": [
+      "house",
+      "news"
+    ],
+    "collectRun": "2026-11-29T11:30:00.000Z",
+    "collectedAt": "2026-11-29T11:30:01.689Z"
+  },
+  {
+    "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+    "description": "Spain's election could end Pedro Sánchez's eight years of Socialist rule as polls show the People's Party and Vox nearing the 176-seat majority mark.",
+    "link": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+    "pubDate": "Sun, 29 Nov 2026 06:11:54 -0500",
+    "source": "Fox News",
+    "categories": [
+      "138bb48d-e74a-58b1-81ac-ff34bc6cc71e",
+      "fnc",
+      "fox news",
+      "fox-news/world/world-regions/spain",
+      "fox-news/politics/elections",
+      "fox-news/topic/the-european-union",
+      "fox-news/us/immigration",
+      "fox-news/world",
+      "article"
+    ],
+    "collectRun": "2026-11-29T11:30:00.000Z",
+    "collectedAt": "2026-11-29T11:30:01.689Z"
   }
 ]
