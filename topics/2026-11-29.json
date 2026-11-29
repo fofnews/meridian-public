@@ -1,5 +1,18 @@
 [
   {
+    "label": "Unity Government",
+    "count": 9,
+    "sources": 8,
+    "keywords": [
+      "netanyahu",
+      "unity",
+      "eisenkot",
+      "government",
+      "talks",
+      "israel"
+    ]
+  },
+  {
     "label": "Mike Love",
     "count": 7,
     "sources": 7,
@@ -10,19 +23,6 @@
       "boys",
       "dies",
       "founder"
-    ]
-  },
-  {
-    "label": "Unity Government",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "netanyahu",
-      "unity",
-      "government",
-      "eisenkot",
-      "talks",
-      "israel"
     ]
   },
   {
@@ -62,6 +62,32 @@
       "401",
       "ceo",
       "living"
+    ]
+  },
+  {
+    "label": "Swiss Vote",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "swiss",
+      "vote",
+      "easing",
+      "arms",
+      "rules",
+      "neutrality"
+    ]
+  },
+  {
+    "label": "Beach Boys",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "beach",
+      "boys",
+      "mike",
+      "love",
+      "death",
+      "john"
     ]
   }
 ]
