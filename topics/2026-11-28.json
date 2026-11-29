@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Thanksgiving Day",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "macy",
+      "thanksgiving",
+      "parade",
+      "day",
+      "postponed",
+      "100th"
+    ]
+  },
+  {
     "label": "Iowa Lead",
     "count": 5,
     "sources": 5,
@@ -23,19 +36,6 @@
       "epa",
       "drinking",
       "water"
-    ]
-  },
-  {
-    "label": "Thanksgiving Day",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "macy",
-      "thanksgiving",
-      "parade",
-      "day",
-      "postponed",
-      "2026"
     ]
   },
   {
