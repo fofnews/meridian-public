@@ -1,5 +1,18 @@
 [
   {
+    "label": "United Fidelity",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "bank",
+      "united",
+      "fidelity",
+      "biggest",
+      "failure",
+      "years"
+    ]
+  },
+  {
     "label": "Iowa Lead",
     "count": 5,
     "sources": 5,
@@ -10,19 +23,6 @@
       "epa",
       "drinking",
       "water"
-    ]
-  },
-  {
-    "label": "United Fidelity",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "bank",
-      "united",
-      "fidelity",
-      "failure",
-      "biggest",
-      "years"
     ]
   },
   {
