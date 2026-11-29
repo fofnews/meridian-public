@@ -53,15 +53,28 @@
   },
   {
     "label": "Unity Government",
-    "count": 3,
+    "count": 4,
     "sources": 3,
     "keywords": [
       "netanyahu",
       "unity",
       "government",
-      "deal",
       "israel",
+      "deal",
       "eisenkot"
+    ]
+  },
+  {
+    "label": "Los Angeles",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "earthquake",
+      "los",
+      "angeles",
+      "magnitude",
+      "rattles",
+      "newsmax"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "401",
       "ceo",
       "living"
-    ]
-  },
-  {
-    "label": "Swiss Vote",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "swiss",
-      "vote",
-      "easing",
-      "arms",
-      "rules",
-      "neutrality"
     ]
   }
 ]
