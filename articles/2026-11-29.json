@@ -856,5 +856,45 @@
     "categories": [],
     "collectRun": "2026-11-29T09:00:00.000Z",
     "collectedAt": "2026-11-29T09:00:01.158Z"
+  },
+  {
+    "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+    "description": "Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.",
+    "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+    "pubDate": "Sun, 29 Nov 2026 08:49:35 +0000",
+    "source": "NY Times",
+    "categories": [
+      "elections",
+      "popular party (spain)",
+      "spanish socialist workers' party",
+      "vox (spanish political party)",
+      "feijoo, alberto nunez",
+      "sanchez perez-castejon, pedro (1972- )",
+      "spain"
+    ],
+    "collectRun": "2026-11-29T09:15:00.000Z",
+    "collectedAt": "2026-11-29T09:15:02.990Z"
+  },
+  {
+    "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+    "description": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+    "pubDate": "Sun, 29 Nov 2026 09:05:49 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "show types"
+    ],
+    "collectRun": "2026-11-29T09:15:00.000Z",
+    "collectedAt": "2026-11-29T09:15:02.990Z"
+  },
+  {
+    "title": "Israeli leadership rivals begin talks to break election deadlock",
+    "description": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have begun crunch talks after the former proposed a unity government.",
+    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sun, 29 Nov 2026 08:54:45 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-11-29T09:15:00.000Z",
+    "collectedAt": "2026-11-29T09:15:02.990Z"
   }
 ]
