@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Unity Government",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "netanyahu",
+      "unity",
+      "government",
+      "deal",
+      "israel",
+      "eisenkot"
+    ]
+  },
+  {
     "label": "Attacks Kill",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "arms",
       "rules",
       "neutrality"
-    ]
-  },
-  {
-    "label": "Beach Boys",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "beach",
-      "boys",
-      "mike",
-      "love",
-      "death",
-      "john"
     ]
   }
 ]
