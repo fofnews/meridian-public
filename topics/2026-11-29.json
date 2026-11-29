@@ -39,16 +39,29 @@
     ]
   },
   {
-    "label": "Saudi Led",
+    "label": "Nikki Haley",
     "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "nikki",
+      "haley",
+      "gop",
+      "want",
+      "back"
+    ]
+  },
+  {
+    "label": "Saudi Led",
+    "count": 5,
     "sources": 3,
     "keywords": [
       "saudi",
       "led",
       "coalition",
+      "houthis",
       "houthi",
-      "strikes",
-      "yemen"
+      "strikes"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "russian",
       "attacks",
       "least"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "nvidia",
-      "jensen",
-      "huang",
-      "401",
-      "ceo",
-      "living"
     ]
   }
 ]
