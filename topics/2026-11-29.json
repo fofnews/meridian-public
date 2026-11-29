@@ -14,8 +14,8 @@
   },
   {
     "label": "Troops Saudi",
-    "count": 3,
-    "sources": 3,
+    "count": 4,
+    "sources": 4,
     "keywords": [
       "pakistan",
       "troops",
@@ -23,6 +23,19 @@
       "arabia",
       "send",
       "bolster"
+    ]
+  },
+  {
+    "label": "Saudi Led",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "saudi",
+      "houthi",
+      "strikes",
+      "led",
+      "coalition",
+      "yemen"
     ]
   }
 ]
