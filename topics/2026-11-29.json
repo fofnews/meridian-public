@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Antonelli Wins",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "qatar",
+      "russell",
+      "antonelli",
+      "wins",
+      "debris",
+      "dashes"
+    ]
+  },
+  {
     "label": "Los Angeles",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "magnitude",
       "rattles",
       "newsmax"
-    ]
-  },
-  {
-    "label": "Attacks Kill",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "kill",
-      "ukraine",
-      "moscow",
-      "russian",
-      "attacks",
-      "least"
     ]
   }
 ]
