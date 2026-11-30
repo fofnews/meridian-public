@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Mike Love",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "mike",
+      "love",
+      "beach",
+      "dies",
+      "boys",
+      "founding"
+    ]
+  },
+  {
     "label": "Magnitude Earthquake",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "myanmar",
       "killing",
       "students"
-    ]
-  },
-  {
-    "label": "Trump Hails",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "hails",
-      "sanchez",
-      "defeat",
-      "spain",
-      "right"
     ]
   }
 ]
