@@ -1,5 +1,18 @@
 [
   {
+    "label": "Magnitude Earthquake",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "magnitude",
+      "earthquake",
+      "tsunami",
+      "near",
+      "alaska",
+      "islands"
+    ]
+  },
+  {
     "label": "Cyber Monday",
     "count": 4,
     "sources": 2,
