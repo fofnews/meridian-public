@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Stabilization Force",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "force",
+      "gaza",
+      "israel",
+      "initial",
+      "pilot",
+      "international"
+    ]
+  },
+  {
     "label": "Saudi Led",
     "count": 5,
     "sources": 3,
@@ -88,19 +101,6 @@
       "houthis",
       "houthi",
       "strikes"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "nvidia",
-      "jensen",
-      "huang",
-      "401",
-      "ceo",
-      "back"
     ]
   }
 ]
