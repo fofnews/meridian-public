@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Trump Hails",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "hails",
+      "sanchez",
+      "defeat",
+      "spain",
+      "right"
+    ]
+  },
+  {
     "label": "Cyber Monday",
     "count": 5,
     "sources": 2,
@@ -88,19 +101,6 @@
       "monday",
       "shop",
       "ipad"
-    ]
-  },
-  {
-    "label": "Cyber Monday",
-    "count": 4,
-    "sources": 2,
-    "keywords": [
-      "cyber",
-      "monday",
-      "airpods",
-      "apple",
-      "ipads",
-      "prices"
     ]
   }
 ]
