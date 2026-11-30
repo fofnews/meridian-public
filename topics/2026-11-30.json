@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Mike Love",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "mike",
+      "love",
+      "beach",
+      "boys",
+      "dies",
+      "founding"
+    ]
+  },
+  {
     "label": "Trump Hails",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "want",
       "protect",
       "geniuses"
-    ]
-  },
-  {
-    "label": "Prince William",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "prince",
-      "william",
-      "kate",
-      "home",
-      "burglary",
-      "sorry"
     ]
   }
 ]
