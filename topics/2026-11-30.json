@@ -66,15 +66,28 @@
   },
   {
     "label": "Cyber Monday",
-    "count": 4,
+    "count": 5,
     "sources": 2,
     "keywords": [
       "best",
       "deals",
       "cyber",
       "monday",
-      "ipad",
-      "shop"
+      "shop",
+      "ipad"
+    ]
+  },
+  {
+    "label": "Cyber Monday",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "airpods",
+      "apple",
+      "cyber",
+      "monday",
+      "ipads",
+      "macbooks"
     ]
   }
 ]
