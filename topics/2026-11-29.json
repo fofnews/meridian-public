@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Beach Boys",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "beach",
+      "boys",
+      "mike",
+      "love",
+      "went",
+      "cardiac"
+    ]
+  },
+  {
     "label": "Saudi Led",
     "count": 5,
     "sources": 3,
@@ -88,19 +101,6 @@
       "401",
       "ceo",
       "back"
-    ]
-  },
-  {
-    "label": "Unity Government",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "netanyahu",
-      "unity",
-      "government",
-      "israel",
-      "deal",
-      "eisenkot"
     ]
   }
 ]
