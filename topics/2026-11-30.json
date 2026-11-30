@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Jensen Huang",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "huang",
+      "jensen",
+      "want",
+      "protect",
+      "geniuses"
+    ]
+  },
+  {
     "label": "Mike Love",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "dies",
       "boys",
       "founding"
-    ]
-  },
-  {
-    "label": "Magnitude Earthquake",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "magnitude",
-      "earthquake",
-      "tsunami",
-      "near",
-      "alaska",
-      "islands"
     ]
   }
 ]
