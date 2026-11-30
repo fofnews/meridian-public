@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Icc Trial",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "duterte",
+      "trial",
+      "philippine",
+      "guilty",
+      "icc",
+      "president"
+    ]
+  },
+  {
     "label": "Magnitude Earthquake",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "defeat",
       "spain",
       "right"
-    ]
-  },
-  {
-    "label": "Icc Trial",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "duterte",
-      "trial",
-      "philippine",
-      "guilty",
-      "icc",
-      "president"
     ]
   }
 ]
