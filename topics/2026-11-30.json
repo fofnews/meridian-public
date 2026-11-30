@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Fort Hood",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "fort",
+      "hood",
+      "execution",
+      "shooter",
+      "firing",
+      "squad"
+    ]
+  },
+  {
     "label": "White House",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "starlink",
       "denies",
       "attack"
-    ]
-  },
-  {
-    "label": "Fort Hood",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "fort",
-      "hood",
-      "shooter",
-      "execution",
-      "firing",
-      "squad"
     ]
   }
 ]
