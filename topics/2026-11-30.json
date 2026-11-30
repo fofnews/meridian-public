@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Melania Trump",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "melania",
+      "trump",
+      "white",
+      "house",
+      "christmas",
+      "unveils"
+    ]
+  },
+  {
     "label": "Trump Hails",
     "count": 4,
     "sources": 4,
@@ -49,19 +62,6 @@
       "starlink",
       "denies",
       "attack"
-    ]
-  },
-  {
-    "label": "Melania Trump",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "melania",
-      "trump",
-      "white",
-      "house",
-      "christmas",
-      "unveils"
     ]
   },
   {
