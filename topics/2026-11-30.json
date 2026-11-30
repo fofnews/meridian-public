@@ -26,6 +26,32 @@
     ]
   },
   {
+    "label": "Used Starlink",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "spacex",
+      "iran",
+      "used",
+      "starlink",
+      "denies",
+      "attack"
+    ]
+  },
+  {
+    "label": "Melania Trump",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "melania",
+      "trump",
+      "white",
+      "house",
+      "christmas",
+      "unveils"
+    ]
+  },
+  {
     "label": "Cyber Monday",
     "count": 5,
     "sources": 3,
@@ -75,32 +101,6 @@
       "near",
       "alaska",
       "islands"
-    ]
-  },
-  {
-    "label": "Aftershocks Expected",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "aftershocks",
-      "following",
-      "california",
-      "expected",
-      "continue",
-      "magnitude"
-    ]
-  },
-  {
-    "label": "Cyber Monday",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "cyber",
-      "monday",
-      "shopping",
-      "include",
-      "deals",
-      "friends"
     ]
   }
 ]
