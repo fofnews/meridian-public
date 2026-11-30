@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "White House",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "knicks",
+      "white",
+      "house",
+      "visit",
+      "york",
+      "trip"
+    ]
+  },
+  {
     "label": "Cyber Monday",
     "count": 5,
     "sources": 3,
@@ -88,19 +101,6 @@
       "best",
       "walmart",
       "save"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "huang",
-      "jensen",
-      "want",
-      "protect",
-      "geniuses"
     ]
   }
 ]
