@@ -1,5 +1,18 @@
 [
   {
+    "label": "Korea Kim",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "china",
+      "korea",
+      "kim",
+      "jong",
+      "jinping",
+      "host"
+    ]
+  },
+  {
     "label": "Cyber Monday",
     "count": 5,
     "sources": 3,
@@ -26,19 +39,6 @@
     ]
   },
   {
-    "label": "China Jinping",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "china",
-      "jinping",
-      "host",
-      "north",
-      "korea",
-      "kim"
-    ]
-  },
-  {
     "label": "Aftershocks Expected",
     "count": 3,
     "sources": 3,
@@ -49,6 +49,19 @@
       "expected",
       "continue",
       "magnitude"
+    ]
+  },
+  {
+    "label": "Cyber Monday",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "cyber",
+      "monday",
+      "shopping",
+      "include",
+      "deals",
+      "friends"
     ]
   },
   {
