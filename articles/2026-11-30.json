@@ -656,5 +656,49 @@
     "categories": [],
     "collectRun": "2026-11-30T06:15:00.000Z",
     "collectedAt": "2026-11-30T06:15:01.672Z"
+  },
+  {
+    "title": "Aftershocks expected to continue following California's earthquakes, authorities say",
+    "description": "Authorities warned that Southern California residents should expect ongoing but diminished aftershocks from the region's largest earthquake in more than a decade.",
+    "link": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
+    "pubDate": "Mon, 30 Nov 2026 01:11:20 -0500",
+    "source": "NPR",
+    "categories": [],
+    "collectRun": "2026-11-30T06:30:00.000Z",
+    "collectedAt": "2026-11-30T06:30:03.400Z"
+  },
+  {
+    "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+    "description": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
+    "pubDate": "Sun, 29 Nov 2026 06:46:08 -0500",
+    "source": "NPR",
+    "categories": [],
+    "collectRun": "2026-11-30T06:30:00.000Z",
+    "collectedAt": "2026-11-30T06:30:03.400Z"
+  },
+  {
+    "title": "Cyber Monday could set a daily online spending record",
+    "description": "Holiday shopping will ramp up across the internet this Cyber Monday, as consumers hunt for online discounts on gifts — and perhaps some relief for other goods that have gotten more expensive this year",
+    "link": "https://abcnews.com/US/wireStory/cyber-monday-set-daily-online-spending-record-shoppers-138524673",
+    "pubDate": "Mon, 30 Nov 2026 01:14:55 -0500",
+    "source": "ABC News",
+    "categories": [
+      "us"
+    ],
+    "collectRun": "2026-11-30T06:30:00.000Z",
+    "collectedAt": "2026-11-30T06:30:03.400Z"
+  },
+  {
+    "title": "Spain election exposes deep divisions over Sanchez’s legacy",
+    "description": "Al Jazeera’s Virginia Pietromarchi reports from Madrid, where Spaniards reacted to the election results.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
+    "pubDate": "Mon, 30 Nov 2026 05:47:11 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "show types"
+    ],
+    "collectRun": "2026-11-30T06:30:00.000Z",
+    "collectedAt": "2026-11-30T06:30:03.400Z"
   }
 ]
