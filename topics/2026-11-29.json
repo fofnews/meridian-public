@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Magnitude Earthquake",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "earthquake",
+      "magnitude",
+      "california",
+      "southern",
+      "los",
+      "angeles"
+    ]
+  },
+  {
     "label": "Nikki Haley",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "israel",
       "deal",
       "eisenkot"
-    ]
-  },
-  {
-    "label": "Antonelli Wins",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "qatar",
-      "russell",
-      "antonelli",
-      "wins",
-      "debris",
-      "dashes"
     ]
   }
 ]
