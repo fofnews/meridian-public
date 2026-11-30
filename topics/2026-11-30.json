@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Melania Trump",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "melania",
+      "trump",
+      "white",
+      "house",
+      "christmas",
+      "unveils"
+    ]
+  },
+  {
     "label": "Kim Jong",
     "count": 5,
     "sources": 5,
@@ -23,19 +36,6 @@
       "korea",
       "state",
       "visit"
-    ]
-  },
-  {
-    "label": "Melania Trump",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "melania",
-      "trump",
-      "white",
-      "house",
-      "christmas",
-      "unveils"
     ]
   },
   {
