@@ -1,5 +1,18 @@
 [
   {
+    "label": "Cyber Monday",
+    "count": 5,
+    "sources": 3,
+    "keywords": [
+      "cyber",
+      "monday",
+      "deals",
+      "best",
+      "walmart",
+      "save"
+    ]
+  },
+  {
     "label": "Magnitude Earthquake",
     "count": 3,
     "sources": 3,
@@ -13,16 +26,16 @@
     ]
   },
   {
-    "label": "Cyber Monday",
-    "count": 4,
-    "sources": 2,
+    "label": "Aftershocks Expected",
+    "count": 3,
+    "sources": 3,
     "keywords": [
-      "cyber",
-      "monday",
-      "deals",
-      "best",
-      "save",
-      "walmart"
+      "aftershocks",
+      "following",
+      "california",
+      "expected",
+      "continue",
+      "magnitude"
     ]
   }
 ]
