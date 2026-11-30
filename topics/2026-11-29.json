@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Jensen Huang",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "nvidia",
+      "jensen",
+      "huang",
+      "401",
+      "ceo",
+      "back"
+    ]
+  },
+  {
     "label": "Unity Government",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "wins",
       "debris",
       "dashes"
-    ]
-  },
-  {
-    "label": "Los Angeles",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "earthquake",
-      "los",
-      "angeles",
-      "magnitude",
-      "rattles",
-      "newsmax"
     ]
   }
 ]
