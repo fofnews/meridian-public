@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Trump Hails",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "sanchez",
+      "defeat",
+      "spain",
+      "hails",
+      "right"
+    ]
+  },
+  {
     "label": "Cyber Monday",
     "count": 5,
     "sources": 3,
@@ -88,19 +101,6 @@
       "include",
       "deals",
       "friends"
-    ]
-  },
-  {
-    "label": "Crashes Myanmar",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "bus",
-      "school",
-      "crashes",
-      "myanmar",
-      "killing",
-      "students"
     ]
   }
 ]
