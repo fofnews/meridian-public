@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Warren Buffett",
+    "count": 8,
+    "sources": 8,
+    "keywords": [
+      "warren",
+      "buffett",
+      "legendary",
+      "investor",
+      "dies",
+      "age"
+    ]
+  },
+  {
     "label": "Jensen Huang",
     "count": 8,
     "sources": 7,
@@ -88,19 +101,6 @@
       "router",
       "incompatibility",
       "caused"
-    ]
-  },
-  {
-    "label": "Christa Pike",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "christa",
-      "pike",
-      "attorneys",
-      "isolation",
-      "failed",
-      "execution"
     ]
   }
 ]
