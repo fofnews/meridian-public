@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Jensen Huang",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "huang",
+      "nvidia",
+      "jensen",
+      "spy",
+      "congress",
+      "tells"
+    ]
+  },
+  {
     "label": "Alleged Drug",
     "count": 6,
     "sources": 5,
@@ -39,16 +52,16 @@
     ]
   },
   {
-    "label": "Jensen Huang",
+    "label": "Ground Stop",
     "count": 5,
     "sources": 5,
     "keywords": [
-      "huang",
-      "nvidia",
-      "jensen",
-      "congress",
-      "spy",
-      "faces"
+      "ground",
+      "stop",
+      "faa",
+      "router",
+      "incompatibility",
+      "contractor"
     ]
   },
   {
@@ -65,6 +78,19 @@
     ]
   },
   {
+    "label": "Israel Committed",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "israel",
+      "crimes",
+      "lebanon",
+      "committed",
+      "war",
+      "believes"
+    ]
+  },
+  {
     "label": "West Bank",
     "count": 4,
     "sources": 4,
@@ -75,32 +101,6 @@
       "settler",
       "churches",
       "violence"
-    ]
-  },
-  {
-    "label": "Ground Stop",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "ground",
-      "stop",
-      "router",
-      "incompatibility",
-      "faa",
-      "l3harris"
-    ]
-  },
-  {
-    "label": "Israel Committed",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "israel",
-      "crimes",
-      "lebanon",
-      "committed",
-      "war",
-      "2026"
     ]
   }
 ]
