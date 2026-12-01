@@ -14,15 +14,28 @@
   },
   {
     "label": "Van Hollen",
-    "count": 4,
-    "sources": 4,
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "van",
       "hollen",
-      "democrats",
       "majority",
       "leader",
-      "schumer"
+      "schumer",
+      "democrats"
+    ]
+  },
+  {
+    "label": "Drug Boat",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "strike",
+      "caribbean",
+      "boat",
+      "kills",
+      "military",
+      "six"
     ]
   },
   {
@@ -52,16 +65,16 @@
     ]
   },
   {
-    "label": "Drug Boat",
+    "label": "Supreme Court",
     "count": 3,
-    "sources": 2,
+    "sources": 3,
     "keywords": [
-      "strike",
-      "caribbean",
-      "six",
-      "drug",
-      "boat",
-      "kills"
+      "supreme",
+      "court",
+      "alaska",
+      "lands",
+      "plane",
+      "seized"
     ]
   },
   {
