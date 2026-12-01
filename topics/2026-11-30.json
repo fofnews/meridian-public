@@ -1,5 +1,18 @@
 [
   {
+    "label": "Fort Hood",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "fort",
+      "hood",
+      "execution",
+      "firing",
+      "squad",
+      "shooter"
+    ]
+  },
+  {
     "label": "Duterte Pleads",
     "count": 8,
     "sources": 5,
@@ -39,19 +52,6 @@
     ]
   },
   {
-    "label": "Fort Hood",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "fort",
-      "hood",
-      "execution",
-      "shooter",
-      "firing",
-      "squad"
-    ]
-  },
-  {
     "label": "White House",
     "count": 5,
     "sources": 5,
@@ -62,6 +62,19 @@
       "visit",
       "york",
       "nba"
+    ]
+  },
+  {
+    "label": "Fort Hood",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "judge",
+      "execution",
+      "fort",
+      "hood",
+      "shooter",
+      "pauses"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "spain",
       "hails",
       "right"
-    ]
-  },
-  {
-    "label": "Used Starlink",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "spacex",
-      "iran",
-      "used",
-      "starlink",
-      "denies",
-      "attack"
     ]
   }
 ]
