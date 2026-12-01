@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Ground Stop",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "ground",
+      "stop",
+      "router",
+      "incompatibility",
+      "faa",
+      "l3harris"
+    ]
+  },
+  {
     "label": "Israel Committed",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "committed",
       "war",
       "2026"
-    ]
-  },
-  {
-    "label": "Ambassador Residence",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "kyiv",
-      "russian",
-      "ambassador",
-      "attack",
-      "residence",
-      "shrapnel"
     ]
   }
 ]
