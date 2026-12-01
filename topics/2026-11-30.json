@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Kim Jong",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "china",
+      "kim",
+      "jong",
+      "korea",
+      "visit",
+      "north"
+    ]
+  },
+  {
     "label": "Fort Hood",
     "count": 7,
     "sources": 6,
@@ -23,19 +36,6 @@
       "firing",
       "squad",
       "shooter"
-    ]
-  },
-  {
-    "label": "Kim Jong",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "china",
-      "kim",
-      "jong",
-      "korea",
-      "visit",
-      "north"
     ]
   },
   {
