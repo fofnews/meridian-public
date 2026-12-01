@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "label": "North Korea",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "north",
+      "korea",
+      "kim",
+      "china",
+      "state",
+      "visit"
+    ]
+  },
+  {
+    "label": "Drug Boat",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "strike",
+      "caribbean",
+      "six",
+      "drug",
+      "boat",
+      "kills"
+    ]
+  }
+]
