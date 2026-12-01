@@ -462,5 +462,70 @@
     "categories": [],
     "collectRun": "2026-12-01T06:15:00.000Z",
     "collectedAt": "2026-12-01T06:15:03.681Z"
+  },
+  {
+    "title": "Canadian government detects suspected AI-assisted cyberattack",
+    "description": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+    "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+    "pubDate": "Tue, 01 Dec 2026 01:21:51 -0500",
+    "source": "NPR",
+    "categories": [],
+    "collectRun": "2026-12-01T06:30:00.000Z",
+    "collectedAt": "2026-12-01T06:30:01.295Z"
+  },
+  {
+    "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+    "description": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
+    "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+    "pubDate": "Tue, 01 Dec 2026 06:07:08 +0000",
+    "source": "NY Times",
+    "categories": [
+      "artificial intelligence",
+      "cyberwarfare and defense",
+      "politics and government",
+      "computers and the internet",
+      "shutdowns (institutional)",
+      "computer security",
+      "central intelligence agency",
+      "college board",
+      "carney, mark j",
+      "canada"
+    ],
+    "collectRun": "2026-12-01T06:30:00.000Z",
+    "collectedAt": "2026-12-01T06:30:01.295Z"
+  },
+  {
+    "title": "New Zealand-India series drawn as rain washes out second Test",
+    "description": "India needed 303 runs and New Zealand were hunting for 9 wickets to win the second Test and the series in Christchurch.",
+    "link": "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test?traffic_source=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:22:40 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "sport"
+    ],
+    "collectRun": "2026-12-01T06:30:00.000Z",
+    "collectedAt": "2026-12-01T06:30:01.295Z"
+  },
+  {
+    "title": "‘Will die fighting’: Tribals in Indian border state protest Modi’s dam plan",
+    "description": "The Adis in Arunachal Pradesh say the 290-metre high power project will submerge their villages and displace thousands.",
+    "link": "https://www.aljazeera.com/news/2026/12/1/will-die-fighting-tribals-in-indian-border-state-protest-modis-dam-plan?traffic_source=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:15:31 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-01T06:30:00.000Z",
+    "collectedAt": "2026-12-01T06:30:01.295Z"
+  },
+  {
+    "title": "Quincy Christmas Parade Celebrates America’s 250th Anniversary - The Epoch Times",
+    "description": "Quincy Christmas Parade Celebrates America’s 250th Anniversary  The Epoch Times",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0ZhSDBscmhCbW5JSTJZQnZScWxma0UyNGQ4YW9taHUtbVZGakRFZUxKZ3JfVkxXR3l6WjRvQlYxbW1zbm1BMWViak1DZ2pjaXI5cWVTYzdMaTA0RWxXNGN1QTB4eVlFUnp5aDlLcU1lS3ZFbGVMUllfdWxWOVJpX0QyZ1ZqNmQtcDBhdWpMbHNrVTlnMjZrYlBXeGhpQk9venc1Zw?oc=5",
+    "pubDate": "Mon, 30 Nov 2026 03:06:52 GMT",
+    "source": "Epoch Times",
+    "categories": [],
+    "collectRun": "2026-12-01T06:30:00.000Z",
+    "collectedAt": "2026-12-01T06:30:01.295Z"
   }
 ]
