@@ -2,6 +2,19 @@
   {
     "label": "Fort Hood",
     "count": 7,
+    "sources": 7,
+    "keywords": [
+      "judge",
+      "execution",
+      "fort",
+      "hood",
+      "shooter",
+      "nidal"
+    ]
+  },
+  {
+    "label": "Fort Hood",
+    "count": 7,
     "sources": 6,
     "keywords": [
       "fort",
@@ -13,16 +26,16 @@
     ]
   },
   {
-    "label": "Fort Hood",
+    "label": "Kim Jong",
     "count": 6,
     "sources": 6,
     "keywords": [
-      "judge",
-      "execution",
-      "fort",
-      "hood",
-      "shooter",
-      "nidal"
+      "china",
+      "kim",
+      "jong",
+      "korea",
+      "visit",
+      "north"
     ]
   },
   {
@@ -49,19 +62,6 @@
       "house",
       "christmas",
       "unveils"
-    ]
-  },
-  {
-    "label": "Kim Jong",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "china",
-      "kim",
-      "jong",
-      "korea",
-      "state",
-      "visit"
     ]
   },
   {
