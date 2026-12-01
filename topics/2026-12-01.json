@@ -1,7 +1,7 @@
 [
   {
     "label": "Kim Jong",
-    "count": 11,
+    "count": 12,
     "sources": 8,
     "keywords": [
       "kim",
@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Israel Committed",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "israel",
+      "crimes",
+      "lebanon",
+      "committed",
+      "war",
+      "2026"
+    ]
+  },
+  {
     "label": "Haloti Ngata",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "super",
       "bowl",
       "champion"
-    ]
-  },
-  {
-    "label": "Israel Committed",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "israel",
-      "committed",
-      "crimes",
-      "lebanon",
-      "war",
-      "2026"
     ]
   }
 ]
