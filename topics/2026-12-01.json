@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Ground Stop",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "ground",
+      "stop",
+      "faa",
+      "router",
+      "incompatibility",
+      "caused"
+    ]
+  },
+  {
     "label": "Christa Pike",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "isolation",
       "failed",
       "execution"
-    ]
-  },
-  {
-    "label": "West Bank",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "israeli",
-      "west",
-      "bank",
-      "settler",
-      "churches",
-      "violence"
     ]
   }
 ]
