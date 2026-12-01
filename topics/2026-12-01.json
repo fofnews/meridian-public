@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Israeli Settlers",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "israeli",
+      "settlers",
+      "set",
+      "fire",
+      "palestinian",
+      "churches"
+    ]
+  },
+  {
     "label": "Israel Committed",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "decide",
       "seize",
       "plane"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "supreme",
-      "court",
-      "alaska",
-      "lands",
-      "plane",
-      "seized"
     ]
   }
 ]
