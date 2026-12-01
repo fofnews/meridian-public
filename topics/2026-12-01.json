@@ -1,7 +1,7 @@
 [
   {
     "label": "State Visit",
-    "count": 6,
+    "count": 7,
     "sources": 6,
     "keywords": [
       "north",
@@ -10,6 +10,32 @@
       "state",
       "visit",
       "jong"
+    ]
+  },
+  {
+    "label": "Van Hollen",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "van",
+      "hollen",
+      "democrats",
+      "majority",
+      "leader",
+      "schumer"
+    ]
+  },
+  {
+    "label": "Jensen Huang",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "nvidia",
+      "huang",
+      "congress",
+      "jensen",
+      "faces",
+      "national"
     ]
   },
   {
@@ -23,6 +49,19 @@
       "drug",
       "boat",
       "kills"
+    ]
+  },
+  {
+    "label": "Christa Pike",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "christa",
+      "pike",
+      "failed",
+      "execution",
+      "attorneys",
+      "isolation"
     ]
   }
 ]
