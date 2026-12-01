@@ -1,15 +1,15 @@
 [
   {
-    "label": "State Visit",
-    "count": 8,
+    "label": "Kim Jong",
+    "count": 9,
     "sources": 7,
     "keywords": [
       "north",
       "kim",
       "china",
+      "jong",
       "state",
-      "visit",
-      "jong"
+      "visit"
     ]
   },
   {
@@ -36,6 +36,19 @@
       "military",
       "drug",
       "kills"
+    ]
+  },
+  {
+    "label": "Haloti Ngata",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "haloti",
+      "ngata",
+      "dies",
+      "super",
+      "bowl",
+      "champion"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "lands",
       "plane",
       "seized"
-    ]
-  },
-  {
-    "label": "Christa Pike",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "christa",
-      "pike",
-      "failed",
-      "execution",
-      "attorneys",
-      "isolation"
     ]
   }
 ]
