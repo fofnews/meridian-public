@@ -1,8 +1,8 @@
 [
   {
     "label": "Kim Jong",
-    "count": 9,
-    "sources": 7,
+    "count": 10,
+    "sources": 8,
     "keywords": [
       "north",
       "kim",
@@ -40,15 +40,41 @@
   },
   {
     "label": "Israeli Settlers",
-    "count": 4,
+    "count": 5,
     "sources": 4,
     "keywords": [
       "israeli",
-      "palestinian",
       "churches",
       "settlers",
       "set",
-      "fire"
+      "fire",
+      "palestinian"
+    ]
+  },
+  {
+    "label": "Jensen Huang",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "huang",
+      "nvidia",
+      "congress",
+      "jensen",
+      "faces",
+      "alleged"
+    ]
+  },
+  {
+    "label": "West Bank",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "israeli",
+      "west",
+      "bank",
+      "settler",
+      "catholic",
+      "churches"
     ]
   },
   {
@@ -65,19 +91,6 @@
     ]
   },
   {
-    "label": "Jensen Huang",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "nvidia",
-      "huang",
-      "congress",
-      "jensen",
-      "faces",
-      "national"
-    ]
-  },
-  {
     "label": "Israel Committed",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "lebanon",
       "war",
       "2026"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "supreme",
-      "court",
-      "can",
-      "decide",
-      "seize",
-      "plane"
     ]
   }
 ]
