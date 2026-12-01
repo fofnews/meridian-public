@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Van Hollen",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "van",
+      "hollen",
+      "majority",
+      "leader",
+      "schumer",
+      "democrats"
+    ]
+  },
+  {
     "label": "Israel Committed",
     "count": 6,
     "sources": 6,
@@ -88,19 +101,6 @@
       "router",
       "incompatibility",
       "contractor"
-    ]
-  },
-  {
-    "label": "Van Hollen",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "van",
-      "hollen",
-      "majority",
-      "leader",
-      "schumer",
-      "democrats"
     ]
   }
 ]
