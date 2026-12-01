@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Fort Hood",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "judge",
+      "execution",
+      "fort",
+      "hood",
+      "shooter",
+      "nidal"
+    ]
+  },
+  {
     "label": "Duterte Pleads",
     "count": 8,
     "sources": 5,
@@ -62,19 +75,6 @@
       "visit",
       "york",
       "nba"
-    ]
-  },
-  {
-    "label": "Fort Hood",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "judge",
-      "execution",
-      "fort",
-      "hood",
-      "shooter",
-      "pauses"
     ]
   },
   {
