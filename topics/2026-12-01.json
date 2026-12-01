@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Alleged Drug",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "strike",
+      "caribbean",
+      "drug",
+      "boat",
+      "military",
+      "six"
+    ]
+  },
+  {
     "label": "Van Hollen",
     "count": 5,
     "sources": 5,
@@ -23,19 +36,6 @@
       "leader",
       "schumer",
       "democrats"
-    ]
-  },
-  {
-    "label": "Alleged Drug",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "strike",
-      "boat",
-      "caribbean",
-      "military",
-      "drug",
-      "kills"
     ]
   },
   {
@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "West Bank",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "israeli",
+      "west",
+      "bank",
+      "settler",
+      "churches",
+      "violence"
+    ]
+  },
+  {
     "label": "Jensen Huang",
     "count": 4,
     "sources": 4,
@@ -62,19 +75,6 @@
       "jensen",
       "faces",
       "alleged"
-    ]
-  },
-  {
-    "label": "West Bank",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "israeli",
-      "west",
-      "bank",
-      "settler",
-      "catholic",
-      "churches"
     ]
   },
   {
