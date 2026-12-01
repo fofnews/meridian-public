@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "West Bank",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "israeli",
+      "west",
+      "bank",
+      "settler",
+      "churches",
+      "violence"
+    ]
+  },
+  {
     "label": "Ground Stop",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "leader",
       "schumer",
       "democrats"
-    ]
-  },
-  {
-    "label": "West Bank",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "israeli",
-      "west",
-      "bank",
-      "settler",
-      "churches",
-      "violence"
     ]
   }
 ]
