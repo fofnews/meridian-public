@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Israeli Settlers",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "israeli",
+      "palestinian",
+      "churches",
+      "settlers",
+      "set",
+      "fire"
+    ]
+  },
+  {
     "label": "Haloti Ngata",
     "count": 3,
     "sources": 3,
@@ -62,19 +75,6 @@
       "jensen",
       "faces",
       "national"
-    ]
-  },
-  {
-    "label": "Israeli Settlers",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "israeli",
-      "settlers",
-      "set",
-      "fire",
-      "palestinian",
-      "churches"
     ]
   },
   {
