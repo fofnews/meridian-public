@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Set Fire",
+    "count": 7,
+    "sources": 5,
+    "keywords": [
+      "israeli",
+      "set",
+      "fire",
+      "west",
+      "bank",
+      "settlers"
+    ]
+  },
+  {
     "label": "Alleged Drug",
     "count": 6,
     "sources": 5,
@@ -62,19 +75,6 @@
       "boat",
       "military",
       "six"
-    ]
-  },
-  {
-    "label": "Israeli Settlers",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "israeli",
-      "settlers",
-      "set",
-      "fire",
-      "churches",
-      "west"
     ]
   },
   {
