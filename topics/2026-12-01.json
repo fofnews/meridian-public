@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Permitting Bill",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "bill",
+      "house",
+      "permitting",
+      "trump",
+      "passes",
+      "energy"
+    ]
+  },
+  {
     "label": "Warren Buffett",
     "count": 7,
     "sources": 6,
@@ -88,19 +101,6 @@
       "leader",
       "schumer",
       "democrats"
-    ]
-  },
-  {
-    "label": "Southern California",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "heavy",
-      "california",
-      "southern",
-      "flood",
-      "rain",
-      "flooding"
     ]
   }
 ]
