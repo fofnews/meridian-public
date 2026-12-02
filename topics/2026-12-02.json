@@ -1,5 +1,18 @@
 [
   {
+    "label": "Appeals Court",
+    "count": 9,
+    "sources": 8,
+    "keywords": [
+      "court",
+      "execution",
+      "appeals",
+      "rules",
+      "fort",
+      "hood"
+    ]
+  },
+  {
     "label": "Epstein Files",
     "count": 7,
     "sources": 6,
@@ -10,19 +23,6 @@
       "passes",
       "files",
       "trump"
-    ]
-  },
-  {
-    "label": "Appeals Court",
-    "count": 7,
-    "sources": 6,
-    "keywords": [
-      "appeals",
-      "court",
-      "execution",
-      "rules",
-      "fort",
-      "hood"
     ]
   },
   {
