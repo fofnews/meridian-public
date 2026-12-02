@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Appeals Court",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "appeals",
+      "court",
+      "execution",
+      "fort",
+      "hood",
+      "rules"
+    ]
+  },
+  {
     "label": "Deepen Cooperation",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "name",
       "change",
       "votes"
-    ]
-  },
-  {
-    "label": "Christmas Tree",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "christmas",
-      "tree",
-      "lighting",
-      "watch",
-      "rockefeller",
-      "center"
     ]
   }
 ]
