@@ -39,6 +39,32 @@
     ]
   },
   {
+    "label": "Ford Recalls",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "ford",
+      "recalls",
+      "000",
+      "carbon",
+      "monoxide",
+      "700"
+    ]
+  },
+  {
+    "label": "Rubio Warns",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "rubio",
+      "warns",
+      "ukraine",
+      "war",
+      "other",
+      "countries"
+    ]
+  },
+  {
     "label": "Warren Buffett",
     "count": 4,
     "sources": 3,
@@ -75,32 +101,6 @@
       "gun",
       "hears",
       "challenging"
-    ]
-  },
-  {
-    "label": "Warren Buffett",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "warren",
-      "buffett",
-      "fortune",
-      "plan",
-      "made",
-      "happen"
-    ]
-  },
-  {
-    "label": "Head Pain",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "rep",
-      "pressley",
-      "head",
-      "pain",
-      "ayanna",
-      "hospitalized"
     ]
   }
 ]
