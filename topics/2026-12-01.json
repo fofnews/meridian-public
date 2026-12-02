@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Southern California",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "heavy",
+      "california",
+      "southern",
+      "flood",
+      "rain",
+      "flooding"
+    ]
+  },
+  {
     "label": "Michael Caine",
     "count": 6,
     "sources": 6,
@@ -78,29 +91,16 @@
     ]
   },
   {
-    "label": "Set Fire",
-    "count": 7,
-    "sources": 5,
-    "keywords": [
-      "israeli",
-      "set",
-      "fire",
-      "west",
-      "bank",
-      "settlers"
-    ]
-  },
-  {
-    "label": "Alleged Drug",
+    "label": "Warren Buffett",
     "count": 6,
-    "sources": 5,
+    "sources": 6,
     "keywords": [
-      "strike",
-      "caribbean",
-      "drug",
-      "boat",
-      "military",
-      "six"
+      "warren",
+      "buffett",
+      "dies",
+      "berkshire",
+      "hathaway",
+      "investor"
     ]
   }
 ]
