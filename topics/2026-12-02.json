@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Milky Way",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "map",
+      "milky",
+      "way",
+      "reveals",
+      "telescope",
+      "billions"
+    ]
+  },
+  {
     "label": "Jensen Huang",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "capitol",
       "hill",
       "top"
-    ]
-  },
-  {
-    "label": "Rubio Warns",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "rubio",
-      "warns",
-      "ukraine",
-      "war",
-      "other",
-      "countries"
     ]
   }
 ]
