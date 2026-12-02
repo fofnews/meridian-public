@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Lutnick Testify",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "lutnick",
+      "nvidia",
+      "testify",
+      "senate",
+      "gop",
+      "subpoena"
+    ]
+  },
+  {
     "label": "Warren Buffett",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "pain",
       "ayanna",
       "hospitalized"
-    ]
-  },
-  {
-    "label": "Florida Carries",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "florida",
-      "carries",
-      "21st",
-      "execution",
-      "record",
-      "setting"
     ]
   }
 ]
