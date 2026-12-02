@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Warren Buffett",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "warren",
+      "buffett",
+      "dies",
+      "investor",
+      "berkshire",
+      "hathaway"
+    ]
+  },
+  {
     "label": "Van Hollen",
     "count": 6,
     "sources": 6,
@@ -88,19 +101,6 @@
       "oscar",
       "winning",
       "actor"
-    ]
-  },
-  {
-    "label": "John Wayne",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "john",
-      "wayne",
-      "airport",
-      "name",
-      "vote",
-      "officials"
     ]
   }
 ]
