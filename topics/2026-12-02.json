@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Jensen Huang",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "lawmakers",
+      "jensen",
+      "huang",
+      "alleged",
+      "devices",
+      "left"
+    ]
+  },
+  {
     "label": "Warren Buffett",
     "count": 4,
     "sources": 3,
@@ -36,19 +49,6 @@
       "plan",
       "made",
       "happen"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "lawmakers",
-      "jensen",
-      "huang",
-      "alleged",
-      "blast",
-      "hour"
     ]
   },
   {
@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Salary Cap",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "salary",
+      "mlb",
+      "cap",
+      "floor",
+      "2027",
+      "locks"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "test",
       "weapon",
       "bans"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "supreme",
-      "court",
-      "bans",
-      "gun",
-      "families",
-      "kids"
     ]
   }
 ]
