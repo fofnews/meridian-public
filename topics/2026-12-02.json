@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Epstein Files",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "epstein",
+      "bill",
+      "files",
+      "senate",
+      "passes",
+      "second"
+    ]
+  },
+  {
     "label": "Lutnick Testify",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "warns",
       "russia",
       "growing"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "supreme",
-      "court",
-      "bans",
-      "gun",
-      "hears",
-      "challenging"
     ]
   }
 ]
