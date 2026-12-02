@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Ukraine War",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "rubio",
+      "ukraine",
+      "war",
+      "warns",
+      "russia",
+      "growing"
+    ]
+  },
+  {
     "label": "Warren Buffett",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "floor",
       "2027",
       "locks"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "supreme",
-      "court",
-      "assault",
-      "bans",
-      "weapons",
-      "second"
     ]
   }
 ]
