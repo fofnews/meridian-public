@@ -1,5 +1,18 @@
 [
   {
+    "label": "Epstein Files",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "epstein",
+      "bill",
+      "senate",
+      "passes",
+      "files",
+      "unanimously"
+    ]
+  },
+  {
     "label": "Deepen Cooperation",
     "count": 5,
     "sources": 5,
@@ -10,6 +23,19 @@
       "deepen",
       "cooperation",
       "north"
+    ]
+  },
+  {
+    "label": "Ford Recalls",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "ford",
+      "recalls",
+      "000",
+      "carbon",
+      "monoxide",
+      "700"
     ]
   },
   {
@@ -26,19 +52,6 @@
     ]
   },
   {
-    "label": "Epstein Files",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "epstein",
-      "bill",
-      "files",
-      "senate",
-      "passes",
-      "second"
-    ]
-  },
-  {
     "label": "Lutnick Testify",
     "count": 4,
     "sources": 4,
@@ -52,16 +65,16 @@
     ]
   },
   {
-    "label": "Ford Recalls",
+    "label": "Jensen Huang",
     "count": 4,
     "sources": 4,
     "keywords": [
-      "ford",
-      "recalls",
-      "000",
-      "carbon",
-      "monoxide",
-      "700"
+      "huang",
+      "nvidia",
+      "jensen",
+      "capitol",
+      "hill",
+      "top"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "name",
       "strip",
       "trump"
-    ]
-  },
-  {
-    "label": "Warren Buffett",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "warren",
-      "buffett",
-      "dies",
-      "billionaire",
-      "investor",
-      "look"
     ]
   }
 ]
