@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Appeals Court",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "appeals",
+      "court",
+      "execution",
+      "rules",
+      "fort",
+      "hood"
+    ]
+  },
+  {
     "label": "Carbon Monoxide",
     "count": 6,
     "sources": 6,
@@ -23,19 +36,6 @@
       "monoxide",
       "recalls",
       "vehicles"
-    ]
-  },
-  {
-    "label": "Appeals Court",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "appeals",
-      "court",
-      "execution",
-      "fort",
-      "hood",
-      "rules"
     ]
   },
   {
