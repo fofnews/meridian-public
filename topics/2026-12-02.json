@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Epstein Files",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "epstein",
+      "files",
+      "bill",
+      "passes",
+      "congress",
+      "senate"
+    ]
+  },
+  {
     "label": "Jensen Huang",
     "count": 5,
     "sources": 4,
@@ -78,29 +91,16 @@
     ]
   },
   {
-    "label": "Milky Way",
+    "label": "Christmas Tree",
     "count": 4,
     "sources": 4,
     "keywords": [
-      "map",
-      "milky",
-      "way",
-      "reveals",
-      "telescope",
-      "billions"
-    ]
-  },
-  {
-    "label": "Ayanna Pressley",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "ayanna",
-      "pressley",
-      "hypertension",
-      "acute",
-      "severe",
-      "hospital"
+      "christmas",
+      "tree",
+      "lighting",
+      "watch",
+      "rockefeller",
+      "center"
     ]
   }
 ]
