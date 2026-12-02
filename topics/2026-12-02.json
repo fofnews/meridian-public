@@ -14,6 +14,19 @@
   },
   {
     "label": "Warren Buffett",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "warren",
+      "buffett",
+      "dies",
+      "billionaire",
+      "investor",
+      "look"
+    ]
+  },
+  {
+    "label": "Warren Buffett",
     "count": 3,
     "sources": 3,
     "keywords": [
@@ -88,19 +101,6 @@
       "gun",
       "families",
       "kids"
-    ]
-  },
-  {
-    "label": "Warren Buffett",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "warren",
-      "buffett",
-      "dies",
-      "billionaire",
-      "look",
-      "legacy"
     ]
   }
 ]
