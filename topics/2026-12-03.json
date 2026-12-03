@@ -1,15 +1,28 @@
 [
   {
     "label": "Jensen Huang",
-    "count": 7,
+    "count": 8,
     "sources": 6,
     "keywords": [
       "huang",
       "jensen",
       "senate",
-      "public",
       "nvidia",
-      "hearing"
+      "public",
+      "grilling"
+    ]
+  },
+  {
+    "label": "Peace Prize",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "nobel",
+      "peace",
+      "prize",
+      "chair",
+      "trump",
+      "norway"
     ]
   },
   {
@@ -62,19 +75,6 @@
       "top",
       "contradicted",
       "lawmakers"
-    ]
-  },
-  {
-    "label": "Peace Prize",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "nobel",
-      "peace",
-      "prize",
-      "chair",
-      "trump",
-      "norway"
     ]
   },
   {
