@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Peace Prize",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "nobel",
+      "peace",
+      "prize",
+      "chair",
+      "trump",
+      "norway"
+    ]
+  },
+  {
     "label": "Jensen Huang",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "dies",
       "berkshire",
       "hathaway"
-    ]
-  },
-  {
-    "label": "Nobel Peace",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "nobel",
-      "peace",
-      "prize",
-      "chair",
-      "trump",
-      "norway"
     ]
   }
 ]
