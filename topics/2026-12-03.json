@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Fort Hood",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "court",
+      "execution",
+      "fort",
+      "hood",
+      "supreme",
+      "gunman"
+    ]
+  },
+  {
     "label": "Nvidia Top",
     "count": 5,
     "sources": 5,
@@ -49,19 +62,6 @@
       "attacks",
       "russian",
       "russia"
-    ]
-  },
-  {
-    "label": "Fort Hood",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "court",
-      "execution",
-      "fort",
-      "hood",
-      "supreme",
-      "gunman"
     ]
   },
   {
