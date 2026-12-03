@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Fort Hood",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "court",
+      "execution",
+      "fort",
+      "hood",
+      "supreme",
+      "appeals"
+    ]
+  },
+  {
     "label": "Joe Louis",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "pardons",
       "tax",
       "boxing"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "jensen",
-      "huang",
-      "nvidia",
-      "congressional",
-      "hearing",
-      "public"
     ]
   }
 ]
