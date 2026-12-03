@@ -52,6 +52,32 @@
     ]
   },
   {
+    "label": "Wave Deadly",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "kyiv",
+      "shopping",
+      "deadly",
+      "attacks",
+      "russia",
+      "strikes"
+    ]
+  },
+  {
+    "label": "Joe Louis",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "joe",
+      "louis",
+      "pardons",
+      "tax",
+      "boxing"
+    ]
+  },
+  {
     "label": "Crazy November",
     "count": 3,
     "sources": 3,
@@ -75,32 +101,6 @@
       "encryption",
       "issue",
       "urgent"
-    ]
-  },
-  {
-    "label": "Nepal Declares",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "nepal",
-      "declares",
-      "thousands",
-      "missing",
-      "august",
-      "floods"
-    ]
-  },
-  {
-    "label": "Wave Deadly",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "deadly",
-      "kyiv",
-      "russia",
-      "strikes",
-      "shopping",
-      "wave"
     ]
   }
 ]
