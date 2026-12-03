@@ -1281,5 +1281,48 @@
     "categories": [],
     "collectRun": "2026-12-03T09:30:00.000Z",
     "collectedAt": "2026-12-03T09:30:03.064Z"
+  },
+  {
+    "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+    "description": "Thousands of tents have been flooded, forcing families to flee their shelters as harsh weather continues.",
+    "link": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
+    "pubDate": "Thu, 03 Dec 2026 09:21:16 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-03T09:45:00.000Z",
+    "collectedAt": "2026-12-03T09:45:01.514Z"
+  },
+  {
+    "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
+    "description": "Anthropic, Microsoft and OpenAI among those saying organizations must beef up security now",
+    "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+    "pubDate": "Thu, 03 Dec 2026 09:31:00 GMT",
+    "source": "Wall Street Journal",
+    "categories": [],
+    "collectRun": "2026-12-03T09:45:00.000Z",
+    "collectedAt": "2026-12-03T09:45:01.514Z"
+  },
+  {
+    "title": "UK opposition leader mocks education secretary's spelling in fiery clash over reforms: 'She can't spell'",
+    "description": "UK Education Secretary Lucy Powell faced claims she cannot spell during a fiery Parliament debate over ending compulsory grammar exams for 11-year-olds.",
+    "link": "https://www.foxnews.com/world/uk-kemi-badenoch-lucy-powell-education-reforms-clash",
+    "pubDate": "Thu, 03 Dec 2026 04:28:33 -0500",
+    "source": "Fox News",
+    "categories": [
+      "3b8e41c2-9923-5787-be2c-a1bd8883936f",
+      "fnc",
+      "fox news",
+      "fox-news/world/world-regions/united-kingdom",
+      "fox-news/world/uk-politics",
+      "fox-news/person/andy-burnham",
+      "fox-news/world",
+      "fox-news/controversies",
+      "fox-news/world",
+      "article"
+    ],
+    "collectRun": "2026-12-03T09:45:00.000Z",
+    "collectedAt": "2026-12-03T09:45:01.514Z"
   }
 ]
