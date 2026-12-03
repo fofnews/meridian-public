@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Christmas Tree",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "christmas",
+      "tree",
+      "lighting",
+      "watch",
+      "capitol",
+      "rockefeller"
+    ]
+  },
+  {
     "label": "Jack Smith",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "bernie",
       "calls",
       "declares"
-    ]
-  },
-  {
-    "label": "Epstein Files",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "epstein",
-      "files",
-      "bill",
-      "passes",
-      "congress",
-      "senate"
     ]
   }
 ]
