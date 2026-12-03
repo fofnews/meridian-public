@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Kyiv Shopping",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "kyiv",
+      "shopping",
+      "deadly",
+      "attacks",
+      "russian",
+      "russia"
+    ]
+  },
+  {
     "label": "Warren Buffett",
     "count": 4,
     "sources": 4,
@@ -52,16 +65,16 @@
     ]
   },
   {
-    "label": "Wave Deadly",
+    "label": "Tech Companies",
     "count": 4,
     "sources": 4,
     "keywords": [
-      "kyiv",
-      "shopping",
-      "deadly",
-      "attacks",
-      "russia",
-      "strikes"
+      "tech",
+      "advanced",
+      "encryption",
+      "companies",
+      "issue",
+      "urgent"
     ]
   },
   {
@@ -78,29 +91,16 @@
     ]
   },
   {
-    "label": "Crazy November",
+    "label": "Jensen Huang",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "crazy",
-      "november",
-      "record",
-      "heat",
-      "hit",
-      "levels"
-    ]
-  },
-  {
-    "label": "Tech Companies",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "tech",
-      "companies",
-      "advanced",
-      "encryption",
-      "issue",
-      "urgent"
+      "jensen",
+      "huang",
+      "nvidia",
+      "congressional",
+      "hearing",
+      "public"
     ]
   }
 ]
