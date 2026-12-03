@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Jensen Huang",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "huang",
+      "jensen",
+      "senate",
+      "hearing",
+      "public",
+      "live"
+    ]
+  },
+  {
     "label": "Nvidia Top",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "attacks",
       "russian",
       "russia"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "huang",
-      "jensen",
-      "senate",
-      "hearing",
-      "live",
-      "testimony"
     ]
   }
 ]
