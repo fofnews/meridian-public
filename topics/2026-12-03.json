@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Jensen Huang",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "huang",
+      "jensen",
+      "spy",
+      "nvidia",
+      "alleged",
+      "chinese"
+    ]
+  },
+  {
     "label": "Warren Buffett",
     "count": 4,
     "sources": 4,
@@ -23,19 +36,6 @@
       "dies",
       "berkshire",
       "hathaway"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "huang",
-      "jensen",
-      "spy",
-      "nvidia",
-      "alleged",
-      "chinese"
     ]
   },
   {
@@ -75,6 +75,19 @@
       "missing",
       "august",
       "floods"
+    ]
+  },
+  {
+    "label": "Jensen Huang",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "huang",
+      "senate",
+      "public",
+      "jensen",
+      "grilling",
+      "testimony"
     ]
   }
 ]
