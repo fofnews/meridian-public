@@ -1,8 +1,8 @@
 [
   {
     "label": "Appeals Court",
-    "count": 10,
-    "sources": 9,
+    "count": 11,
+    "sources": 10,
     "keywords": [
       "court",
       "execution",
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Jack Smith",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "jack",
+      "smith",
+      "trump",
+      "publish",
+      "memoir",
+      "book"
+    ]
+  },
+  {
     "label": "Epstein Files",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "alleged",
       "spy",
       "hour"
-    ]
-  },
-  {
-    "label": "Lutnick Testify",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "lutnick",
-      "nvidia",
-      "testify",
-      "senate",
-      "gop",
-      "subpoena"
     ]
   }
 ]
