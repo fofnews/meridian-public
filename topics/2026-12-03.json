@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Permitting Bill",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "permitting",
+      "bill",
+      "energy",
+      "sign",
+      "signs"
+    ]
+  },
+  {
     "label": "Nvidia Top",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "top",
       "contradicted",
       "lawmakers"
-    ]
-  },
-  {
-    "label": "Kyiv Shopping",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "kyiv",
-      "shopping",
-      "deadly",
-      "attacks",
-      "russian",
-      "russia"
     ]
   }
 ]
