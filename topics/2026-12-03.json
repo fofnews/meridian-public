@@ -1,15 +1,15 @@
 [
   {
-    "label": "Nvidia Lawyer",
-    "count": 4,
-    "sources": 4,
+    "label": "Nvidia Top",
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "nvidia",
       "lawyer",
-      "contradicted",
       "huang",
-      "lawmakers",
-      "top"
+      "top",
+      "contradicted",
+      "lawmakers"
     ]
   },
   {
@@ -23,6 +23,19 @@
       "berkshire",
       "hathaway",
       "oracle"
+    ]
+  },
+  {
+    "label": "Jensen Huang",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "jensen",
+      "huang",
+      "alleged",
+      "chinese",
+      "spy",
+      "nvidia"
     ]
   },
   {
