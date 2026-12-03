@@ -1,15 +1,15 @@
 [
   {
     "label": "Appeals Court",
-    "count": 9,
-    "sources": 8,
+    "count": 10,
+    "sources": 9,
     "keywords": [
       "court",
       "execution",
       "appeals",
-      "rules",
       "fort",
-      "hood"
+      "hood",
+      "rules"
     ]
   },
   {
@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "John Wayne",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "john",
+      "wayne",
+      "airport",
+      "name",
+      "change",
+      "votes"
+    ]
+  },
+  {
     "label": "Epstein Files",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "senate",
       "gop",
       "subpoena"
-    ]
-  },
-  {
-    "label": "John Wayne",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "john",
-      "wayne",
-      "airport",
-      "name",
-      "change",
-      "votes"
     ]
   }
 ]
