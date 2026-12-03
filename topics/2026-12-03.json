@@ -1,5 +1,18 @@
 [
   {
+    "label": "Jensen Huang",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "huang",
+      "jensen",
+      "senate",
+      "public",
+      "nvidia",
+      "hearing"
+    ]
+  },
+  {
     "label": "Nvidia Top",
     "count": 5,
     "sources": 5,
@@ -23,19 +36,6 @@
       "nvidia",
       "alleged",
       "chinese"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "huang",
-      "public",
-      "jensen",
-      "senate",
-      "nvidia",
-      "hearing"
     ]
   },
   {
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Rockefeller Center",
+    "label": "Wave Deadly",
     "count": 3,
-    "sources": 2,
+    "sources": 3,
     "keywords": [
-      "rockefeller",
-      "center",
-      "christmas",
-      "tree",
-      "nyc",
-      "lights"
+      "deadly",
+      "kyiv",
+      "russia",
+      "strikes",
+      "shopping",
+      "wave"
     ]
   }
 ]
