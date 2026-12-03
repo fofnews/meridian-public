@@ -1708,5 +1708,221 @@
     "categories": [],
     "collectRun": "2026-12-03T10:45:00.000Z",
     "collectedAt": "2026-12-03T10:45:03.756Z"
+  },
+  {
+    "title": "Nvidia Scandal Prompts Focus on How Best to Counter China on A.I.",
+    "description": "The debate over how to balance national security, innovation and business opportunity has taken on new urgency as the United States tries to protect its narrow lead over China in artificial intelligence.",
+    "link": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+    "pubDate": "Thu, 03 Dec 2026 10:04:07 +0000",
+    "source": "NY Times",
+    "categories": [
+      "artificial intelligence",
+      "united states politics and government",
+      "united states international relations",
+      "espionage and intelligence services",
+      "computer chips",
+      "commerce department",
+      "communist party of china",
+      "megaspeed international pte ltd",
+      "nvidia corporation",
+      "huang, alice (technology executive)",
+      "huang, jen-hsun",
+      "bessent, scott",
+      "lutnick, howard w",
+      "trump, donald j",
+      "china"
+    ],
+    "collectRun": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T11:00:02.470Z"
+  },
+  {
+    "title": "Jensen Huang Faces Senate Grilling in First Public Testimony",
+    "description": "Two dozen senators plan to question Mr. Huang, Nvidia’s leader, over allegations that his affair with a Chinese executive created national security risks.",
+    "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html",
+    "pubDate": "Thu, 03 Dec 2026 10:04:25 +0000",
+    "source": "NY Times",
+    "categories": [
+      "united states politics and government",
+      "politics and government",
+      "international trade and world market",
+      "industrial espionage",
+      "nvidia corporation",
+      "huang, alice (technology executive)",
+      "huang, jen-hsun",
+      "lutnick, howard w"
+    ],
+    "collectRun": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T11:00:02.470Z"
+  },
+  {
+    "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
+    "description": "Mr. Huang, who is expected to testify in a Senate hearing on Thursday, has made himself the linchpin of the tech industry’s artificial intelligence boom.",
+    "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
+    "pubDate": "Thu, 03 Dec 2026 10:04:43 +0000",
+    "source": "NY Times",
+    "categories": [
+      "artificial intelligence",
+      "computers and the internet",
+      "united states politics and government",
+      "computer chips",
+      "space exploration technologies corp",
+      "microsoft corp",
+      "nebius group nv",
+      "nvidia corporation",
+      "huang, jen-hsun",
+      "nadella, satya",
+      "musk, elon"
+    ],
+    "collectRun": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T11:00:02.470Z"
+  },
+  {
+    "title": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
+    "description": "Democrats are not rushing to pass bans of military-style rifles in states where they will assume control next year. How would a prohibition on such bans change the debate?",
+    "link": "https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html",
+    "pubDate": "Thu, 03 Dec 2026 10:04:25 +0000",
+    "source": "NY Times",
+    "categories": [
+      "gun control",
+      "supreme court (us)",
+      "texas",
+      "nevada",
+      "democratic party",
+      "senate",
+      "house of representatives"
+    ],
+    "collectRun": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T11:00:02.470Z"
+  },
+  {
+    "title": "U.S. Manufacturing Show Signs of a Rebound Thanks to the A.I. Build-Out",
+    "description": "The growth is concentrated in capital-intensive, high-tech sectors like semiconductors, aerospace and defense.",
+    "link": "https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html",
+    "pubDate": "Thu, 03 Dec 2026 10:03:05 +0000",
+    "source": "NY Times",
+    "categories": [
+      "factories and manufacturing",
+      "computer chips",
+      "prices (fares, fees and rates)",
+      "artificial intelligence",
+      "nvidia corporation",
+      "lpl financial",
+      "institute for supply management",
+      "data centers",
+      "3-d printers",
+      "burning glass institute",
+      "national electrical manufacturers assn"
+    ],
+    "collectRun": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T11:00:02.470Z"
+  },
+  {
+    "title": "Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends",
+    "description": "Their bond, forged at a party in 1991, endured for decades although it was tested in recent years amid revelations of Mr. Gates’s ties to Jeffrey Epstein.",
+    "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html",
+    "pubDate": "Wed, 02 Dec 2026 18:55:47 +0000",
+    "source": "NY Times",
+    "categories": [
+      "buffett, warren e",
+      "gates, bill",
+      "philanthropy",
+      "high net worth individuals",
+      "berkshire hathaway inc",
+      "gates, bill and melinda, foundation",
+      "united states"
+    ],
+    "collectRun": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T11:00:02.470Z"
+  },
+  {
+    "title": "Warren Buffett’s Suits? They Were Made in China.",
+    "description": "He traded in his pricey Italian suits for ones made from Dalian Dayang Trands, even convincing Bill Gates to give the brand a try.",
+    "link": "https://www.nytimes.com/2026/12/02/style/warren-buffett-suits.html",
+    "pubDate": "Wed, 02 Dec 2026 22:24:15 +0000",
+    "source": "NY Times",
+    "categories": [
+      "suits (apparel)",
+      "berkshire hathaway inc",
+      "buffett, warren e",
+      "dalian (china)",
+      "omaha (neb)",
+      "fashion and apparel"
+    ],
+    "collectRun": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T11:00:02.470Z"
+  },
+  {
+    "title": "The World Has a Fertilizer Crisis. These Farmers Have a Solution.",
+    "description": "A large-scale program in southern India has spared farmers from shortages of fertilizer by using locally available, natural ingredients.",
+    "link": "https://www.nytimes.com/2026/12/02/business/iran-war-fertilizer-india-farming.html",
+    "pubDate": "Wed, 02 Dec 2026 10:01:12 +0000",
+    "source": "NY Times",
+    "categories": [
+      "fertilizer",
+      "agriculture and farming",
+      "india",
+      "andhra pradesh (india)",
+      "us and israeli attack on iran (2026)",
+      "water pollution",
+      "food"
+    ],
+    "collectRun": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T11:00:02.470Z"
+  },
+  {
+    "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+    "description": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
+    "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+    "pubDate": "Thu, 03 Dec 2026 10:14:34 +0000",
+    "source": "NY Times",
+    "categories": [
+      "russian invasion of ukraine (2022)",
+      "drones (pilotless planes)",
+      "defense and military forces",
+      "fedorov, mykhailo",
+      "bakhmut (ukraine)",
+      "crimea (ukraine)",
+      "donbas (ukraine)",
+      "kupiansk (ukraine)",
+      "kyiv (ukraine)",
+      "russia",
+      "ukraine"
+    ],
+    "collectRun": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T11:00:02.470Z"
+  },
+  {
+    "title": "Huang takes the hot seat",
+    "description": "",
+    "link": "https://www.politico.com/video/2026/12/03/huang-takes-the-hot-seat-2245408",
+    "pubDate": "Thu, 03 Dec 2026 05:45:00 EST",
+    "source": "Politico",
+    "categories": [
+      "politics",
+      "dc",
+      "podcast: playbook"
+    ],
+    "collectRun": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T11:00:02.470Z"
+  },
+  {
+    "title": "Early flu surge sees record number of NHS patients in hospital",
+    "description": "Flu season has started earlier this year, with 3,800 flu patients taking up a hospital bed every night of last week in England.",
+    "link": "https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Thu, 03 Dec 2026 10:39:32 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T11:00:02.470Z"
+  },
+  {
+    "title": "Flock Lays Off Over Quarter of Staff After Nationwide Backlash",
+    "description": "Flock attributed the layoffs to one of the \"most challenging\" years the company has faced.",
+    "link": "https://www.newsweek.com/flock-lays-off-quarter-staff-nationwide-backlash-12789263",
+    "pubDate": "Thu, 03 Dec 2026 05:47:01 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-03T11:00:00.000Z",
+    "collectedAt": "2026-12-03T11:00:02.470Z"
   }
 ]
