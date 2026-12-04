@@ -1,5 +1,18 @@
 [
   {
+    "label": "Russian Nuclear",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "russian",
+      "nuclear",
+      "research",
+      "incident",
+      "centre",
+      "serious"
+    ]
+  },
+  {
     "label": "Hong Kong",
     "count": 5,
     "sources": 5,
@@ -10,19 +23,6 @@
       "abby",
       "choi",
       "husband"
-    ]
-  },
-  {
-    "label": "Russian Nuclear",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "russian",
-      "nuclear",
-      "research",
-      "incident",
-      "centre",
-      "serious"
     ]
   },
   {
