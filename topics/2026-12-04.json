@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Kennedy Center",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "judge",
+      "kennedy",
+      "center",
+      "allows",
+      "close",
+      "renovation"
+    ]
+  },
+  {
     "label": "Russian Nuclear",
     "count": 6,
     "sources": 6,
@@ -26,16 +39,16 @@
     ]
   },
   {
-    "label": "Kennedy Center",
+    "label": "John Bolton",
     "count": 6,
-    "sources": 6,
+    "sources": 5,
     "keywords": [
-      "judge",
-      "kennedy",
-      "center",
-      "allows",
-      "close",
-      "renovation"
+      "john",
+      "bolton",
+      "classified",
+      "documents",
+      "case",
+      "trump"
     ]
   },
   {
@@ -62,19 +75,6 @@
       "five",
       "killed",
       "center"
-    ]
-  },
-  {
-    "label": "John Bolton",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "john",
-      "bolton",
-      "classified",
-      "trump",
-      "faces",
-      "documents"
     ]
   },
   {
