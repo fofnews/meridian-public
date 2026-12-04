@@ -26,6 +26,32 @@
     ]
   },
   {
+    "label": "Nuclear Research",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "nuclear",
+      "research",
+      "russia",
+      "five",
+      "killed",
+      "emergency"
+    ]
+  },
+  {
+    "label": "Judge Blocks",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "arch",
+      "judge",
+      "blocks",
+      "triumphal",
+      "federal"
+    ]
+  },
+  {
     "label": "Returns Exile",
     "count": 3,
     "sources": 3,
@@ -36,19 +62,6 @@
       "exile",
       "gonz",
       "lez"
-    ]
-  },
-  {
-    "label": "Nuclear Research",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "russia",
-      "nuclear",
-      "research",
-      "emergency",
-      "five",
-      "killed"
     ]
   },
   {
@@ -65,6 +78,19 @@
     ]
   },
   {
+    "label": "Strait Hormuz",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "iran",
+      "strait",
+      "hormuz",
+      "war",
+      "150",
+      "claims"
+    ]
+  },
+  {
     "label": "Year Low",
     "count": 3,
     "sources": 2,
@@ -75,19 +101,6 @@
       "tumbles",
       "news",
       "hits"
-    ]
-  },
-  {
-    "label": "Triumphal Arch",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "trump",
-      "triumphal",
-      "arch",
-      "judge",
-      "blocks",
-      "plans"
     ]
   }
 ]
