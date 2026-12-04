@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Jobs November",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "jobs",
+      "november",
+      "000",
+      "unexpectedly",
+      "lost",
+      "labor"
+    ]
+  },
+  {
     "label": "Judge Blocks",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "stealing",
       "lunar",
       "rover"
-    ]
-  },
-  {
-    "label": "Strait Hormuz",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "iran",
-      "strait",
-      "hormuz",
-      "war",
-      "150",
-      "claims"
     ]
   }
 ]
