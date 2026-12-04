@@ -1709,5 +1709,383 @@
     "categories": [],
     "collectRun": "2026-12-04T10:45:00.000Z",
     "collectedAt": "2026-12-04T10:45:01.630Z"
+  },
+  {
+    "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+    "description": "Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.",
+    "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+    "pubDate": "Fri, 04 Dec 2026 10:04:12 +0000",
+    "source": "NY Times",
+    "categories": [
+      "united states politics and government",
+      "boards of directors",
+      "adultery",
+      "international relations",
+      "computer chips",
+      "artificial intelligence",
+      "computers and the internet",
+      "megaspeed international pte ltd",
+      "nvidia corporation",
+      "senate committee on banking",
+      "blunt rochester, lisa",
+      "hagerty, william f",
+      "huang, alice (technology executive)",
+      "huang, jen-hsun",
+      "ricketts, john peter",
+      "trump, donald j",
+      "warnock, raphael g"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+    "description": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.",
+    "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+    "pubDate": "Fri, 04 Dec 2026 10:02:06 +0000",
+    "source": "NY Times",
+    "categories": [
+      "kang wei",
+      "huang, alice (technology executive)",
+      "china",
+      "nvidia corporation",
+      "espionage and intelligence services",
+      "data centers",
+      "artificial intelligence",
+      "frauds and swindling",
+      "huang, jen-hsun",
+      "ministry of state security of the people's republic of china",
+      "suits and litigation (civil)",
+      "international relations",
+      "united states"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "She Lived Out of a Car as a Child. Soon She’ll Lead the Texas Supreme Court.",
+    "description": "The first female chief justice elected to the high court, Maggie Ellis is part of a wave of Democratic judges who could reshape Texas law.",
+    "link": "https://www.nytimes.com/2026/12/04/us/maggie-ellis-texas-supreme-court.html",
+    "pubDate": "Fri, 04 Dec 2026 10:01:51 +0000",
+    "source": "NY Times",
+    "categories": [
+      "supreme courts (state)",
+      "texas"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband",
+    "description": "A subpoena shows that federal investigators are scrutinizing a lawsuit involving the Minnesota Democrat’s husband, Tim Mynett, and a cannabis venture.",
+    "link": "https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html",
+    "pubDate": "Fri, 04 Dec 2026 10:02:29 +0000",
+    "source": "NY Times",
+    "categories": [
+      "united states politics and government",
+      "subpoenas",
+      "campaign finance",
+      "suits and litigation (civil)",
+      "united states attorneys",
+      "federal election commission",
+      "justice department",
+      "omar, ilhan"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
+    "description": "The latest Apple Watch and a new Amazon bracelet use A.I. software to overhear and recap everyday chitchat. In our tests, it unnerved people around us.",
+    "link": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
+    "pubDate": "Fri, 04 Dec 2026 10:02:01 +0000",
+    "source": "NY Times",
+    "categories": [
+      "computers and the internet",
+      "privacy",
+      "software",
+      "artificial intelligence",
+      "wearable computing",
+      "amazon.com inc",
+      "apple inc"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "What France’s Current Political Moment Shares With Its Fascist Past",
+    "description": "In the rising popularity of Marine Le Pen, some see echoes of Vichy.",
+    "link": "https://www.nytimes.com/2026/12/04/magazine/vichy-france-national-rally.html",
+    "pubDate": "Fri, 04 Dec 2026 10:00:42 +0000",
+    "source": "NY Times",
+    "categories": [
+      "world war ii (1939-45)",
+      "france",
+      "national rally (france)",
+      "de gaulle, charles",
+      "le pen, marine",
+      "petain, philippe"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
+    "description": "A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.",
+    "link": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+    "pubDate": "Thu, 03 Dec 2026 23:31:14 +0000",
+    "source": "NY Times",
+    "categories": [
+      "russian invasion of ukraine (2022)",
+      "rumors and misinformation",
+      "propaganda",
+      "macron, emmanuel (1977- )",
+      "burnham, andrew m (1970- )",
+      "russia",
+      "france",
+      "great britain",
+      "kaliningrad (russia)",
+      "crimea (ukraine)"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
+    "description": "The Homeland Security Department said the reporter was a “criminal illegal alien.” The Russian Foreign Ministry denounced the arrest as “unlawful.”",
+    "link": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
+    "pubDate": "Fri, 04 Dec 2026 01:04:24 +0000",
+    "source": "NY Times",
+    "categories": [
+      "united states politics and government",
+      "united states international relations",
+      "immigration and emigration",
+      "media",
+      "channel one (russia)",
+      "state department",
+      "homeland security department",
+      "immigration and customs enforcement (us)",
+      "trump, donald j",
+      "russia"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+    "description": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
+    "link": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+    "pubDate": "Fri, 04 Dec 2026 10:02:55 +0000",
+    "source": "NY Times",
+    "categories": [
+      "fish and other marine life",
+      "fishing, commercial",
+      "el nino southern oscillation",
+      "anchovies",
+      "fish farming",
+      "international trade and world market",
+      "agriculture and farming",
+      "peru",
+      "pacific ocean",
+      "oceans and seas",
+      "prices (fares, fees and rates)",
+      "seafood"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
+    "description": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
+    "link": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
+    "pubDate": "Thu, 03 Dec 2026 21:57:50 +0000",
+    "source": "NY Times",
+    "categories": [
+      "anniversary-175",
+      "archives-informed",
+      "internal-paywall-exempt",
+      "poland",
+      "communism (theory and philosophy)",
+      "newspapers"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Inside the leadership turmoil at a top LGBTQ+ political group",
+    "description": "More than 20 staffers — including half a dozen in leadership — have left the LGBTQ+ Victory Fund and Institute since Evan Low became CEO.",
+    "link": "https://www.politico.com/news/2026/12/04/lgbtq-victory-fund-staff-leadership-01192892",
+    "pubDate": "Fri, 04 Dec 2026 05:55:00 EST",
+    "source": "Politico",
+    "categories": [
+      "politics",
+      "dc",
+      "lgbtq",
+      "evan low",
+      "fundraising"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Huang’s shadow falls on Vance",
+    "description": "",
+    "link": "https://www.politico.com/video/2026/12/04/huangs-shadow-falls-on-vance-2247134",
+    "pubDate": "Fri, 04 Dec 2026 05:45:00 EST",
+    "source": "Politico",
+    "categories": [
+      "politics",
+      "dc",
+      "podcast: playbook"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Britannia Hotels admits safety breaches after woman killed by falling wardrobe",
+    "description": "Chloe Haynes , 21, was found dead in her room at The Britannia Adelphi in Liverpool in 2022.",
+    "link": "https://www.bbc.co.uk/news/articles/ckm2mydr64zmo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Fri, 04 Dec 2026 10:46:54 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Under fire in Washington, Nvidia's Huang finds sympathy in China - Reuters",
+    "description": "Under fire in Washington, Nvidia's Huang finds sympathy in China  Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVsLTVmbXJjU2NKYUtWc21MZndoYkxiLWM5MTB6ajIwQzZvWDZrc042bHQ5ZUNMak5hX1VDZFdIR3YzT1pEMlk4S2hKZmp2bko5ekVFUlB6bGNLdDY5WnZoZlFhMF9IVVhoUUJCYlBpM04yNzkwa0tmT3Rhc3RfbDFnaDN1YkpZLUdDUmswRlR2WGdoakRlcDBXamdGd1FFMmhFTVUyNA?oc=5",
+    "pubDate": "Fri, 04 Dec 2026 09:46:38 GMT",
+    "source": "Reuters",
+    "categories": [],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Appeals Court Blocks Satanic Temple’s Krampus Event at Iowa State Capitol",
+    "description": "Iowa officials have rejected applications from The Satanic Temple to hold holiday celebrations at the Capitol for three years.",
+    "link": "https://www.newsweek.com/satanic-temple-krampus-iowa-12793367",
+    "pubDate": "Fri, 04 Dec 2026 05:51:34 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Judge blocks Trump's massive triumphal arch, says project likely violates federal law",
+    "description": "Judge Tanya Chutkan blocked construction of President Donald Trump's 250-foot triumphal arch near Arlington National Cemetery, finding the project likely unlawful.",
+    "link": "https://www.foxnews.com/politics/judge-blocks-trumps-massive-triumphal-arch-says-project-likely-violates-federal-law",
+    "pubDate": "Fri, 04 Dec 2026 05:42:33 -0500",
+    "source": "Fox News",
+    "categories": [
+      "8b4b27cc-ea11-5625-92e7-901682860da4",
+      "fnc",
+      "fox news",
+      "fox-news/politics",
+      "fox-news/person/donald-trump",
+      "fox-news/us/washington-dc",
+      "fox-news/politics/executive/national-security",
+      "fox-news/politics",
+      "article"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "'Complete and utter disaster': Border sheriff warns Dems could make Biden-era border crisis '100 times worse'",
+    "description": "Rep.-elect Mark Lamb, R-Ariz., says Democrats' immigration agenda could make the border crisis \"100 times worse\" as he heads to the 120th Congress.",
+    "link": "https://www.foxnews.com/politics/complete-utter-disaster-border-sheriff-warns-dems-could-make-biden-era-border-crisis-100-times-worse",
+    "pubDate": "Fri, 04 Dec 2026 04:00:06 -0500",
+    "source": "Fox News",
+    "categories": [
+      "204dabb3-9a7d-5cb5-8d77-93b0ae776e1a",
+      "fnc",
+      "fox news",
+      "fox-news/politics",
+      "fox-news/politics/meet-the-new-congress",
+      "fox-news/politics/elections/house-of-representatives",
+      "fox-news/politics/elections/republicans",
+      "fox-news/person/joe-biden",
+      "fox-news/topic/border-wall",
+      "fox-news/politics",
+      "article"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Amazon reinstates ‘Reagan’ coffee table book after Post report on mysterious ban",
+    "description": "A win for the Gipper!",
+    "link": "https://nypost.com/2026/12/04/us-news/amazon-reinstates-reagan-coffee-table-book-after-post-report-on-mysterious-ban/",
+    "pubDate": "Fri, 04 Dec 2026 06:00:00 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Four Illinois teens charged in Halloween party mass shooting that killed college cheerleader Giana Dettloff",
+    "description": "The Halloween weekend mass shooting killed Illinois college cheerleader Giana Dettloff and wounded eight others.",
+    "link": "https://nypost.com/2026/12/04/us-news/four-illinois-teens-arrested-in-halloween-party-massacre-that-killed-college-cheerleader-giana-dettloff-19/",
+    "pubDate": "Fri, 04 Dec 2026 05:55:53 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Chris Hemsworth rushed at by crazed fan during ‘Avengers: Doomsday’ event in Australia",
+    "description": "The actor was in the middle of a television interview when a man ran at him.",
+    "link": "https://pagesix.com/2026/12/04/celebrity-news/chris-hemsworth-rushed-at-by-crazed-fan-during-avengers-doomsday-event-in-australia/",
+    "pubDate": "Fri, 04 Dec 2026 05:41:04 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Infighting over FAA ground stop continues as public tech worries mount",
+    "description": "“Welcome to Friday the 13th, right?” Homeland Secretary Markwayne Mullin said to kick off an evening press conference to fill in Americans on why all flights not already in the air had been ground-stopped and canceled earlier on that November day. It wasn’t the only Federal Aviation Administration-ordered full ground stop following the terrorist attacks […]",
+    "link": "https://www.washingtonexaminer.com/premium/4821925/ground-stop-gamesmanship-infighting-faa/",
+    "pubDate": "Fri, 04 Dec 2026 10:46:51 +0000",
+    "source": "Washington Examiner",
+    "categories": [
+      "business",
+      "magazine",
+      "magazine - features",
+      "premium",
+      "artificial intelligence",
+      "big tech",
+      "cybersecurity",
+      "federal aviation administration",
+      "markwayne mullin",
+      "sean duffy",
+      "tech",
+      "technology",
+      "trump administration",
+      "washington d.c."
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
+  },
+  {
+    "title": "Mike Love, 1941-2026",
+    "description": "The California of the Beach Boys never quite existed, but Mike Love spent more than 60 years selling it anyway — with a reedy, nasal voice and a lyricist’s eye for the exact details that made the myth feel real. Surfing, cars, girls, and endless summer were the ingredients, and Love was the one who […]",
+    "link": "https://www.washingtonexaminer.com/magazine/4821312/beach-boys-mike-love-obituary/",
+    "pubDate": "Fri, 04 Dec 2026 10:29:07 +0000",
+    "source": "Washington Examiner",
+    "categories": [
+      "entertainment",
+      "magazine",
+      "magazine - obituary",
+      "california",
+      "culture",
+      "music",
+      "obituaries",
+      "pop culture",
+      "summer"
+    ],
+    "collectRun": "2026-12-04T11:00:00.000Z",
+    "collectedAt": "2026-12-04T11:00:01.862Z"
   }
 ]
