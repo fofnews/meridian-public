@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Judge Blocks",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "arch",
+      "judge",
+      "blocks",
+      "triumphal",
+      "federal"
+    ]
+  },
+  {
     "label": "Nuclear Research",
     "count": 4,
     "sources": 4,
@@ -78,29 +91,16 @@
     ]
   },
   {
-    "label": "Judge Blocks",
+    "label": "Judge Allows",
     "count": 4,
-    "sources": 3,
+    "sources": 4,
     "keywords": [
-      "trump",
-      "arch",
       "judge",
-      "blocks",
-      "triumphal",
-      "federal"
-    ]
-  },
-  {
-    "label": "Fort Hood",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "execution",
-      "fort",
-      "hood",
-      "shooter",
-      "appeals",
-      "court"
+      "allows",
+      "kennedy",
+      "center",
+      "closure",
+      "renovation"
     ]
   }
 ]
