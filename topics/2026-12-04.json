@@ -41,6 +41,19 @@
   {
     "label": "John Bolton",
     "count": 6,
+    "sources": 6,
+    "keywords": [
+      "john",
+      "bolton",
+      "classified",
+      "mishandling",
+      "sentenced",
+      "months"
+    ]
+  },
+  {
+    "label": "John Bolton",
+    "count": 6,
     "sources": 5,
     "keywords": [
       "john",
@@ -88,19 +101,6 @@
       "blocks",
       "triumphal",
       "federal"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "trump",
-      "jensen",
-      "huang",
-      "grilling",
-      "defends",
-      "senate"
     ]
   }
 ]
