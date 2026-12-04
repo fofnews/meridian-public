@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "supreme",
+      "court",
+      "execution",
+      "nidal",
+      "hasan",
+      "fort"
+    ]
+  },
+  {
     "label": "Russian Nuclear",
     "count": 6,
     "sources": 6,
@@ -65,16 +78,16 @@
     ]
   },
   {
-    "label": "Supreme Court",
+    "label": "Leaflets Havana",
     "count": 6,
     "sources": 6,
     "keywords": [
-      "supreme",
-      "court",
-      "execution",
-      "nidal",
-      "hasan",
-      "fort"
+      "leaflets",
+      "havana",
+      "free",
+      "elections",
+      "cuba",
+      "calling"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "documents",
       "case",
       "trump"
-    ]
-  },
-  {
-    "label": "Hong Kong",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "murder",
-      "hong",
-      "kong",
-      "abby",
-      "choi",
-      "husband"
     ]
   }
 ]
