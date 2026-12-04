@@ -1,5 +1,18 @@
 [
   {
+    "label": "Hong Kong",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "murder",
+      "hong",
+      "kong",
+      "abby",
+      "choi",
+      "husband"
+    ]
+  },
+  {
     "label": "Russian Nuclear",
     "count": 5,
     "sources": 5,
@@ -10,19 +23,6 @@
       "incident",
       "centre",
       "serious"
-    ]
-  },
-  {
-    "label": "Hong Kong",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "hong",
-      "kong",
-      "murder",
-      "abby",
-      "choi",
-      "husband"
     ]
   },
   {
