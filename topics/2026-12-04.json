@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Russian Nuclear",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "russian",
+      "nuclear",
+      "research",
+      "centre",
+      "incident",
+      "serious"
+    ]
+  },
+  {
     "label": "Returns Exile",
     "count": 3,
     "sources": 3,
@@ -23,19 +36,6 @@
       "exile",
       "gonz",
       "lez"
-    ]
-  },
-  {
-    "label": "Russian Nuclear",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "russian",
-      "nuclear",
-      "research",
-      "centre",
-      "serious",
-      "incident"
     ]
   }
 ]
