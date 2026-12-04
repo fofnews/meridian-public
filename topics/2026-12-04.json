@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Kennedy Center",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "judge",
+      "kennedy",
+      "center",
+      "allows",
+      "close",
+      "renovation"
+    ]
+  },
+  {
     "label": "Hong Kong",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "grilling",
       "defends",
       "senate"
-    ]
-  },
-  {
-    "label": "Judge Allows",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "judge",
-      "allows",
-      "kennedy",
-      "center",
-      "closure",
-      "renovation"
     ]
   }
 ]
