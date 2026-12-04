@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "supreme",
+      "court",
+      "execution",
+      "nidal",
+      "hasan",
+      "fort"
+    ]
+  },
+  {
     "label": "John Bolton",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "abby",
       "choi",
       "husband"
-    ]
-  },
-  {
-    "label": "Research Center",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "nuclear",
-      "research",
-      "russia",
-      "five",
-      "killed",
-      "center"
     ]
   }
 ]
