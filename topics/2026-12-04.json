@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Kennedy Center",
+    "count": 8,
+    "sources": 8,
+    "keywords": [
+      "judge",
+      "kennedy",
+      "center",
+      "allows",
+      "close",
+      "renovation"
+    ]
+  },
+  {
     "label": "Jobs November",
     "count": 7,
     "sources": 7,
@@ -23,19 +36,6 @@
       "000",
       "labor",
       "market"
-    ]
-  },
-  {
-    "label": "Kennedy Center",
-    "count": 7,
-    "sources": 7,
-    "keywords": [
-      "judge",
-      "kennedy",
-      "center",
-      "allows",
-      "close",
-      "renovation"
     ]
   },
   {
