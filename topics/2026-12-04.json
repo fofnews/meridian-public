@@ -1,5 +1,18 @@
 [
   {
+    "label": "Jobs November",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "jobs",
+      "november",
+      "unexpectedly",
+      "000",
+      "labor",
+      "market"
+    ]
+  },
+  {
     "label": "Russian Nuclear",
     "count": 6,
     "sources": 6,
@@ -10,19 +23,6 @@
       "incident",
       "centre",
       "serious"
-    ]
-  },
-  {
-    "label": "Jobs November",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "jobs",
-      "november",
-      "unexpectedly",
-      "000",
-      "economy",
-      "lost"
     ]
   },
   {
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Nasa Contractor",
+    "label": "Jensen Huang",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "nasa",
-      "contractor",
-      "admits",
-      "stealing",
-      "lunar",
-      "rover"
+      "trump",
+      "jensen",
+      "huang",
+      "grilling",
+      "impeachment",
+      "way"
     ]
   }
 ]
