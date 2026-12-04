@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "John Bolton",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "john",
+      "bolton",
+      "trump",
+      "classified",
+      "adviser",
+      "turned"
+    ]
+  },
+  {
     "label": "Judge Blocks",
     "count": 4,
     "sources": 3,
@@ -65,16 +78,16 @@
     ]
   },
   {
-    "label": "John Bolton",
+    "label": "Nasa Contractor",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "trump",
-      "john",
-      "bolton",
-      "adviser",
-      "classified",
-      "turned"
+      "nasa",
+      "contractor",
+      "admits",
+      "stealing",
+      "lunar",
+      "rover"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "war",
       "150",
       "claims"
-    ]
-  },
-  {
-    "label": "Year Low",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "bitcoin",
-      "year",
-      "low",
-      "tumbles",
-      "news",
-      "hits"
     ]
   }
 ]
