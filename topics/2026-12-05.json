@@ -1,15 +1,15 @@
 [
   {
     "label": "Press Secretary",
-    "count": 9,
-    "sources": 8,
+    "count": 10,
+    "sources": 9,
     "keywords": [
       "waltz",
       "press",
       "secretary",
       "trump",
-      "white",
-      "house"
+      "mike",
+      "white"
     ]
   },
   {
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Nidal Hasan",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "nidal",
+      "hasan",
+      "execution",
+      "fort",
+      "hood",
+      "pete"
+    ]
+  },
+  {
     "label": "Fort Hood",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "california",
       "renames",
       "forest"
-    ]
-  },
-  {
-    "label": "Nidal Hasan",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "rejects",
-      "nidal",
-      "hasan",
-      "ditch",
-      "delay",
-      "execution"
     ]
   }
 ]
