@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Pilot Rescued",
+    "count": 9,
+    "sources": 8,
+    "keywords": [
+      "pilot",
+      "rescued",
+      "strait",
+      "hormuz",
+      "goes",
+      "near"
+    ]
+  },
+  {
     "label": "Fort Hood",
     "count": 9,
     "sources": 7,
@@ -88,19 +101,6 @@
       "elections",
       "cuba",
       "calling"
-    ]
-  },
-  {
-    "label": "John Bolton",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "john",
-      "bolton",
-      "classified",
-      "documents",
-      "case",
-      "trump"
     ]
   }
 ]
