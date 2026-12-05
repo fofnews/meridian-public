@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Luigi Mangione",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "luigi",
+      "mangione",
+      "sentence",
+      "years",
+      "suggests",
+      "year"
+    ]
+  },
+  {
     "label": "Fort Hood",
     "count": 3,
     "sources": 3,
@@ -52,6 +65,32 @@
     ]
   },
   {
+    "label": "Nidal Hasan",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "rejects",
+      "nidal",
+      "hasan",
+      "ditch",
+      "delay",
+      "execution"
+    ]
+  },
+  {
+    "label": "Press Secretary",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "waltz",
+      "press",
+      "secretary",
+      "trump",
+      "mike",
+      "zacharia"
+    ]
+  },
+  {
     "label": "Warren Buffett",
     "count": 4,
     "sources": 2,
@@ -62,45 +101,6 @@
       "press",
       "mixed",
       "legacy"
-    ]
-  },
-  {
-    "label": "Reko Diq",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "pakistan",
-      "attack",
-      "mine",
-      "hostages",
-      "reko",
-      "diq"
-    ]
-  },
-  {
-    "label": "Acc Championship",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "miami",
-      "acc",
-      "championship",
-      "wake",
-      "forest",
-      "demon"
-    ]
-  },
-  {
-    "label": "Fort Hood",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "fort",
-      "hood",
-      "nidal",
-      "hasan",
-      "victims",
-      "terrorist"
     ]
   }
 ]
