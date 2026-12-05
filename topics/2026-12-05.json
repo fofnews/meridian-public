@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Luigi Mangione",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "luigi",
+      "mangione",
+      "sentence",
+      "ceo",
+      "hero",
+      "years"
+    ]
+  },
+  {
     "label": "Nidal Hasan",
     "count": 5,
     "sources": 5,
@@ -36,19 +49,6 @@
       "hood",
       "firing",
       "squad"
-    ]
-  },
-  {
-    "label": "Luigi Mangione",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "luigi",
-      "mangione",
-      "sentence",
-      "years",
-      "ceo",
-      "hero"
     ]
   },
   {
