@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "John Wayne",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "john",
+      "wayne",
+      "trump",
+      "california",
+      "forest",
+      "mountain"
+    ]
+  },
+  {
     "label": "Jobs November",
     "count": 7,
     "sources": 7,
@@ -88,19 +101,6 @@
       "testimony",
       "house",
       "closed"
-    ]
-  },
-  {
-    "label": "Russian Nuclear",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "russian",
-      "nuclear",
-      "research",
-      "incident",
-      "centre",
-      "serious"
     ]
   }
 ]
