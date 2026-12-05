@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "John Wayne",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "john",
+      "wayne",
+      "california",
+      "renames",
+      "forest"
+    ]
+  },
+  {
     "label": "Nidal Hasan",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "ditch",
       "delay",
       "execution"
-    ]
-  },
-  {
-    "label": "Nidal Hasan",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "nidal",
-      "hasan",
-      "execution",
-      "pete",
-      "hegseth",
-      "fort"
     ]
   }
 ]
