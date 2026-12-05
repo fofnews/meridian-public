@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Luigi Mangione",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "luigi",
+      "mangione",
+      "sentence",
+      "years",
+      "ceo",
+      "hero"
+    ]
+  },
+  {
     "label": "Held Hostage",
     "count": 4,
     "sources": 4,
@@ -36,19 +49,6 @@
       "pakistan",
       "camp",
       "mine"
-    ]
-  },
-  {
-    "label": "Luigi Mangione",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "luigi",
-      "mangione",
-      "sentence",
-      "years",
-      "suggests",
-      "year"
     ]
   },
   {
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Warren Buffett",
-    "count": 4,
-    "sources": 2,
+    "label": "Nidal Hasan",
+    "count": 3,
+    "sources": 3,
     "keywords": [
-      "warren",
-      "buffett",
-      "free",
-      "press",
-      "mixed",
-      "legacy"
+      "nidal",
+      "hasan",
+      "execution",
+      "pete",
+      "hegseth",
+      "fort"
     ]
   }
 ]
