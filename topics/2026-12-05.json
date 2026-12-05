@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Firing Squad",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "firing",
+      "squad",
+      "nidal",
+      "hasan",
+      "fort",
+      "hood"
+    ]
+  },
+  {
     "label": "Held Hostage",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "firing",
       "squad",
       "set"
-    ]
-  },
-  {
-    "label": "John Wayne",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "john",
-      "wayne",
-      "california",
-      "renames",
-      "forest"
     ]
   }
 ]
