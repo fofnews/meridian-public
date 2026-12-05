@@ -1765,5 +1765,21 @@
     ],
     "collectRun": "2026-12-05T11:45:00.000Z",
     "collectedAt": "2026-12-05T11:45:01.384Z"
+  },
+  {
+    "title": "Annual Review",
+    "description": "It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?",
+    "link": "https://www.nytimes.com/2026/12/05/briefing/annual-review.html",
+    "pubDate": "Sat, 05 Dec 2026 11:46:18 +0000",
+    "source": "NY Times",
+    "categories": [
+      "internal-storyline-no",
+      "internal-open-access-from-nl",
+      "movies",
+      "television",
+      "culture (arts)"
+    ],
+    "collectRun": "2026-12-05T12:00:00.000Z",
+    "collectedAt": "2026-12-05T12:00:01.875Z"
   }
 ]
