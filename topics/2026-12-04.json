@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Strait Hormuz",
+    "count": 10,
+    "sources": 9,
+    "keywords": [
+      "pilot",
+      "strait",
+      "hormuz",
+      "rescued",
+      "near",
+      "goes"
+    ]
+  },
+  {
     "label": "Kennedy Center",
     "count": 9,
     "sources": 9,
@@ -23,19 +36,6 @@
       "close",
       "allows",
       "renovation"
-    ]
-  },
-  {
-    "label": "Pilot Rescued",
-    "count": 9,
-    "sources": 8,
-    "keywords": [
-      "pilot",
-      "rescued",
-      "strait",
-      "hormuz",
-      "goes",
-      "near"
     ]
   },
   {
