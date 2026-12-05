@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "John Wayne",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "john",
+      "wayne",
+      "name",
+      "trump",
+      "california",
+      "county"
+    ]
+  },
+  {
     "label": "Held Hostage",
     "count": 4,
     "sources": 4,
@@ -78,29 +91,16 @@
     ]
   },
   {
-    "label": "Nidal Hasan",
+    "label": "Spy Chief",
     "count": 4,
     "sources": 4,
     "keywords": [
-      "nidal",
-      "hasan",
-      "execution",
-      "fort",
-      "hood",
-      "pete"
-    ]
-  },
-  {
-    "label": "Fort Hood",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "fort",
-      "hood",
-      "executed",
-      "firing",
-      "squad",
-      "set"
+      "chief",
+      "spy",
+      "warns",
+      "mi6",
+      "russia",
+      "cyber"
     ]
   }
 ]
