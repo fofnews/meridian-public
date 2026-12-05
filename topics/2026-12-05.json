@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Luigi Mangione",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "luigi",
+      "mangione",
+      "sentence",
+      "ceo",
+      "hero",
+      "killing"
+    ]
+  },
+  {
     "label": "Firing Squad",
     "count": 8,
     "sources": 6,
@@ -23,19 +36,6 @@
       "hasan",
       "fort",
       "hood"
-    ]
-  },
-  {
-    "label": "Luigi Mangione",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "luigi",
-      "mangione",
-      "sentence",
-      "ceo",
-      "hero",
-      "years"
     ]
   },
   {
@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Nidal Hasan",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "nidal",
+      "hasan",
+      "execution",
+      "fort",
+      "hood",
+      "pete"
+    ]
+  },
+  {
     "label": "Held Hostage",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "pakistan",
       "camp",
       "mine"
-    ]
-  },
-  {
-    "label": "Spy Chief",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "chief",
-      "spy",
-      "warns",
-      "mi6",
-      "russia",
-      "cyber"
     ]
   }
 ]
