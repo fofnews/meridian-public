@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Nidal Hasan",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "nidal",
+      "hasan",
+      "fort",
+      "hood",
+      "army",
+      "execute"
+    ]
+  },
+  {
     "label": "Fort Hood",
     "count": 3,
     "sources": 3,
@@ -23,19 +36,6 @@
       "firing",
       "squad",
       "set"
-    ]
-  },
-  {
-    "label": "Nidal Hasan",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "nidal",
-      "hasan",
-      "army",
-      "execute",
-      "fort",
-      "hood"
     ]
   },
   {
