@@ -1,8 +1,8 @@
 [
   {
     "label": "John Bolton",
-    "count": 10,
-    "sources": 10,
+    "count": 11,
+    "sources": 11,
     "keywords": [
       "bolton",
       "john",
@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Jensen Huang",
+    "count": 8,
+    "sources": 6,
+    "keywords": [
+      "huang",
+      "jensen",
+      "transcript",
+      "testimony",
+      "house",
+      "closed"
+    ]
+  },
+  {
     "label": "Russian Nuclear",
     "count": 6,
     "sources": 6,
@@ -88,19 +101,6 @@
       "incident",
       "centre",
       "serious"
-    ]
-  },
-  {
-    "label": "Leaflets Havana",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "leaflets",
-      "havana",
-      "free",
-      "elections",
-      "cuba",
-      "calling"
     ]
   }
 ]
