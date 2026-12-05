@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Firing Squad",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "firing",
+      "squad",
+      "nidal",
+      "hasan",
+      "fort",
+      "hood"
+    ]
+  },
+  {
     "label": "Nidal Hasan",
     "count": 5,
     "sources": 5,
@@ -49,19 +62,6 @@
       "trump",
       "mike",
       "white"
-    ]
-  },
-  {
-    "label": "Firing Squad",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "firing",
-      "squad",
-      "nidal",
-      "hasan",
-      "fort",
-      "hood"
     ]
   },
   {
