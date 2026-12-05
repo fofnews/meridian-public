@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Firing Squad",
+    "count": 9,
+    "sources": 7,
+    "keywords": [
+      "firing",
+      "squad",
+      "nidal",
+      "hasan",
+      "fort",
+      "hood"
+    ]
+  },
+  {
     "label": "Luigi Mangione",
     "count": 7,
     "sources": 7,
@@ -23,19 +36,6 @@
       "ceo",
       "hero",
       "killing"
-    ]
-  },
-  {
-    "label": "Firing Squad",
-    "count": 8,
-    "sources": 6,
-    "keywords": [
-      "firing",
-      "squad",
-      "nidal",
-      "hasan",
-      "fort",
-      "hood"
     ]
   },
   {
