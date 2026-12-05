@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Fort Hood",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "fort",
+      "hood",
+      "executed",
+      "firing",
+      "squad",
+      "set"
+    ]
+  },
+  {
     "label": "Held Hostage",
     "count": 3,
     "sources": 3,
@@ -36,6 +49,19 @@
       "press",
       "mixed",
       "legacy"
+    ]
+  },
+  {
+    "label": "Reko Diq",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "pakistan",
+      "attack",
+      "mine",
+      "hostages",
+      "reko",
+      "diq"
     ]
   }
 ]
