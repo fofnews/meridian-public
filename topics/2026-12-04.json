@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "John Wayne",
+    "count": 9,
+    "sources": 9,
+    "keywords": [
+      "john",
+      "wayne",
+      "trump",
+      "california",
+      "forest",
+      "national"
+    ]
+  },
+  {
     "label": "Kennedy Center",
     "count": 9,
     "sources": 9,
@@ -49,19 +62,6 @@
       "court",
       "shooter",
       "supreme"
-    ]
-  },
-  {
-    "label": "John Wayne",
-    "count": 7,
-    "sources": 7,
-    "keywords": [
-      "john",
-      "wayne",
-      "trump",
-      "california",
-      "forest",
-      "mountain"
     ]
   },
   {
