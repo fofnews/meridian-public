@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Jensen Huang",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "blanche",
+      "huang",
+      "nvidia",
+      "jensen",
+      "evidence",
+      "todd"
+    ]
+  },
+  {
     "label": "Chuck Schumer",
     "count": 5,
     "sources": 4,
@@ -88,19 +101,6 @@
       "attack",
       "family",
       "yorkers"
-    ]
-  },
-  {
-    "label": "Fort Hood",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "fort",
-      "hood",
-      "execution",
-      "shooter",
-      "nidal",
-      "hasan"
     ]
   }
 ]
