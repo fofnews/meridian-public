@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Fort Hood",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "fort",
+      "hood",
+      "execution",
+      "shooter",
+      "nidal",
+      "hasan"
+    ]
+  },
+  {
     "label": "Subway Attack",
     "count": 3,
     "sources": 3,
@@ -65,6 +78,19 @@
     ]
   },
   {
+    "label": "Big Ten",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "big",
+      "ten",
+      "championship",
+      "curt",
+      "cignetti",
+      "indiana"
+    ]
+  },
+  {
     "label": "Suspected Shark",
     "count": 3,
     "sources": 3,
@@ -75,32 +101,6 @@
       "attack",
       "australia",
       "killed"
-    ]
-  },
-  {
-    "label": "Fort Hood",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "fort",
-      "hood",
-      "supreme",
-      "court",
-      "execution",
-      "shooter"
-    ]
-  },
-  {
-    "label": "Bondi Beach",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "bondi",
-      "shooting",
-      "beach",
-      "one",
-      "year",
-      "australia"
     ]
   }
 ]
