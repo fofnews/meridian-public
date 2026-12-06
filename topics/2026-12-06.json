@@ -1,8 +1,8 @@
 [
   {
     "label": "Hamas Military",
-    "count": 8,
-    "sources": 7,
+    "count": 9,
+    "sources": 8,
     "keywords": [
       "hamas",
       "gaza",
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Suspected Shark",
+    "label": "Storm System",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "surfer",
-      "suspected",
-      "shark",
-      "attack",
-      "australia",
-      "killed"
+      "storm",
+      "multiple",
+      "reported",
+      "system",
+      "pushes",
+      "across"
     ]
   }
 ]
