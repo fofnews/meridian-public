@@ -1,5 +1,18 @@
 [
   {
+    "label": "Hamas Military",
+    "count": 8,
+    "sources": 7,
+    "keywords": [
+      "hamas",
+      "gaza",
+      "strike",
+      "israel",
+      "military",
+      "chief"
+    ]
+  },
+  {
     "label": "Chuck Schumer",
     "count": 7,
     "sources": 7,
@@ -10,19 +23,6 @@
       "democratic",
       "seek",
       "senate"
-    ]
-  },
-  {
-    "label": "Hamas Military",
-    "count": 7,
-    "sources": 6,
-    "keywords": [
-      "hamas",
-      "gaza",
-      "israel",
-      "strike",
-      "military",
-      "chief"
     ]
   },
   {
