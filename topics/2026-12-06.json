@@ -26,16 +26,16 @@
     ]
   },
   {
-    "label": "Nafez Sabih",
-    "count": 4,
+    "label": "Hamas Commander",
+    "count": 5,
     "sources": 4,
     "keywords": [
       "israel",
       "hamas",
       "gaza",
       "strike",
-      "nafez",
-      "sabih"
+      "commander",
+      "nafez"
     ]
   },
   {
@@ -75,6 +75,19 @@
       "court",
       "execution",
       "shooter"
+    ]
+  },
+  {
+    "label": "Bondi Beach",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "bondi",
+      "shooting",
+      "beach",
+      "one",
+      "year",
+      "australia"
     ]
   }
 ]
