@@ -11,5 +11,18 @@
       "press",
       "trump"
     ]
+  },
+  {
+    "label": "Israel Targeted",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "israel",
+      "hamas",
+      "gaza",
+      "targeted",
+      "strike",
+      "killed"
+    ]
   }
 ]
