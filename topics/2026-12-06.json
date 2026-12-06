@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Saudi Arabia",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "saudi",
+      "iran",
+      "arabia",
+      "skyscraper",
+      "capital",
+      "hit"
+    ]
+  },
+  {
     "label": "Chuck Schumer",
     "count": 7,
     "sources": 6,
@@ -62,19 +75,6 @@
       "secretary",
       "trump",
       "white"
-    ]
-  },
-  {
-    "label": "Saudi Arabia",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "saudi",
-      "iran",
-      "arabia",
-      "skyscraper",
-      "capital",
-      "hit"
     ]
   },
   {
