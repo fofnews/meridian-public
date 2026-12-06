@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Subway Attack",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "subway",
+      "chef",
+      "dies",
+      "attack",
+      "family",
+      "yorkers"
+    ]
+  },
+  {
     "label": "Fort Hood",
     "count": 4,
     "sources": 3,
@@ -62,19 +75,6 @@
       "shooter",
       "nidal",
       "hasan"
-    ]
-  },
-  {
-    "label": "Subway Attack",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "subway",
-      "dies",
-      "chef",
-      "family",
-      "attack",
-      "brutally"
     ]
   },
   {
