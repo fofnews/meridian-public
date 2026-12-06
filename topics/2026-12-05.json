@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "John Wayne",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "john",
+      "wayne",
+      "trump",
+      "california",
+      "name",
+      "renames"
+    ]
+  },
+  {
     "label": "Nidal Hasan",
     "count": 5,
     "sources": 5,
@@ -62,19 +75,6 @@
       "trump",
       "mike",
       "white"
-    ]
-  },
-  {
-    "label": "John Wayne",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "john",
-      "wayne",
-      "trump",
-      "california",
-      "name",
-      "forest"
     ]
   },
   {
