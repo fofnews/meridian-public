@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Saudi Arabia",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "saudi",
+      "iran",
+      "arabia",
+      "skyscraper",
+      "capital",
+      "hit"
+    ]
+  },
+  {
     "label": "Jensen Huang",
     "count": 6,
     "sources": 5,
@@ -62,19 +75,6 @@
       "nvidia",
       "evidence",
       "todd"
-    ]
-  },
-  {
-    "label": "Saudi Arabia",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "saudi",
-      "arabia",
-      "iran",
-      "skyscraper",
-      "capital",
-      "hit"
     ]
   },
   {
