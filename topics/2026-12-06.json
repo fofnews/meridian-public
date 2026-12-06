@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Saudi Arabia",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "saudi",
+      "arabia",
+      "iran",
+      "skyscraper",
+      "capital",
+      "hit"
+    ]
+  },
+  {
     "label": "Chuck Schumer",
     "count": 5,
     "sources": 4,
@@ -75,19 +88,6 @@
       "attack",
       "family",
       "yorkers"
-    ]
-  },
-  {
-    "label": "Saudi Arabia",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "iran",
-      "saudi",
-      "arabia",
-      "attack",
-      "backed",
-      "houthis"
     ]
   },
   {
