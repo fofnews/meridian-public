@@ -24,5 +24,18 @@
       "strike",
       "killed"
     ]
+  },
+  {
+    "label": "Fort Hood",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "fort",
+      "hood",
+      "supreme",
+      "court",
+      "execution",
+      "shooter"
+    ]
   }
 ]
