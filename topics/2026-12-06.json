@@ -65,6 +65,32 @@
     ]
   },
   {
+    "label": "Saudi Arabia",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "iran",
+      "saudi",
+      "arabia",
+      "attack",
+      "backed",
+      "houthis"
+    ]
+  },
+  {
+    "label": "Chuck Schumer",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "schumer",
+      "chuck",
+      "retirement",
+      "senate",
+      "leadership",
+      "2028"
+    ]
+  },
+  {
     "label": "Fort Hood",
     "count": 4,
     "sources": 3,
@@ -75,32 +101,6 @@
       "shooter",
       "nidal",
       "hasan"
-    ]
-  },
-  {
-    "label": "Big Ten",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "big",
-      "ten",
-      "championship",
-      "curt",
-      "cignetti",
-      "indiana"
-    ]
-  },
-  {
-    "label": "Storm System",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "storm",
-      "multiple",
-      "reported",
-      "system",
-      "pushes",
-      "across"
     ]
   }
 ]
