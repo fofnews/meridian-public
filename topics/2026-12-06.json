@@ -1,5 +1,18 @@
 [
   {
+    "label": "Nafez Sabih",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "israel",
+      "hamas",
+      "gaza",
+      "strike",
+      "nafez",
+      "sabih"
+    ]
+  },
+  {
     "label": "Mike Waltz",
     "count": 3,
     "sources": 3,
@@ -10,19 +23,6 @@
       "house",
       "press",
       "trump"
-    ]
-  },
-  {
-    "label": "Israel Targeted",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "israel",
-      "hamas",
-      "gaza",
-      "targeted",
-      "strike",
-      "killed"
     ]
   },
   {
