@@ -1861,5 +1861,51 @@
     "categories": [],
     "collectRun": "2026-12-06T11:15:00.000Z",
     "collectedAt": "2026-12-06T11:15:01.322Z"
+  },
+  {
+    "title": "Business secretary warns against laws to slow AI development",
+    "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+    "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sun, 06 Dec 2026 11:14:41 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-06T11:30:00.000Z",
+    "collectedAt": "2026-12-06T11:30:03.863Z"
+  },
+  {
+    "title": "Trump administration begins backtracking on no data centers abroad pledge",
+    "description": "President Donald Trump vowed not to allow U.S. companies to construct data centers abroad last month, but his administration is already moving to reverse this commitment by approving new data center projects in El Salvador and Turkey. The Export-Import Bank of the U.S. and the U.S. Development Finance Corporation, the Trump administration’s arms of developmental […]",
+    "link": "https://www.washingtonexaminer.com/news/white-house/4823981/trump-administration-backtracking-data-centers-abroad-pledge/",
+    "pubDate": "Sun, 06 Dec 2026 11:00:00 +0000",
+    "source": "Washington Examiner",
+    "categories": [
+      "infrastructure",
+      "white house",
+      "world",
+      "artificial intelligence",
+      "data centers",
+      "el salvador",
+      "science and technology",
+      "turkey"
+    ],
+    "collectRun": "2026-12-06T11:30:00.000Z",
+    "collectedAt": "2026-12-06T11:30:03.863Z"
+  },
+  {
+    "title": "The Senate Democrats with rising political stock heading into majority",
+    "description": "A new Congress and new majority means select Senate Democrats are up for promotions within their ranks — and with it, a growing influence not just in Washington but beyond on the national stage. The team assembled by incoming Senate Majority Leader Chuck Schumer (D-NY), who fended off a challenge from progressive Sen. Chris Van […]",
+    "link": "https://www.washingtonexaminer.com/news/senate/4823466/senate-democrats-rising-political-stock-majority-congress/",
+    "pubDate": "Sun, 06 Dec 2026 11:00:00 +0000",
+    "source": "Washington Examiner",
+    "categories": [
+      "senate",
+      "chuck schumer",
+      "congress",
+      "elizabeth warren",
+      "senate democrats",
+      "washington d.c."
+    ],
+    "collectRun": "2026-12-06T11:30:00.000Z",
+    "collectedAt": "2026-12-06T11:30:03.863Z"
   }
 ]
