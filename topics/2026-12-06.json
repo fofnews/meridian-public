@@ -1,5 +1,18 @@
 [
   {
+    "label": "Chuck Schumer",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "chuck",
+      "schumer",
+      "2028",
+      "democratic",
+      "seek",
+      "senate"
+    ]
+  },
+  {
     "label": "Schumer Retire",
     "count": 6,
     "sources": 6,
@@ -13,35 +26,22 @@
     ]
   },
   {
-    "label": "Chuck Schumer",
+    "label": "Hamas Military",
     "count": 6,
-    "sources": 6,
+    "sources": 5,
     "keywords": [
-      "chuck",
-      "schumer",
-      "2028",
-      "seek",
-      "democratic",
-      "election"
-    ]
-  },
-  {
-    "label": "Hamas Commander",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "israel",
       "hamas",
+      "israel",
       "gaza",
       "strike",
-      "commander",
-      "nafez"
+      "military",
+      "chief"
     ]
   },
   {
     "label": "Mike Waltz",
-    "count": 4,
-    "sources": 4,
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "mike",
       "waltz",
