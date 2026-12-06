@@ -13,14 +13,14 @@
     ]
   },
   {
-    "label": "Firing Squad",
-    "count": 9,
-    "sources": 7,
+    "label": "Nidal Hasan",
+    "count": 10,
+    "sources": 8,
     "keywords": [
-      "firing",
-      "squad",
       "nidal",
       "hasan",
+      "firing",
+      "squad",
       "fort",
       "hood"
     ]
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Spy Chief",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "chief",
+      "spy",
+      "warns",
+      "cyber",
+      "british",
+      "mi6"
+    ]
+  },
+  {
     "label": "Press Secretary",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "fort",
       "hood",
       "pete"
-    ]
-  },
-  {
-    "label": "Held Hostage",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "hostage",
-      "killed",
-      "held",
-      "pakistan",
-      "camp",
-      "mine"
     ]
   }
 ]
