@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Mike Waltz",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "mike",
+      "waltz",
+      "press",
+      "secretary",
+      "trump",
+      "fighter"
+    ]
+  },
+  {
     "label": "Chuck Schumer",
     "count": 7,
     "sources": 7,
@@ -65,16 +78,16 @@
     ]
   },
   {
-    "label": "Mike Waltz",
-    "count": 6,
-    "sources": 6,
+    "label": "Israeli Opposition",
+    "count": 5,
+    "sources": 5,
     "keywords": [
-      "mike",
-      "waltz",
-      "press",
-      "secretary",
-      "trump",
-      "white"
+      "israeli",
+      "opposition",
+      "leader",
+      "formed",
+      "government",
+      "gadi"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "chuck",
       "2028",
       "leadership"
-    ]
-  },
-  {
-    "label": "Subway Attack",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "subway",
-      "chef",
-      "dies",
-      "attack",
-      "family",
-      "yorkers"
     ]
   }
 ]
