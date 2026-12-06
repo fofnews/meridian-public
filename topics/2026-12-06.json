@@ -26,29 +26,42 @@
     ]
   },
   {
-    "label": "Schumer Retire",
-    "count": 6,
+    "label": "Chuck Schumer",
+    "count": 7,
     "sources": 6,
     "keywords": [
       "2028",
       "schumer",
-      "retire",
       "chuck",
-      "nearly",
-      "run"
+      "retire",
+      "run",
+      "sen"
     ]
   },
   {
     "label": "Mike Waltz",
-    "count": 5,
-    "sources": 5,
+    "count": 6,
+    "sources": 6,
     "keywords": [
       "mike",
       "waltz",
       "press",
+      "secretary",
       "trump",
-      "white",
-      "house"
+      "white"
+    ]
+  },
+  {
+    "label": "Chuck Schumer",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "schumer",
+      "retirement",
+      "senate",
+      "chuck",
+      "2028",
+      "leadership"
     ]
   },
   {
@@ -75,19 +88,6 @@
       "attack",
       "backed",
       "houthis"
-    ]
-  },
-  {
-    "label": "Chuck Schumer",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "schumer",
-      "chuck",
-      "retirement",
-      "senate",
-      "leadership",
-      "2028"
     ]
   },
   {
