@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Hamas Military",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "hamas",
+      "gaza",
+      "israel",
+      "strike",
+      "military",
+      "chief"
+    ]
+  },
+  {
     "label": "Schumer Retire",
     "count": 6,
     "sources": 6,
@@ -23,19 +36,6 @@
       "chuck",
       "nearly",
       "run"
-    ]
-  },
-  {
-    "label": "Hamas Military",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "hamas",
-      "israel",
-      "gaza",
-      "strike",
-      "military",
-      "chief"
     ]
   },
   {
