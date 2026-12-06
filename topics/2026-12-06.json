@@ -1,8 +1,8 @@
 [
   {
-    "label": "Hamas Military",
-    "count": 9,
-    "sources": 8,
+    "label": "Gaza Strike",
+    "count": 10,
+    "sources": 9,
     "keywords": [
       "hamas",
       "gaza",
@@ -79,8 +79,8 @@
   },
   {
     "label": "Israeli Opposition",
-    "count": 5,
-    "sources": 5,
+    "count": 6,
+    "sources": 6,
     "keywords": [
       "israeli",
       "opposition",
