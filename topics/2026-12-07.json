@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "French Billionaire",
+    "count": 6,
+    "sources": 4,
+    "keywords": [
+      "trial",
+      "french",
+      "billionaire",
+      "slapped",
+      "court",
+      "vincent"
+    ]
+  },
+  {
     "label": "Parental Rights",
     "count": 5,
     "sources": 4,
@@ -88,19 +101,6 @@
       "court",
       "hears",
       "runaway"
-    ]
-  },
-  {
-    "label": "Golden Globes",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "golden",
-      "globes",
-      "2027",
-      "nominations",
-      "dune",
-      "part"
     ]
   }
 ]
