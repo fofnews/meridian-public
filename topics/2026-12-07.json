@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Search Missing",
+    "count": 6,
+    "sources": 4,
+    "keywords": [
+      "mh370",
+      "search",
+      "resumes",
+      "missing",
+      "plane",
+      "years"
+    ]
+  },
+  {
     "label": "Golden Globes",
     "count": 5,
     "sources": 4,
@@ -65,16 +78,16 @@
     ]
   },
   {
-    "label": "Search Missing",
+    "label": "Parental Rights",
     "count": 4,
     "sources": 4,
     "keywords": [
-      "search",
-      "mh370",
-      "resumes",
-      "missing",
-      "plane",
-      "families"
+      "parental",
+      "rights",
+      "supreme",
+      "court",
+      "runaway",
+      "dispute"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "buy",
       "330",
       "million"
-    ]
-  },
-  {
-    "label": "Murderer Swaps",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "daughter",
-      "prison",
-      "murderer",
-      "swaps",
-      "escape",
-      "places"
     ]
   }
 ]
