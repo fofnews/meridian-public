@@ -27,15 +27,41 @@
   },
   {
     "label": "Tesla Spacex",
-    "count": 4,
-    "sources": 4,
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "tesla",
       "spacex",
       "merger",
       "talks",
-      "abandon",
-      "elon"
+      "call",
+      "abandon"
+    ]
+  },
+  {
+    "label": "Search Missing",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "search",
+      "mh370",
+      "resumes",
+      "missing",
+      "plane",
+      "families"
+    ]
+  },
+  {
+    "label": "Golden Globes",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "golden",
+      "globes",
+      "2027",
+      "dune",
+      "part",
+      "three"
     ]
   },
   {
@@ -49,19 +75,6 @@
       "nyc",
       "subway",
       "attack"
-    ]
-  },
-  {
-    "label": "Search Missing",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "search",
-      "mh370",
-      "resumes",
-      "missing",
-      "plane",
-      "families"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "show",
       "displays",
       "growing"
-    ]
-  },
-  {
-    "label": "Golden Globes",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "2027",
-      "golden",
-      "globes",
-      "nominations",
-      "nomination",
-      "hopefuls"
     ]
   }
 ]
