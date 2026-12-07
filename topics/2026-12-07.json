@@ -63,5 +63,18 @@
       "nomination",
       "hopefuls"
     ]
+  },
+  {
+    "label": "Tesla Spacex",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "tesla",
+      "spacex",
+      "merger",
+      "talks",
+      "abandon",
+      "elon"
+    ]
   }
 ]
