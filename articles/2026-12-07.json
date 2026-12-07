@@ -406,5 +406,56 @@
     "categories": [],
     "collectRun": "2026-12-07T06:00:00.000Z",
     "collectedAt": "2026-12-07T06:00:01.345Z"
+  },
+  {
+    "title": "Bomb squad called in after suspicious package sent to Oxfordshire barracks",
+    "description": "Authorities say the area around the Vauxhall Barracks is now safe and police are investigating the incident.",
+    "link": "https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Mon, 07 Dec 2026 04:59:57 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-07T06:15:00.000Z",
+    "collectedAt": "2026-12-07T06:15:01.331Z"
+  },
+  {
+    "title": "Malaysia repatriates more Myanmar nationals as rights groups question process - Reuters",
+    "description": "Malaysia repatriates more Myanmar nationals as rights groups question process  Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVzdKU2R3d2FvYThNclMxZG9UejM4VXFzLUllS29zVEYybmhRcnpfdzVjVld6WVpHRUFNTkZ6aVZ4YV9PQXFad0hKX3loaWFWNTVBc3FBVmVsX3pWaWZCZEZTdWI5M3J3YmJzWXFqUXR3dzlBeEQ2TF9IZk9pd01EZ0QwVVVZT011dk9DQ2R5dVRTV3Z1b1p4NHhDRzJzNVpDNWRLNV9tTW9EdjVPS3UzRVpUa0FURWpQaUdFUGZ4TXFZY0t1emJYdmpLX2RHQQ?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 05:43:16 GMT",
+    "source": "Reuters",
+    "categories": [],
+    "collectRun": "2026-12-07T06:15:00.000Z",
+    "collectedAt": "2026-12-07T06:15:01.331Z"
+  },
+  {
+    "title": "Pair of Texas deputies wounded in hostage standoff released from hospital",
+    "description": "Two Montgomery County deputies wounded in a Texas hostage standoff are home from the hospital, but a sergeant remains in critical condition, officials say.",
+    "link": "https://www.foxnews.com/us/pair-texas-deputies-wounded-hostage-standoff-released-hospital",
+    "pubDate": "Mon, 07 Dec 2026 00:54:31 -0500",
+    "source": "Fox News",
+    "categories": [
+      "cb537a2f-77cb-5131-8e00-88b69dd238d3",
+      "fnc",
+      "fox news",
+      "fox-news/us/us-regions/southwest/texas",
+      "fox-news/us",
+      "fox-news/us/crime/police-and-law-enforcement",
+      "fox-news/crime",
+      "fox-news/health",
+      "fox-news/us",
+      "article"
+    ],
+    "collectRun": "2026-12-07T06:15:00.000Z",
+    "collectedAt": "2026-12-07T06:15:01.331Z"
+  },
+  {
+    "title": "Trump reveals stunning vision for Lincoln Memorial waterfront promenade",
+    "description": "The National Capital Planning Commission is expected to review the proposal at a special meeting Dec. 31.",
+    "link": "https://nypost.com/2026/12/07/us-news/trump-reveals-stunning-vision-for-lincoln-memorial-waterfront-promenade/",
+    "pubDate": "Mon, 07 Dec 2026 01:08:55 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-07T06:15:00.000Z",
+    "collectedAt": "2026-12-07T06:15:01.331Z"
   }
 ]
