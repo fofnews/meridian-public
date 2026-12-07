@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Tesla Spacex",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "tesla",
+      "spacex",
+      "merger",
+      "talks",
+      "abandon",
+      "elon"
+    ]
+  },
+  {
     "label": "Nyc Subway",
     "count": 3,
     "sources": 3,
@@ -52,6 +65,19 @@
     ]
   },
   {
+    "label": "Parental Rights",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "parental",
+      "rights",
+      "supreme",
+      "court",
+      "dispute",
+      "face"
+    ]
+  },
+  {
     "label": "Air Show",
     "count": 3,
     "sources": 3,
@@ -75,32 +101,6 @@
       "nominations",
       "nomination",
       "hopefuls"
-    ]
-  },
-  {
-    "label": "Gadi Eisenkot",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "eisenkot",
-      "netanyahu",
-      "israel",
-      "gadi",
-      "benjamin",
-      "talks"
-    ]
-  },
-  {
-    "label": "Death Penalty",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "death",
-      "penalty",
-      "trial",
-      "buffalo",
-      "gunman",
-      "mass"
     ]
   }
 ]
