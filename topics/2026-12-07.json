@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Gadi Eisenkot",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "eisenkot",
+      "netanyahu",
+      "israel",
+      "gadi",
+      "benjamin",
+      "talks"
+    ]
+  },
+  {
     "label": "Tesla Spacex",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "talks",
       "abandon",
       "elon"
-    ]
-  },
-  {
-    "label": "Eisenkot Government",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "eisenkot",
-      "government",
-      "israel",
-      "stable",
-      "people",
-      "think"
     ]
   }
 ]
