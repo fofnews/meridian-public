@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Murderer Swaps",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "daughter",
+      "prison",
+      "murderer",
+      "swaps",
+      "escape",
+      "places"
+    ]
+  },
+  {
     "label": "Nyc Subway",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "nyc",
       "subway",
       "attack"
-    ]
-  },
-  {
-    "label": "Parental Rights",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "parental",
-      "rights",
-      "supreme",
-      "court",
-      "dispute",
-      "face"
     ]
   }
 ]
