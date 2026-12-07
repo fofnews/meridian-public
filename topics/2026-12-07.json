@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Air Show",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "china",
+      "military",
+      "air",
+      "show",
+      "displays",
+      "growing"
+    ]
+  },
+  {
     "label": "Golden Globes",
     "count": 3,
     "sources": 3,
@@ -75,6 +88,19 @@
       "talks",
       "abandon",
       "elon"
+    ]
+  },
+  {
+    "label": "Eisenkot Government",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "eisenkot",
+      "government",
+      "israel",
+      "stable",
+      "people",
+      "think"
     ]
   }
 ]
