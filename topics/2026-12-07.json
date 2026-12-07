@@ -1,5 +1,18 @@
 [
   {
+    "label": "Thomas Begay",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "navajo",
+      "thomas",
+      "begay",
+      "one",
+      "code",
+      "surviving"
+    ]
+  },
+  {
     "label": "Tesla Spacex",
     "count": 6,
     "sources": 6,
@@ -10,19 +23,6 @@
       "talks",
       "discussions",
       "sec"
-    ]
-  },
-  {
-    "label": "Thomas Begay",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "navajo",
-      "thomas",
-      "begay",
-      "one",
-      "code",
-      "talkers"
     ]
   },
   {
