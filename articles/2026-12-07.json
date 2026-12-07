@@ -1984,5 +1984,81 @@
     ],
     "collectRun": "2026-12-07T11:45:00.000Z",
     "collectedAt": "2026-12-07T11:45:01.235Z"
+  },
+  {
+    "title": "Residents evacuated after a suspicious package was sent to a UK military barracks",
+    "description": "Bomb disposal experts have responded to a suspicious package at a military barracks in England, prompting evacuations",
+    "link": "https://abcnews.com/International/wireStory/residents-evacuated-after-suspicious-package-uk-military-barracks-138717535",
+    "pubDate": "Mon, 07 Dec 2026 06:54:39 -0500",
+    "source": "ABC News",
+    "categories": [
+      "international"
+    ],
+    "collectRun": "2026-12-07T12:00:00.000Z",
+    "collectedAt": "2026-12-07T12:00:01.456Z"
+  },
+  {
+    "title": "Pilot who dropped leaflets over Cuba says he's safe amid Everglades search",
+    "description": "Authorities are searching for Canadian pilot Steven Mylrea after an apparent emergency landing in the Florida Everglades.",
+    "link": "https://www.cbsnews.com/news/canadian-pilot-leaflets-cuba-plane-crash-florida-everglades-120626/",
+    "pubDate": "Mon, 07 Dec 2026 06:48:03 -0500",
+    "source": "CBS News",
+    "categories": [],
+    "collectRun": "2026-12-07T12:00:00.000Z",
+    "collectedAt": "2026-12-07T12:00:01.456Z"
+  },
+  {
+    "title": "Does the US have an exit strategy for the Iran war?",
+    "description": "Despite hectic diplomacy from mediators, no breakthrough appears in sight. So what does Trump do next?",
+    "link": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss",
+    "pubDate": "Mon, 07 Dec 2026 11:29:04 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-07T12:00:00.000Z",
+    "collectedAt": "2026-12-07T12:00:01.456Z"
+  },
+  {
+    "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+    "description": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+    "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Mon, 07 Dec 2026 11:46:54 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-07T12:00:00.000Z",
+    "collectedAt": "2026-12-07T12:00:01.456Z"
+  },
+  {
+    "title": "One of last WW2 Navajo Code Talkers dies",
+    "description": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
+    "link": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Mon, 07 Dec 2026 11:16:10 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-07T12:00:00.000Z",
+    "collectedAt": "2026-12-07T12:00:01.456Z"
+  },
+  {
+    "title": "Olympic legend Gary Hall Jr speaks out against Gavin Newsom, Karen Bass after losing home to LA fires",
+    "description": "Gary Hall Jr. lost all 10 Olympic medals in the Pacific Palisades fire, grabbed only his dog and insulin, and now blames California leaders' failures.",
+    "link": "https://www.foxnews.com/outkick-sports/olympic-legend-gary-hall-jr-speaks-out-against-gavin-newsom-karen-bass-after-losing-home-la-fires",
+    "pubDate": "Mon, 07 Dec 2026 06:47:23 -0500",
+    "source": "Fox News",
+    "categories": [
+      "962be3eb-cafb-552b-a114-6d1694ce3313",
+      "fnc",
+      "fox news",
+      "fox-news/outkick/outkick-sports",
+      "fox-news/sports/olympics",
+      "fox-news/us/la-fires",
+      "fox-news/us/us-regions/west/california",
+      "fox-news/person/gavin-newsom",
+      "fox-news/us/los-angeles",
+      "fox-news/outkick-sports",
+      "article"
+    ],
+    "collectRun": "2026-12-07T12:00:00.000Z",
+    "collectedAt": "2026-12-07T12:00:01.456Z"
   }
 ]
