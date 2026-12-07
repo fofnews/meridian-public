@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "York Times",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "times",
+      "letterboxd",
+      "york",
+      "buy",
+      "330",
+      "million"
+    ]
+  },
+  {
     "label": "Murderer Swaps",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "swaps",
       "escape",
       "places"
-    ]
-  },
-  {
-    "label": "Nyc Subway",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "visas",
-      "family",
-      "nyc",
-      "subway",
-      "attack"
     ]
   }
 ]
