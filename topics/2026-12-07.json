@@ -1,5 +1,18 @@
 [
   {
+    "label": "Tesla Spacex",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "tesla",
+      "spacex",
+      "merger",
+      "talks",
+      "end",
+      "discussions"
+    ]
+  },
+  {
     "label": "Thomas Begay",
     "count": 6,
     "sources": 6,
@@ -10,19 +23,6 @@
       "one",
       "code",
       "surviving"
-    ]
-  },
-  {
-    "label": "Tesla Spacex",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "tesla",
-      "spacex",
-      "merger",
-      "talks",
-      "discussions",
-      "sec"
     ]
   },
   {
