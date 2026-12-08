@@ -1,8 +1,8 @@
 [
   {
     "label": "Ocasio Cortez",
-    "count": 14,
-    "sources": 11,
+    "count": 15,
+    "sources": 12,
     "keywords": [
       "senate",
       "announces",
@@ -14,14 +14,14 @@
   },
   {
     "label": "Frank Miller",
-    "count": 8,
-    "sources": 8,
+    "count": 9,
+    "sources": 9,
     "keywords": [
       "frank",
       "miller",
-      "batman",
       "dies",
       "comic",
+      "batman",
       "book"
     ]
   },
