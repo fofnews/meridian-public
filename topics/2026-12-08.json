@@ -52,6 +52,32 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "supreme",
+      "court",
+      "voter",
+      "registration",
+      "arizona",
+      "case"
+    ]
+  },
+  {
+    "label": "Nancy Pelosi",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "nancy",
+      "pelosi",
+      "farewell",
+      "house",
+      "address",
+      "1st"
+    ]
+  },
+  {
     "label": "Ukraine Aid",
     "count": 3,
     "sources": 3,
@@ -75,19 +101,6 @@
       "afd",
       "premier",
       "saxony"
-    ]
-  },
-  {
-    "label": "Two Years",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "years",
-      "assad",
-      "syria",
-      "two",
-      "optimism",
-      "gives"
     ]
   }
 ]
