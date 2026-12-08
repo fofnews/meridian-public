@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Tesla Spacex",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "tesla",
+      "spacex",
+      "merger",
+      "talks",
+      "call",
+      "biggest"
+    ]
+  },
+  {
     "label": "York Times",
     "count": 6,
     "sources": 6,
@@ -36,19 +49,6 @@
       "buy",
       "330",
       "million"
-    ]
-  },
-  {
-    "label": "Tesla Spacex",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "tesla",
-      "spacex",
-      "merger",
-      "talks",
-      "call",
-      "abandon"
     ]
   },
   {
@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Tiktok Settlement",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "tiktok",
+      "settlement",
+      "trump",
+      "300",
+      "million",
+      "projects"
+    ]
+  },
+  {
     "label": "Space Telescope",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "images",
       "roman",
       "see"
-    ]
-  },
-  {
-    "label": "Search Missing",
-    "count": 6,
-    "sources": 4,
-    "keywords": [
-      "mh370",
-      "search",
-      "resumes",
-      "missing",
-      "plane",
-      "years"
     ]
   }
 ]
