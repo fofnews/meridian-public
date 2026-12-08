@@ -1,15 +1,28 @@
 [
   {
     "label": "Supreme Court",
-    "count": 3,
-    "sources": 3,
+    "count": 4,
+    "sources": 4,
     "keywords": [
       "arizona",
       "citizenship",
-      "voter",
       "supreme",
       "court",
-      "weighs"
+      "proof",
+      "weigh"
+    ]
+  },
+  {
+    "label": "Far Right",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "germany",
+      "afd",
+      "far",
+      "right",
+      "state",
+      "bids"
     ]
   }
 ]
