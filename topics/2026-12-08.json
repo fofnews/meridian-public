@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Frank Miller",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "frank",
+      "miller",
+      "batman",
+      "dies",
+      "comic",
+      "book"
+    ]
+  },
+  {
     "label": "Nvidia Chips",
     "count": 7,
     "sources": 7,
@@ -49,19 +62,6 @@
       "court",
       "proof",
       "weigh"
-    ]
-  },
-  {
-    "label": "Frank Miller",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "frank",
-      "miller",
-      "dies",
-      "batman",
-      "comic",
-      "dark"
     ]
   },
   {
