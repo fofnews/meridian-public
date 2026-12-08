@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Nvidia Chips",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "conspiring",
+      "nvidia",
+      "chips",
+      "china",
+      "megaspeed",
+      "chinese"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 5,
     "sources": 5,
@@ -49,19 +62,6 @@
       "dies",
       "comic",
       "daredevil"
-    ]
-  },
-  {
-    "label": "Nvidia Chips",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "chips",
-      "megaspeed",
-      "conspiring",
-      "nvidia",
-      "china",
-      "chinese"
     ]
   },
   {
