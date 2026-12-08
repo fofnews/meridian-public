@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "White House",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "white",
+      "house",
+      "cheung",
+      "steven",
+      "trump",
+      "communications"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 5,
     "sources": 5,
@@ -75,19 +88,6 @@
       "citizenship",
       "arguments",
       "vote"
-    ]
-  },
-  {
-    "label": "White House",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "white",
-      "house",
-      "steven",
-      "cheung",
-      "trump",
-      "communications"
     ]
   },
   {
