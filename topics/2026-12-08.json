@@ -1,5 +1,18 @@
 [
   {
+    "label": "Ocasio Cortez",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "senate",
+      "ocasio",
+      "cortez",
+      "run",
+      "announces",
+      "2028"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 5,
     "sources": 5,
@@ -10,6 +23,19 @@
       "court",
       "proof",
       "weigh"
+    ]
+  },
+  {
+    "label": "Ukraine Aid",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "troops",
+      "ukraine",
+      "aid",
+      "shutdown",
+      "trump",
+      "pull"
     ]
   },
   {
@@ -75,32 +101,6 @@
       "house",
       "address",
       "1st"
-    ]
-  },
-  {
-    "label": "Ukraine Aid",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "troops",
-      "ukraine",
-      "aid",
-      "shutdown",
-      "trump",
-      "pull"
-    ]
-  },
-  {
-    "label": "Far Right",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "far",
-      "right",
-      "germany",
-      "afd",
-      "premier",
-      "saxony"
     ]
   }
 ]
