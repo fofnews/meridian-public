@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Diverting Nvidia",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "megaspeed",
+      "nvidia",
+      "china",
+      "diverting",
+      "technology",
+      "chinese"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "registration",
       "arizona",
       "laws"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "supreme",
-      "court",
-      "arguments",
-      "proof",
-      "citizenship",
-      "vote"
     ]
   }
 ]
