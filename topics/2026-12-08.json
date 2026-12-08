@@ -1,7 +1,7 @@
 [
   {
     "label": "Ocasio Cortez",
-    "count": 10,
+    "count": 11,
     "sources": 9,
     "keywords": [
       "senate",
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Subway Attack",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "subway",
+      "attack",
+      "nyc",
+      "murder",
+      "year",
+      "old"
+    ]
+  },
+  {
     "label": "Aoc Announces",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "arch",
       "use",
       "officials"
-    ]
-  },
-  {
-    "label": "Far Right",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "germany",
-      "afd",
-      "far",
-      "right",
-      "state",
-      "bids"
     ]
   }
 ]
