@@ -1,7 +1,7 @@
 [
   {
     "label": "Ocasio Cortez",
-    "count": 8,
+    "count": 9,
     "sources": 8,
     "keywords": [
       "senate",
@@ -36,6 +36,19 @@
       "shutdown",
       "trump",
       "pull"
+    ]
+  },
+  {
+    "label": "Aoc Announces",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "aoc",
+      "run",
+      "announces",
+      "senate",
+      "2028",
+      "doesn"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "registration",
       "arizona",
       "case"
-    ]
-  },
-  {
-    "label": "Nancy Pelosi",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "nancy",
-      "pelosi",
-      "farewell",
-      "house",
-      "address",
-      "1st"
     ]
   }
 ]
