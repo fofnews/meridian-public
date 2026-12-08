@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "citizenship",
+      "arizona",
+      "supreme",
+      "court",
+      "proof",
+      "weigh"
+    ]
+  },
+  {
     "label": "Frank Miller",
     "count": 6,
     "sources": 6,
@@ -49,19 +62,6 @@
       "batman",
       "comic",
       "dark"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "citizenship",
-      "arizona",
-      "supreme",
-      "court",
-      "proof",
-      "weigh"
     ]
   },
   {
