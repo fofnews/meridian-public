@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "supreme",
+      "court",
+      "voter",
+      "registration",
+      "arizona",
+      "laws"
+    ]
+  },
+  {
     "label": "Aoc Announces",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "right",
       "state",
       "bids"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "supreme",
-      "court",
-      "voter",
-      "registration",
-      "arizona",
-      "case"
     ]
   }
 ]
