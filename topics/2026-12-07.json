@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "supreme",
+      "court",
+      "parental",
+      "rights",
+      "hears",
+      "laws"
+    ]
+  },
+  {
     "label": "Murderer Swaps",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "300",
       "million",
       "projects"
-    ]
-  },
-  {
-    "label": "Space Telescope",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "nasa",
-      "space",
-      "telescope",
-      "images",
-      "roman",
-      "see"
     ]
   }
 ]
