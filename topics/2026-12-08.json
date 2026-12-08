@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "James Taylor",
+    "count": 6,
+    "sources": 4,
+    "keywords": [
+      "james",
+      "taylor",
+      "fire",
+      "massachusetts",
+      "home",
+      "estate"
+    ]
+  },
+  {
     "label": "Far Right",
     "count": 5,
     "sources": 4,
@@ -88,19 +101,6 @@
       "afd",
       "premier",
       "saxony"
-    ]
-  },
-  {
-    "label": "Aoc Announces",
-    "count": 5,
-    "sources": 3,
-    "keywords": [
-      "aoc",
-      "run",
-      "senate",
-      "2028",
-      "announces",
-      "socialists"
     ]
   }
 ]
