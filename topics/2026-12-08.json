@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Nvidia Chips",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "chips",
+      "megaspeed",
+      "conspiring",
+      "nvidia",
+      "china",
+      "chinese"
+    ]
+  },
+  {
     "label": "James Taylor",
     "count": 6,
     "sources": 4,
@@ -88,19 +101,6 @@
       "diverting",
       "technology",
       "chinese"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "supreme",
-      "court",
-      "voter",
-      "registration",
-      "arizona",
-      "laws"
     ]
   }
 ]
