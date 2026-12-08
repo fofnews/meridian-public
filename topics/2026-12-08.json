@@ -40,7 +40,7 @@
   },
   {
     "label": "Far Right",
-    "count": 4,
+    "count": 5,
     "sources": 4,
     "keywords": [
       "far",
@@ -48,7 +48,7 @@
       "german",
       "state",
       "party",
-      "lead"
+      "since"
     ]
   },
   {
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Subway Attack",
-    "count": 4,
+    "label": "Aoc Announces",
+    "count": 5,
     "sources": 3,
     "keywords": [
-      "subway",
-      "attack",
-      "nyc",
-      "murder",
-      "year",
-      "old"
+      "aoc",
+      "run",
+      "senate",
+      "2028",
+      "announces",
+      "socialists"
     ]
   }
 ]
