@@ -1,8 +1,8 @@
 [
   {
     "label": "Ocasio Cortez",
-    "count": 11,
-    "sources": 9,
+    "count": 12,
+    "sources": 10,
     "keywords": [
       "senate",
       "ocasio",
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "supreme",
+      "court",
+      "arguments",
+      "proof",
+      "citizenship",
+      "vote"
+    ]
+  },
+  {
     "label": "Subway Attack",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "senate",
       "2028",
       "doesn"
-    ]
-  },
-  {
-    "label": "Tiktok Settlement",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "tiktok",
-      "settlement",
-      "trump",
-      "arch",
-      "use",
-      "officials"
     ]
   }
 ]
