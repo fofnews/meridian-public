@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "French Billionaire",
+    "count": 7,
+    "sources": 5,
+    "keywords": [
+      "french",
+      "billionaire",
+      "trial",
+      "slapped",
+      "court",
+      "vincent"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "nominations",
       "leads",
       "2027"
-    ]
-  },
-  {
-    "label": "Tiktok Settlement",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "tiktok",
-      "settlement",
-      "trump",
-      "300",
-      "million",
-      "projects"
     ]
   }
 ]
