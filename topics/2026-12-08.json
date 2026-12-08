@@ -1,13 +1,13 @@
 [
   {
     "label": "Ocasio Cortez",
-    "count": 13,
+    "count": 14,
     "sources": 11,
     "keywords": [
       "senate",
+      "announces",
       "ocasio",
       "cortez",
-      "announces",
       "2028",
       "run"
     ]
@@ -36,6 +36,19 @@
       "court",
       "proof",
       "weigh"
+    ]
+  },
+  {
+    "label": "Frank Miller",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "frank",
+      "miller",
+      "batman",
+      "dies",
+      "comic",
+      "daredevil"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "proof",
       "citizenship",
       "vote"
-    ]
-  },
-  {
-    "label": "Far Right",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "far",
-      "right",
-      "germany",
-      "afd",
-      "premier",
-      "saxony"
     ]
   }
 ]
