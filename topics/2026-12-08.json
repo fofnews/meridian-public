@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Far Right",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "far",
+      "right",
+      "germany",
+      "afd",
+      "premier",
+      "saxony"
+    ]
+  },
+  {
     "label": "Subway Attack",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "murder",
       "year",
       "old"
-    ]
-  },
-  {
-    "label": "Aoc Announces",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "aoc",
-      "run",
-      "announces",
-      "senate",
-      "2028",
-      "doesn"
     ]
   }
 ]
