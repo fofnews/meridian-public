@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Ukraine Aid",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "troops",
+      "ukraine",
+      "pull",
+      "aid",
+      "shutdown",
+      "trump"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 5,
     "sources": 5,
@@ -26,16 +39,16 @@
     ]
   },
   {
-    "label": "Ukraine Aid",
-    "count": 5,
+    "label": "Far Right",
+    "count": 4,
     "sources": 4,
     "keywords": [
-      "troops",
-      "ukraine",
-      "shutdown",
-      "trump",
-      "pull",
-      "aid"
+      "far",
+      "right",
+      "german",
+      "state",
+      "party",
+      "lead"
     ]
   },
   {
@@ -62,19 +75,6 @@
       "arch",
       "use",
       "officials"
-    ]
-  },
-  {
-    "label": "Far Right",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "far",
-      "right",
-      "german",
-      "state",
-      "party",
-      "take"
     ]
   },
   {
