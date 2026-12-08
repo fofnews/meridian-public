@@ -1,15 +1,15 @@
 [
   {
     "label": "Ocasio Cortez",
-    "count": 9,
-    "sources": 8,
+    "count": 10,
+    "sources": 9,
     "keywords": [
       "senate",
       "ocasio",
       "cortez",
-      "run",
       "announces",
-      "2028"
+      "2028",
+      "run"
     ]
   },
   {
@@ -27,15 +27,15 @@
   },
   {
     "label": "Ukraine Aid",
-    "count": 4,
-    "sources": 3,
+    "count": 5,
+    "sources": 4,
     "keywords": [
       "troops",
       "ukraine",
-      "aid",
       "shutdown",
       "trump",
-      "pull"
+      "pull",
+      "aid"
     ]
   },
   {
