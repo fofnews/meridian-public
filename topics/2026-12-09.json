@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Kash Patel",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "patel",
+      "kash",
+      "russia",
+      "fbi",
+      "director",
+      "unannounced"
+    ]
+  },
+  {
     "label": "Outside Ohio",
     "count": 6,
     "sources": 5,
@@ -49,19 +62,6 @@
       "school",
       "fatally",
       "outside"
-    ]
-  },
-  {
-    "label": "Kash Patel",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "patel",
-      "kash",
-      "russia",
-      "unannounced",
-      "trip",
-      "fbi"
     ]
   },
   {
