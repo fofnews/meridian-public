@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Social Media",
+    "count": 4,
+    "sources": 2,
+    "keywords": [
+      "australia",
+      "social",
+      "media",
+      "ban",
+      "reuters",
+      "tiktok"
+    ]
+  },
+  {
     "label": "Lebanon Protests",
     "count": 4,
     "sources": 2,
@@ -88,19 +101,6 @@
       "roads",
       "supporters",
       "block"
-    ]
-  },
-  {
-    "label": "Bill Avert",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "senate",
-      "avert",
-      "shutdown",
-      "text",
-      "bill",
-      "reuters"
     ]
   }
 ]
