@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "citizenship",
+      "arizona",
+      "supreme",
+      "court",
+      "proof",
+      "voter"
+    ]
+  },
+  {
     "label": "Ukraine Aid",
     "count": 7,
     "sources": 6,
@@ -49,19 +62,6 @@
       "aid",
       "government",
       "shutdown"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "citizenship",
-      "arizona",
-      "supreme",
-      "court",
-      "proof",
-      "weigh"
     ]
   },
   {
