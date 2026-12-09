@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "National Guard",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "subway",
+      "attack",
+      "nypd",
+      "deadly",
+      "100",
+      "national"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "citizenship",
       "arguments",
       "vote"
-    ]
-  },
-  {
-    "label": "National Guard",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "nypd",
-      "subway",
-      "attack",
-      "100",
-      "national",
-      "guard"
     ]
   }
 ]
