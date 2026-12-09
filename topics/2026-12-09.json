@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Outside Ohio",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "ohio",
+      "shooting",
+      "school",
+      "girls",
+      "outside",
+      "elementary"
+    ]
+  },
+  {
     "label": "Iran Backed",
     "count": 5,
     "sources": 4,
@@ -88,19 +101,6 @@
       "arabia",
       "houthi",
       "attack"
-    ]
-  },
-  {
-    "label": "Outside Ohio",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "ohio",
-      "school",
-      "shooting",
-      "outside",
-      "elementary",
-      "girls"
     ]
   }
 ]
