@@ -1,5 +1,18 @@
 [
   {
+    "label": "Charged Spying",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "charged",
+      "staff",
+      "spying",
+      "foreign",
+      "office",
+      "man"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 5,
     "sources": 4,
@@ -23,19 +36,6 @@
       "bids",
       "nearly",
       "years"
-    ]
-  },
-  {
-    "label": "Foreign Office",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "charged",
-      "foreign",
-      "office",
-      "staff",
-      "spying",
-      "iranian"
     ]
   },
   {
@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Tax Rich",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "mamdani",
+      "tax",
+      "rich",
+      "rally",
+      "unveils",
+      "plan"
+    ]
+  },
+  {
     "label": "Israel Knesset",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "government",
       "knesset",
       "set"
-    ]
-  },
-  {
-    "label": "Hezbollah Supporters",
-    "count": 5,
-    "sources": 2,
-    "keywords": [
-      "hezbollah",
-      "roads",
-      "lebanon",
-      "protests",
-      "supporters",
-      "block"
     ]
   }
 ]
