@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Federal Reserve",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "federal",
+      "reserve",
+      "trump",
+      "governors",
+      "directly",
+      "meeting"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 4,
     "sources": 3,
@@ -65,19 +78,6 @@
     ]
   },
   {
-    "label": "Federal Reserve",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "federal",
-      "reserve",
-      "trump",
-      "governors",
-      "directly",
-      "reportedly"
-    ]
-  },
-  {
     "label": "Tax Rich",
     "count": 3,
     "sources": 3,
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Israel Knesset",
+    "label": "Iran Backed",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "israel",
-      "vote",
-      "eisenkot",
-      "government",
-      "knesset",
-      "set"
+      "skyscraper",
+      "saudi",
+      "iran",
+      "backed",
+      "houthi",
+      "news"
     ]
   }
 ]
