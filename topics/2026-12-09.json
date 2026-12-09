@@ -1,5 +1,18 @@
 [
   {
+    "label": "Supreme Court",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "country",
+      "supreme",
+      "court",
+      "third",
+      "deportations",
+      "trump"
+    ]
+  },
+  {
     "label": "Foreign Office",
     "count": 4,
     "sources": 4,
@@ -10,19 +23,6 @@
       "staff",
       "spying",
       "iranian"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "country",
-      "supreme",
-      "court",
-      "third",
-      "deportations",
-      "hear"
     ]
   },
   {
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Federal Reserve",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "federal",
+      "reserve",
+      "trump",
+      "governors",
+      "directly",
+      "reportedly"
+    ]
+  },
+  {
     "label": "Israel Knesset",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "ban",
       "reuters",
       "tiktok"
-    ]
-  },
-  {
-    "label": "Lebanon Protests",
-    "count": 4,
-    "sources": 2,
-    "keywords": [
-      "hezbollah",
-      "lebanon",
-      "protests",
-      "roads",
-      "supporters",
-      "block"
     ]
   }
 ]
