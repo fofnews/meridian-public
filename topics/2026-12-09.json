@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Kingdom Tower",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "saudi",
+      "tower",
+      "kingdom",
+      "attack",
+      "arabia",
+      "strike"
+    ]
+  },
+  {
     "label": "Outside Ohio",
     "count": 5,
     "sources": 4,
@@ -88,19 +101,6 @@
       "time",
       "since",
       "speaks"
-    ]
-  },
-  {
-    "label": "Pelosi Bids",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "pelosi",
-      "farewell",
-      "congress",
-      "bids",
-      "nearly",
-      "years"
     ]
   }
 ]
