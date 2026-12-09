@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Outside Ohio",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "ohio",
+      "girls",
+      "shooting",
+      "school",
+      "fatally",
+      "outside"
+    ]
+  },
+  {
     "label": "Charged Spying",
     "count": 5,
     "sources": 5,
@@ -62,19 +75,6 @@
       "attack",
       "arabia",
       "strike"
-    ]
-  },
-  {
-    "label": "Outside Ohio",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "ohio",
-      "shooting",
-      "school",
-      "girls",
-      "outside",
-      "elementary"
     ]
   },
   {
