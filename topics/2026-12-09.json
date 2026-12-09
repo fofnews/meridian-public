@@ -1,5 +1,18 @@
 [
   {
+    "label": "Foreign Office",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "charged",
+      "foreign",
+      "office",
+      "staff",
+      "spying",
+      "iranian"
+    ]
+  },
+  {
     "label": "Pelosi Bids",
     "count": 3,
     "sources": 3,
@@ -10,19 +23,6 @@
       "congress",
       "proud",
       "wounds"
-    ]
-  },
-  {
-    "label": "Charged Spying",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "charged",
-      "spying",
-      "foreign",
-      "office",
-      "staff",
-      "man"
     ]
   }
 ]
