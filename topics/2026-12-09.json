@@ -1,5 +1,18 @@
 [
   {
+    "label": "Federal Reserve",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "federal",
+      "reserve",
+      "trump",
+      "governors",
+      "directly",
+      "meeting"
+    ]
+  },
+  {
     "label": "Charged Spying",
     "count": 5,
     "sources": 5,
@@ -26,6 +39,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "supreme",
+      "court",
+      "trump",
+      "policy",
+      "third",
+      "weighs"
+    ]
+  },
+  {
     "label": "Pelosi Bids",
     "count": 4,
     "sources": 4,
@@ -36,32 +62,6 @@
       "bids",
       "nearly",
       "years"
-    ]
-  },
-  {
-    "label": "Federal Reserve",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "federal",
-      "reserve",
-      "trump",
-      "governors",
-      "directly",
-      "meeting"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "supreme",
-      "court",
-      "trump",
-      "policy",
-      "third",
-      "weighs"
     ]
   },
   {
