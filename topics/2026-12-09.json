@@ -14,15 +14,15 @@
   },
   {
     "label": "Federal Reserve",
-    "count": 6,
-    "sources": 6,
+    "count": 7,
+    "sources": 7,
     "keywords": [
       "federal",
       "reserve",
       "trump",
+      "interest",
       "rates",
-      "governors",
-      "directly"
+      "governors"
     ]
   },
   {
@@ -36,6 +36,19 @@
       "foreign",
       "office",
       "man"
+    ]
+  },
+  {
+    "label": "Supreme Court",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "supreme",
+      "court",
+      "deportations",
+      "countries",
+      "third",
+      "weighs"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "policy",
       "third",
       "weighs"
-    ]
-  },
-  {
-    "label": "Senate Floor",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "mcconnell",
-      "senate",
-      "floor",
-      "time",
-      "since",
-      "speaks"
     ]
   }
 ]
