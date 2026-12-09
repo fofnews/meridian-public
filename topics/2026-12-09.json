@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "supreme",
+      "court",
+      "third",
+      "trump",
+      "deportations",
+      "countries"
+    ]
+  },
+  {
     "label": "Charged Spying",
     "count": 5,
     "sources": 5,
@@ -36,19 +49,6 @@
       "foreign",
       "office",
       "man"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "supreme",
-      "court",
-      "deportations",
-      "countries",
-      "third",
-      "weighs"
     ]
   },
   {
