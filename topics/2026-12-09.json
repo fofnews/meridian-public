@@ -1,5 +1,18 @@
 [
   {
+    "label": "Supreme Court",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "country",
+      "supreme",
+      "court",
+      "third",
+      "deportations",
+      "trump"
+    ]
+  },
+  {
     "label": "Federal Reserve",
     "count": 6,
     "sources": 6,
@@ -10,19 +23,6 @@
       "rates",
       "governors",
       "directly"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "country",
-      "supreme",
-      "court",
-      "third",
-      "deportations",
-      "trump"
     ]
   },
   {
@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Outside Ohio",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "ohio",
+      "school",
+      "shooting",
+      "outside",
+      "elementary",
+      "girls"
+    ]
+  },
+  {
     "label": "Kingdom Tower",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "houthi",
       "attack",
       "landmark"
-    ]
-  },
-  {
-    "label": "Outside Ohio",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "outside",
-      "ohio",
-      "school",
-      "shooting",
-      "elementary",
-      "fatally"
     ]
   }
 ]
