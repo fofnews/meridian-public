@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Kingdom Tower",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "saudi",
+      "tower",
+      "kingdom",
+      "arabia",
+      "houthi",
+      "attack"
+    ]
+  },
+  {
     "label": "Outside Ohio",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "outside",
       "elementary",
       "girls"
-    ]
-  },
-  {
-    "label": "Kingdom Tower",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "saudi",
-      "kingdom",
-      "tower",
-      "houthi",
-      "attack",
-      "landmark"
     ]
   }
 ]
