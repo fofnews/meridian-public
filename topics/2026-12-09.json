@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Senate Floor",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "mcconnell",
+      "senate",
+      "floor",
+      "time",
+      "since",
+      "speaks"
+    ]
+  },
+  {
     "label": "Pelosi Bids",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "bids",
       "nearly",
       "years"
-    ]
-  },
-  {
-    "label": "Kingdom Tower",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "saudi",
-      "tower",
-      "kingdom",
-      "arabia",
-      "houthi",
-      "attack"
     ]
   }
 ]
