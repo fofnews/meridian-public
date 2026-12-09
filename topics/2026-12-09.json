@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "supreme",
+      "court",
+      "trump",
+      "policy",
+      "third",
+      "weighs"
+    ]
+  },
+  {
     "label": "Pelosi Bids",
     "count": 3,
     "sources": 3,
@@ -62,19 +75,6 @@
       "government",
       "knesset",
       "set"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "supreme",
-      "court",
-      "trump",
-      "policy",
-      "third",
-      "outside"
     ]
   },
   {
