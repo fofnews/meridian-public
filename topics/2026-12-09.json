@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Pelosi Bids",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "pelosi",
+      "farewell",
+      "congress",
+      "bids",
+      "nearly",
+      "years"
+    ]
+  },
+  {
     "label": "Foreign Office",
     "count": 4,
     "sources": 4,
@@ -36,19 +49,6 @@
       "policy",
       "third",
       "weighs"
-    ]
-  },
-  {
-    "label": "Pelosi Bids",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "pelosi",
-      "farewell",
-      "bids",
-      "congress",
-      "proud",
-      "wounds"
     ]
   },
   {
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Social Media",
-    "count": 4,
+    "label": "Hezbollah Supporters",
+    "count": 5,
     "sources": 2,
     "keywords": [
-      "australia",
-      "social",
-      "media",
-      "ban",
-      "reuters",
-      "tiktok"
+      "hezbollah",
+      "roads",
+      "lebanon",
+      "protests",
+      "supporters",
+      "block"
     ]
   }
 ]
