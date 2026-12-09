@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Lebanon Protests",
+    "count": 4,
+    "sources": 2,
+    "keywords": [
+      "hezbollah",
+      "lebanon",
+      "protests",
+      "roads",
+      "supporters",
+      "block"
+    ]
+  },
+  {
     "label": "Social Media",
     "count": 3,
     "sources": 2,
@@ -88,19 +101,6 @@
       "ban",
       "reuters",
       "turns"
-    ]
-  },
-  {
-    "label": "Ocasio Cortez",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "ocasio",
-      "cortez",
-      "2028",
-      "choice",
-      "left",
-      "won"
     ]
   }
 ]
