@@ -1,5 +1,18 @@
 [
   {
+    "label": "Supreme Court",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "country",
+      "supreme",
+      "court",
+      "third",
+      "deportations",
+      "trump"
+    ]
+  },
+  {
     "label": "Federal Reserve",
     "count": 5,
     "sources": 5,
@@ -26,16 +39,16 @@
     ]
   },
   {
-    "label": "Supreme Court",
+    "label": "Iran Backed",
     "count": 5,
     "sources": 4,
     "keywords": [
-      "country",
-      "supreme",
-      "court",
-      "third",
-      "deportations",
-      "trump"
+      "skyscraper",
+      "saudi",
+      "iran",
+      "backed",
+      "houthi",
+      "strike"
     ]
   },
   {
@@ -65,19 +78,6 @@
     ]
   },
   {
-    "label": "Iran Backed",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "skyscraper",
-      "saudi",
-      "iran",
-      "backed",
-      "houthi",
-      "attack"
-    ]
-  },
-  {
     "label": "Kingdom Tower",
     "count": 3,
     "sources": 3,
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Tax Rich",
+    "label": "Outside Ohio",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "mamdani",
-      "tax",
-      "rich",
-      "rally",
-      "unveils",
-      "plan"
+      "outside",
+      "ohio",
+      "school",
+      "shooting",
+      "elementary",
+      "fatally"
     ]
   }
 ]
