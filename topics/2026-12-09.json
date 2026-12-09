@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Iran Backed",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "skyscraper",
+      "saudi",
+      "iran",
+      "backed",
+      "houthi",
+      "attack"
+    ]
+  },
+  {
     "label": "Kingdom Tower",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "rally",
       "unveils",
       "plan"
-    ]
-  },
-  {
-    "label": "Iran Backed",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "skyscraper",
-      "saudi",
-      "iran",
-      "backed",
-      "houthi",
-      "news"
     ]
   }
 ]
