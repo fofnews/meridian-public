@@ -1,5 +1,18 @@
 [
   {
+    "label": "Federal Reserve",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "federal",
+      "reserve",
+      "trump",
+      "rates",
+      "governors",
+      "directly"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 6,
     "sources": 5,
@@ -10,19 +23,6 @@
       "third",
       "deportations",
       "trump"
-    ]
-  },
-  {
-    "label": "Federal Reserve",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "federal",
-      "reserve",
-      "trump",
-      "governors",
-      "directly",
-      "meeting"
     ]
   },
   {
