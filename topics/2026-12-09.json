@@ -78,29 +78,29 @@
     ]
   },
   {
-    "label": "Kingdom Tower",
+    "label": "Ultra Orthodox",
     "count": 5,
-    "sources": 4,
+    "sources": 5,
     "keywords": [
-      "saudi",
-      "tower",
-      "kingdom",
-      "attack",
-      "arabia",
-      "strike"
+      "eisenkot",
+      "ultra",
+      "orthodox",
+      "party",
+      "coalition",
+      "deal"
     ]
   },
   {
-    "label": "Iran Backed",
+    "label": "Revenge Dress",
     "count": 5,
-    "sources": 4,
+    "sources": 5,
     "keywords": [
-      "skyscraper",
-      "saudi",
-      "iran",
-      "backed",
-      "houthi",
-      "strike"
+      "revenge",
+      "dress",
+      "princess",
+      "diana",
+      "sells",
+      "auction"
     ]
   }
 ]
