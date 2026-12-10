@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 8,
+    "sources": 7,
+    "keywords": [
+      "supreme",
+      "court",
+      "third",
+      "trump",
+      "deportations",
+      "weighs"
+    ]
+  },
+  {
     "label": "Federal Reserve",
     "count": 7,
     "sources": 7,
@@ -23,19 +36,6 @@
       "interest",
       "rates",
       "governors"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 7,
-    "sources": 7,
-    "keywords": [
-      "supreme",
-      "court",
-      "third",
-      "trump",
-      "deportations",
-      "countries"
     ]
   },
   {
