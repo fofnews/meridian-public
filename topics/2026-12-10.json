@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "State Murder",
+    "count": 9,
+    "sources": 8,
+    "keywords": [
+      "mangione",
+      "state",
+      "murder",
+      "luigi",
+      "judge",
+      "face"
+    ]
+  },
+  {
     "label": "Don Mclean",
     "count": 9,
     "sources": 8,
@@ -23,19 +36,6 @@
       "pie",
       "singer",
       "dies"
-    ]
-  },
-  {
-    "label": "State Murder",
-    "count": 8,
-    "sources": 7,
-    "keywords": [
-      "mangione",
-      "state",
-      "murder",
-      "luigi",
-      "judge",
-      "face"
     ]
   },
   {
