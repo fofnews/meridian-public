@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Nuclear Arsenal",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "putin",
+      "ukraine",
+      "end",
+      "russia",
+      "nuclear",
+      "arsenal"
+    ]
+  },
+  {
     "label": "Israeli Parliament",
     "count": 4,
     "sources": 4,
@@ -78,29 +91,16 @@
     ]
   },
   {
-    "label": "Russian Nuclear",
+    "label": "Trump Named",
     "count": 4,
     "sources": 4,
     "keywords": [
-      "russian",
-      "nuclear",
-      "blast",
-      "scientists",
-      "killed",
-      "project"
-    ]
-  },
-  {
-    "label": "Putin Boasts",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "putin",
-      "ukraine",
-      "russia",
-      "end",
-      "boasts",
-      "nuclear"
+      "trump",
+      "named",
+      "honorary",
+      "fbi",
+      "special",
+      "agent"
     ]
   }
 ]
