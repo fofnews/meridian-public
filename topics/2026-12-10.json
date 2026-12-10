@@ -1,5 +1,18 @@
 [
   {
+    "label": "Luigi Mangione",
+    "count": 6,
+    "sources": 4,
+    "keywords": [
+      "luigi",
+      "mangione",
+      "state",
+      "murder",
+      "judge",
+      "case"
+    ]
+  },
+  {
     "label": "Jensen Huang",
     "count": 5,
     "sources": 4,
@@ -10,19 +23,6 @@
       "house",
       "intelligence",
       "reuters"
-    ]
-  },
-  {
-    "label": "Luigi Mangione",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "luigi",
-      "mangione",
-      "state",
-      "murder",
-      "judge",
-      "case"
     ]
   },
   {
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Crocodiles Used",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "crocodiles",
+      "used",
+      "victims",
+      "disappear",
+      "found",
+      "gang"
+    ]
+  },
+  {
     "label": "Eisenkot Netanyahu",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "interest",
       "land",
       "day"
-    ]
-  },
-  {
-    "label": "Putin Boasts",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "putin",
-      "ukraine",
-      "end",
-      "russia",
-      "news",
-      "boasts"
     ]
   }
 ]
