@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Putin Boasts",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "putin",
+      "ukraine",
+      "russia",
+      "end",
+      "boasts",
+      "nuclear"
+    ]
+  },
+  {
     "label": "Fbi Director",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "challenges",
       "awaiting",
       "israel"
-    ]
-  },
-  {
-    "label": "Interest Rates",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "inflation",
-      "fed",
-      "rates",
-      "interest",
-      "land",
-      "day"
     ]
   }
 ]
