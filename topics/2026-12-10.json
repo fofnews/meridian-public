@@ -63,5 +63,18 @@
       "director",
       "kash"
     ]
+  },
+  {
+    "label": "Interest Rates",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "inflation",
+      "fed",
+      "rates",
+      "interest",
+      "land",
+      "day"
+    ]
   }
 ]
