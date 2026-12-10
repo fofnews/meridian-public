@@ -3932,5 +3932,197 @@
     "categories": [],
     "collectRun": "2026-12-10T13:45:00.000Z",
     "collectedAt": "2026-12-10T13:45:01.703Z"
+  },
+  {
+    "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+    "description": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department.",
+    "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+    "pubDate": "Thu, 10 Dec 2026 08:40:28 -0500",
+    "source": "NPR",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "Nestlé says it was hit by cyberattack, impacting some consumer data",
+    "description": "The company said the data breach impacts information on employees and more.",
+    "link": "https://abcnews.com/US/nestle-hit-cyberattack-impacting-consumer-data/story?id=138814047",
+    "pubDate": "Thu, 10 Dec 2026 08:57:09 -0500",
+    "source": "ABC News",
+    "categories": [
+      "us"
+    ],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "Eisenkot's plan to topple Netanyahu and reset Israeli policy on Gaza, Iran",
+    "description": "Israeli Prime Minister Benjamin Netanyahu's tenure will end if opposition leader Gadi Eisenkot secures the votes needed to oust him. CBS News' Dov Lieber reports.",
+    "link": "https://www.cbsnews.com/video/eisenkots-israel-gaza-iran-netanyahu/",
+    "pubDate": "Thu, 10 Dec 2026 08:48:46 -0500",
+    "source": "CBS News",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "U.S. inflation eased in November, new CPI data shows",
+    "description": "The latest CPI reading comes a day after the Fed announced it would raise interest rates by 0.25 percentage points to combat inflation.",
+    "link": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
+    "pubDate": "Thu, 10 Dec 2026 08:44:23 -0500",
+    "source": "CBS News",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "House votes to fund government through mid-March, sending bill to Senate",
+    "description": "The House overwhelmingly passed a bill Wednesday to fund the government through mid-March, sending the bill to the Senate to avoid a shutdown. Weijia Jiang reports.",
+    "link": "https://www.cbsnews.com/video/house-votes-to-fund-government-through-mid-march-sending-bill-to-senate/",
+    "pubDate": "Thu, 10 Dec 2026 08:40:08 -0500",
+    "source": "CBS News",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates",
+    "description": "Officials sent a decisive message on Wednesday that they are serious about taming inflation even as they maintained they could do so without harming the labor market.",
+    "link": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
+    "pubDate": "Thu, 10 Dec 2026 13:36:09 +0000",
+    "source": "NY Times",
+    "categories": [
+      "united states politics and government",
+      "banking and financial institutions",
+      "united states economy",
+      "federal reserve system",
+      "warsh, kevin m",
+      "trump, donald j",
+      "interest rates"
+    ],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "Inflation cooled a little in November due to a decline in energy prices",
+    "description": "Inflation cooled slightly as expected last month, as falling gas prices helped ease price pressures, the Bureau of Labor Statistics reported Thursday morning.",
+    "link": "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
+    "pubDate": "Thu, 10 Dec 2026 13:39:48 GMT",
+    "source": "NBC News",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "Ran out of Uncrustables? These tools let you make your own crustless PB&Js",
+    "description": "Smucker’s warned of a possible Uncrustables shortage, but you can make your own crustless peanut butter and jelly sandwiches at home with these cutters and sealers.",
+    "link": "https://www.nbcnews.com/select/shopping/crustless-sandwich-maker-tools-sale-2026-rcna613773",
+    "pubDate": "Wed, 09 Dec 2026 21:10:16 GMT",
+    "source": "NBC News",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "Only 1 in 10 large firms use frontier AI for cyber defence despite hacker fears, survey shows - Reuters",
+    "description": "Only 1 in 10 large firms use frontier AI for cyber defence despite hacker fears, survey shows  Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT2QydEh0VWJaWnVzc3VaUlVDb2lkYmNiMkc1Qm84WC0xZkduc3MxTW9XNUVCVC0tMTkwOWZqVWF6ZFZBcFdzWkR5Z0dOclBJejhzTzM1Wml4dmtoZElUOWRZSU5xWFotdXBlNDdOdXhRMHJLc3VxcFIyT1dBc3FKQWx6dE1vX0ZDYkVOc3lRUVFkQjE4QkJ1SFpoTnVyQmZ0TFVLVzI1TFJDdVA0enV3bmhUbGdxRjFpdGtTcTB3aTlvYnFoMHZKd2R2NnI?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 10:55:05 GMT",
+    "source": "Reuters",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator - Reuters",
+    "description": "Getty Images loses appeal in UK copyright lawsuit over AI image generator  Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 12:35:31 GMT",
+    "source": "Reuters",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "Kroger Is Closing Stores While Planning 110 New Locations",
+    "description": "The supermarket chain announced plans to open 110 additional stores",
+    "link": "https://www.newsweek.com/kroger-is-closing-stores-while-planning-110-new-locations-12811972",
+    "pubDate": "Thu, 10 Dec 2026 08:53:06 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
+    "description": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
+    "link": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
+    "pubDate": "Thu, 10 Dec 2026 13:46:00 GMT",
+    "source": "Wall Street Journal",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "NY woman, 23, dies in surgery to donate liver to save mom’s life: ‘She left this world a hero’",
+    "description": "“Her final act was one of extraordinary love, courage, and selflessness — giving a part of herself to save her mother’s life.”",
+    "link": "https://nypost.com/2026/12/10/us-news/ny-woman-23-dies-in-surgery-to-donate-liver-to-save-moms-life-she-left-this-world-a-hero/",
+    "pubDate": "Thu, 10 Dec 2026 08:54:59 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "Inflation cools slightly in November but remains stubbornly high over the year",
+    "description": "Inflation pulled back slightly in November as oil prices fell.",
+    "link": "https://nypost.com/2026/12/10/business/inflation-cools-slightly-in-november-but-remains-stubbornly-high-over-the-year/",
+    "pubDate": "Thu, 10 Dec 2026 08:45:55 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "Trump says he’s ‘very deeply attracted to’ MAGA radio host",
+    "description": "President Donald Trump blew up on the internet on Wednesday evening after musing about his relationship with conservative radio host Sid Rosenberg, quipping that he is “deeply attracted” to his longtime friend. Trump said he has known Rosenberg, a fellow New Yorker who hosts Sid and Friends in the Morning and Sid Sports Sunday and […]",
+    "link": "https://www.washingtonexaminer.com/news/white-house/4829323/trump-deeply-attracted-maga-radio-host-sid-rosenberg/",
+    "pubDate": "Thu, 10 Dec 2026 13:36:31 +0000",
+    "source": "Washington Examiner",
+    "categories": [
+      "white house",
+      "donald trump",
+      "entertainment",
+      "new york city",
+      "radio",
+      "washington d.c."
+    ],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "Dario Amodei named Time Person of the Year",
+    "description": "Time magazine released its annual Person of the Year on Thursday, naming Anthropic CEO Dario Amodei as its winner and touting him for leading “an epoch-­defining” artificial intelligence race. Amodei gained notice over the fall, when one of his employees resigned from Anthropic over claims that “the people building AI earnestly believe that it could […]",
+    "link": "https://www.washingtonexaminer.com/policy/technology/4829343/dario-amodei-time-person-of-the-year/",
+    "pubDate": "Thu, 10 Dec 2026 13:23:11 +0000",
+    "source": "Washington Examiner",
+    "categories": [
+      "entertainment",
+      "technology",
+      "anthropic",
+      "artificial intelligence"
+    ],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
+  },
+  {
+    "title": "Fed Hikes Rates a Quarter Point for 2nd Time in 2026 - Newsmax",
+    "description": "Fed Hikes Rates a Quarter Point for 2nd Time in 2026  Newsmax",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUldsbXQwSEVvbTVxMkQ2MGhYU090OEZKbi16NWQtR01DWklHQVI0VTBpd2pyVDBQdUY3YWs3a2hlMHBWVDFiY0w0Nmlad0hvV21LQkcxUXlZY003UGRKYTVQbmh6WHFFM0Nsenk1MGhJMV9oZm5Ob2JmaWUzOFp2aFBXWl9pOWpRa1NNWW9LOGxuYVAxYy03c2Z3UzVfYk5LQWVUREhBX1hhdw?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 19:08:33 GMT",
+    "source": "Newsmax",
+    "categories": [],
+    "collectRun": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-10T14:00:01.750Z"
   }
 ]
