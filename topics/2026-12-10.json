@@ -1,5 +1,18 @@
 [
   {
+    "label": "Jensen Huang",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "nvidia",
+      "jensen",
+      "huang",
+      "house",
+      "intelligence",
+      "reuters"
+    ]
+  },
+  {
     "label": "Israeli Parliament",
     "count": 4,
     "sources": 4,
@@ -23,19 +36,6 @@
       "annual",
       "conference",
       "faces"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "jensen",
-      "huang",
-      "nvidia",
-      "house",
-      "panel",
-      "hearing"
     ]
   },
   {
