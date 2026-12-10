@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Trump Named",
-    "count": 3,
-    "sources": 3,
+    "label": "Named Time",
+    "count": 4,
+    "sources": 4,
     "keywords": [
-      "trump",
       "named",
-      "honorary",
-      "fbi",
-      "special",
-      "agent"
+      "time",
+      "person",
+      "year",
+      "dario",
+      "amodei"
     ]
   }
 ]
