@@ -1,15 +1,15 @@
 [
   {
     "label": "Israeli Parliament",
-    "count": 3,
-    "sources": 3,
+    "count": 4,
+    "sources": 4,
     "keywords": [
       "government",
       "israeli",
-      "parliament",
       "eisenkot",
       "netanyahu",
-      "vote"
+      "vote",
+      "parliament"
     ]
   }
 ]
