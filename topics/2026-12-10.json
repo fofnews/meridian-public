@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Don Mclean",
+    "count": 9,
+    "sources": 8,
+    "keywords": [
+      "don",
+      "mclean",
+      "american",
+      "pie",
+      "singer",
+      "dies"
+    ]
+  },
+  {
     "label": "State Murder",
     "count": 8,
     "sources": 7,
@@ -23,19 +36,6 @@
       "luigi",
       "judge",
       "face"
-    ]
-  },
-  {
-    "label": "Don Mclean",
-    "count": 8,
-    "sources": 7,
-    "keywords": [
-      "don",
-      "mclean",
-      "american",
-      "pie",
-      "singer",
-      "songwriter"
     ]
   },
   {
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Gadi Eisenkot",
+    "count": 7,
+    "sources": 5,
+    "keywords": [
+      "israel",
+      "eisenkot",
+      "gadi",
+      "prime",
+      "minister",
+      "netanyahu"
+    ]
+  },
+  {
     "label": "Luigi Mangione",
     "count": 7,
     "sources": 5,
@@ -88,19 +101,6 @@
       "iran",
       "read",
       "speech"
-    ]
-  },
-  {
-    "label": "Prime Minister",
-    "count": 6,
-    "sources": 4,
-    "keywords": [
-      "israel",
-      "eisenkot",
-      "prime",
-      "minister",
-      "gadi",
-      "become"
     ]
   }
 ]
