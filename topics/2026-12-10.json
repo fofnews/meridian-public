@@ -11,5 +11,18 @@
       "vote",
       "parliament"
     ]
+  },
+  {
+    "label": "Luigi Mangione",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "luigi",
+      "mangione",
+      "state",
+      "murder",
+      "judge",
+      "consider"
+    ]
   }
 ]
