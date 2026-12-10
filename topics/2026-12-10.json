@@ -13,6 +13,45 @@
     ]
   },
   {
+    "label": "Ukraine War",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "putin",
+      "ukraine",
+      "war",
+      "annual",
+      "conference",
+      "faces"
+    ]
+  },
+  {
+    "label": "Jensen Huang",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "jensen",
+      "huang",
+      "nvidia",
+      "house",
+      "panel",
+      "hearing"
+    ]
+  },
+  {
+    "label": "Luigi Mangione",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "luigi",
+      "mangione",
+      "state",
+      "murder",
+      "judge",
+      "consider"
+    ]
+  },
+  {
     "label": "Fbi Director",
     "count": 3,
     "sources": 3,
@@ -23,45 +62,6 @@
       "confirms",
       "director",
       "kash"
-    ]
-  },
-  {
-    "label": "Ukraine War",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "putin",
-      "ukraine",
-      "war",
-      "faces",
-      "marathon",
-      "annual"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "nvidia",
-      "jensen",
-      "huang",
-      "house",
-      "panel",
-      "hearing"
-    ]
-  },
-  {
-    "label": "Luigi Mangione",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "luigi",
-      "mangione",
-      "state",
-      "murder",
-      "judge",
-      "consider"
     ]
   }
 ]
