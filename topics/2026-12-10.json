@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Luigi Mangione",
+    "count": 7,
+    "sources": 5,
+    "keywords": [
+      "luigi",
+      "mangione",
+      "state",
+      "murder",
+      "judge",
+      "case"
+    ]
+  },
+  {
     "label": "Dario Amodei",
     "count": 5,
     "sources": 5,
@@ -23,19 +36,6 @@
       "time",
       "person",
       "year"
-    ]
-  },
-  {
-    "label": "Luigi Mangione",
-    "count": 6,
-    "sources": 4,
-    "keywords": [
-      "luigi",
-      "mangione",
-      "state",
-      "murder",
-      "judge",
-      "case"
     ]
   },
   {
@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Russian Nuclear",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "russian",
+      "nuclear",
+      "blast",
+      "scientists",
+      "killed",
+      "project"
+    ]
+  },
+  {
     "label": "Putin Boasts",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "end",
       "boasts",
       "nuclear"
-    ]
-  },
-  {
-    "label": "Fbi Hack",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "fbi",
-      "hack",
-      "white",
-      "house",
-      "staff",
-      "shinyhunters"
     ]
   }
 ]
