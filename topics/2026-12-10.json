@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Special Agent",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "trump",
+      "fbi",
+      "special",
+      "agent",
+      "honorary",
+      "named"
+    ]
+  },
+  {
     "label": "Luigi Mangione",
     "count": 7,
     "sources": 5,
@@ -36,19 +49,6 @@
       "murder",
       "judge",
       "case"
-    ]
-  },
-  {
-    "label": "Special Agent",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "trump",
-      "honorary",
-      "fbi",
-      "special",
-      "agent",
-      "named"
     ]
   },
   {
