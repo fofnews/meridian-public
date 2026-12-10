@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Eisenkot Netanyahu",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "eisenkot",
+      "netanyahu",
+      "iran",
+      "challenges",
+      "awaiting",
+      "israel"
+    ]
+  },
+  {
     "label": "Interest Rates",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "russia",
       "news",
       "boasts"
-    ]
-  },
-  {
-    "label": "Eisenkot Government",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "eisenkot",
-      "government",
-      "form",
-      "israeli",
-      "vote",
-      "clinches"
     ]
   }
 ]
