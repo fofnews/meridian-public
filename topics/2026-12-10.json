@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Special Agent",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "honorary",
+      "fbi",
+      "special",
+      "agent",
+      "named"
+    ]
+  },
+  {
     "label": "Dario Amodei",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "netanyahu",
       "vote",
       "parliament"
-    ]
-  },
-  {
-    "label": "Trump Named",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "trump",
-      "named",
-      "honorary",
-      "fbi",
-      "special",
-      "agent"
     ]
   }
 ]
