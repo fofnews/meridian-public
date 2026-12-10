@@ -1,5 +1,18 @@
 [
   {
+    "label": "Don Mclean",
+    "count": 10,
+    "sources": 9,
+    "keywords": [
+      "don",
+      "mclean",
+      "american",
+      "pie",
+      "singer",
+      "dies"
+    ]
+  },
+  {
     "label": "Prime Minister",
     "count": 9,
     "sources": 8,
@@ -23,19 +36,6 @@
       "luigi",
       "judge",
       "face"
-    ]
-  },
-  {
-    "label": "Don Mclean",
-    "count": 9,
-    "sources": 8,
-    "keywords": [
-      "don",
-      "mclean",
-      "american",
-      "pie",
-      "singer",
-      "dies"
     ]
   },
   {
