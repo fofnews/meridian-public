@@ -1,5 +1,18 @@
 [
   {
+    "label": "Prime Minister",
+    "count": 8,
+    "sources": 7,
+    "keywords": [
+      "prime",
+      "minister",
+      "eisenkot",
+      "israel",
+      "netanyahu",
+      "gadi"
+    ]
+  },
+  {
     "label": "State Murder",
     "count": 8,
     "sources": 7,
@@ -52,16 +65,16 @@
     ]
   },
   {
-    "label": "Prime Minister",
+    "label": "Gadi Eisenkot",
     "count": 6,
     "sources": 5,
     "keywords": [
-      "prime",
-      "minister",
-      "israel",
+      "gadi",
       "eisenkot",
-      "netanyahu",
-      "parliament"
+      "israel",
+      "iran",
+      "read",
+      "speech"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "house",
       "intelligence",
       "reuters"
-    ]
-  },
-  {
-    "label": "Nuclear Arsenal",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "putin",
-      "ukraine",
-      "end",
-      "russia",
-      "nuclear",
-      "arsenal"
     ]
   }
 ]
