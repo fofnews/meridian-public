@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Dario Amodei",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "dario",
+      "amodei",
+      "named",
+      "time",
+      "person",
+      "year"
+    ]
+  },
+  {
     "label": "Luigi Mangione",
     "count": 7,
     "sources": 5,
@@ -36,19 +49,6 @@
       "special",
       "agent",
       "named"
-    ]
-  },
-  {
-    "label": "Dario Amodei",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "dario",
-      "amodei",
-      "named",
-      "time",
-      "person",
-      "year"
     ]
   },
   {
