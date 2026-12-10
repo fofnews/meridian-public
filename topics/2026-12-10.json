@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Slightly November",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "inflation",
+      "slightly",
+      "november",
+      "high",
+      "remains",
+      "stubbornly"
+    ]
+  },
+  {
     "label": "Trump Named",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "fbi",
       "special",
       "agent"
-    ]
-  },
-  {
-    "label": "Fbi Director",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "fbi",
-      "patel",
-      "russia",
-      "confirms",
-      "director",
-      "kash"
     ]
   }
 ]
