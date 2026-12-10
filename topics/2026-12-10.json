@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "State Murder",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "mangione",
+      "state",
+      "murder",
+      "luigi",
+      "face",
+      "trial"
+    ]
+  },
+  {
     "label": "Israeli Parliament",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "confirms",
       "director",
       "kash"
-    ]
-  },
-  {
-    "label": "Crocodiles Used",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "crocodiles",
-      "used",
-      "victims",
-      "disappear",
-      "found",
-      "gang"
     ]
   }
 ]
