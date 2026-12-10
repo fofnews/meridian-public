@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Prime Minister",
+    "count": 6,
+    "sources": 4,
+    "keywords": [
+      "israel",
+      "eisenkot",
+      "prime",
+      "minister",
+      "gadi",
+      "become"
+    ]
+  },
+  {
     "label": "Ukraine War",
     "count": 5,
     "sources": 4,
@@ -88,19 +101,6 @@
       "annual",
       "conference",
       "faces"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "nvidia",
-      "jensen",
-      "huang",
-      "house",
-      "intelligence",
-      "reuters"
     ]
   }
 ]
