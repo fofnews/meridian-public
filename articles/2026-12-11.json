@@ -696,5 +696,46 @@
     "categories": [],
     "collectRun": "2026-12-11T07:15:00.000Z",
     "collectedAt": "2026-12-11T07:15:01.984Z"
+  },
+  {
+    "title": "UK economy sees no growth in October",
+    "description": "Growth in the production and construction sectors was offset by a fall in the dominant services sector.",
+    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Fri, 11 Dec 2026 07:25:08 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-11T07:30:00.000Z",
+    "collectedAt": "2026-12-11T07:30:05.599Z"
+  },
+  {
+    "title": "Trump bestowed with honorary FBI special agent title at National Academy graduation",
+    "description": "FBI Director Kash Patel presented President Trump with a framed badge and plaque at Quantico, declaring him \"Special Agent Donald J. Trump\" before graduates.",
+    "link": "https://www.foxnews.com/politics/trump-bestowed-honorary-fbi-special-agent-title-national-academy-graduation",
+    "pubDate": "Fri, 11 Dec 2026 02:16:43 -0500",
+    "source": "Fox News",
+    "categories": [
+      "b936cd8d-74e7-592f-bc41-f6c3f707250c",
+      "fnc",
+      "fox news",
+      "fox-news/politics",
+      "fox-news/person/donald-trump",
+      "fox-news/person/kash-patel",
+      "fox-news/tech/topics/fbi",
+      "fox-news/politics/attorney-general",
+      "fox-news/politics",
+      "article"
+    ],
+    "collectRun": "2026-12-11T07:30:00.000Z",
+    "collectedAt": "2026-12-11T07:30:05.599Z"
+  },
+  {
+    "title": "Quentin Tarantino says it’s hard to find ‘real men’ to cast in movies, unlike actors of previous generations",
+    "description": "Tarantino said he respects actors who bring a long record of life experience with them as they enter the entertainment world.",
+    "link": "https://pagesix.com/2026/12/11/entertainment/quentin-tarantino-says-its-hard-to-find-real-men-to-cast-in-movies-unlike-actors-of-previous-generations/",
+    "pubDate": "Fri, 11 Dec 2026 02:16:06 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-11T07:30:00.000Z",
+    "collectedAt": "2026-12-11T07:30:05.599Z"
   }
 ]
