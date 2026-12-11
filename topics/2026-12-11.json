@@ -1,21 +1,8 @@
 [
   {
-    "label": "Ukraine Capital",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "car",
-      "kyiv",
-      "ukraine",
-      "capital",
-      "mayor",
-      "explodes"
-    ]
-  },
-  {
     "label": "Punch Monkey",
-    "count": 4,
-    "sources": 4,
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "punch",
       "monkey",
@@ -23,6 +10,19 @@
       "japan",
       "zoo",
       "internet"
+    ]
+  },
+  {
+    "label": "Ukraine Capital",
+    "count": 6,
+    "sources": 4,
+    "keywords": [
+      "kyiv",
+      "car",
+      "ukraine",
+      "capital",
+      "mayor",
+      "reuters"
     ]
   },
   {
