@@ -1,5 +1,18 @@
 [
   {
+    "label": "Funding Bill",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "shutdown",
+      "senate",
+      "bill",
+      "vote",
+      "government",
+      "funding"
+    ]
+  },
+  {
     "label": "Monkey Dies",
     "count": 6,
     "sources": 5,
@@ -10,19 +23,6 @@
       "zoo",
       "japan",
       "internet"
-    ]
-  },
-  {
-    "label": "Funding Bill",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "shutdown",
-      "senate",
-      "vote",
-      "bill",
-      "government",
-      "funding"
     ]
   },
   {
@@ -78,29 +78,29 @@
     ]
   },
   {
-    "label": "Netanyahu Ouster",
+    "label": "Amtrak Train",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "netanyahu",
-      "ouster",
-      "israeli",
-      "trump",
-      "time",
-      "palestinians"
+      "biden",
+      "reporter",
+      "amtrak",
+      "shuts",
+      "interview",
+      "train"
     ]
   },
   {
-    "label": "Can Eisenkot",
+    "label": "Vice President",
     "count": 3,
-    "sources": 2,
+    "sources": 3,
     "keywords": [
-      "eisenkot",
-      "can",
-      "netanyahu",
-      "trump",
-      "match",
-      "closeness"
+      "indonesia",
+      "vice",
+      "president",
+      "picks",
+      "agriculture",
+      "minister"
     ]
   }
 ]
