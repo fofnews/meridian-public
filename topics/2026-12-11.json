@@ -1,15 +1,28 @@
 [
   {
-    "label": "Putin Agreed",
-    "count": 9,
-    "sources": 9,
+    "label": "Holiday Ceasefire",
+    "count": 11,
+    "sources": 11,
     "keywords": [
       "trump",
       "holiday",
       "ukraine",
       "putin",
       "ceasefire",
-      "agreed"
+      "russia"
+    ]
+  },
+  {
+    "label": "Multiple Victims",
+    "count": 9,
+    "sources": 7,
+    "keywords": [
+      "shooting",
+      "milwaukee",
+      "islamic",
+      "center",
+      "police",
+      "multiple"
     ]
   },
   {
@@ -26,16 +39,16 @@
     ]
   },
   {
-    "label": "Multiple Victims",
-    "count": 8,
-    "sources": 6,
+    "label": "Prime Minister",
+    "count": 7,
+    "sources": 5,
     "keywords": [
-      "shooting",
-      "milwaukee",
-      "islamic",
-      "center",
-      "multiple",
-      "victims"
+      "prime",
+      "minister",
+      "eisenkot",
+      "israel",
+      "netanyahu",
+      "gadi"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "bill",
       "year",
       "including"
-    ]
-  },
-  {
-    "label": "Prime Minister",
-    "count": 6,
-    "sources": 4,
-    "keywords": [
-      "prime",
-      "minister",
-      "eisenkot",
-      "israel",
-      "netanyahu",
-      "gadi"
     ]
   }
 ]
