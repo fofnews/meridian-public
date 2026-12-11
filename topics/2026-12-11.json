@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Court Rules",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "court",
+      "rules",
+      "kelly",
+      "pentagon",
+      "punish",
+      "mark"
+    ]
+  },
+  {
     "label": "Prime Minister",
     "count": 6,
     "sources": 4,
@@ -79,28 +92,15 @@
   },
   {
     "label": "Car Explosion",
-    "count": 4,
+    "count": 5,
     "sources": 4,
     "keywords": [
       "car",
-      "killed",
       "explosion",
       "ukraine",
+      "killed",
       "kyiv",
       "ukrainian"
-    ]
-  },
-  {
-    "label": "Court Rules",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "court",
-      "kelly",
-      "rules",
-      "mark",
-      "orders",
-      "pentagon"
     ]
   }
 ]
