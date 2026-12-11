@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Multiple Victims",
+    "count": 8,
+    "sources": 6,
+    "keywords": [
+      "shooting",
+      "milwaukee",
+      "islamic",
+      "center",
+      "multiple",
+      "victims"
+    ]
+  },
+  {
     "label": "Monkey Dies",
     "count": 6,
     "sources": 5,
@@ -49,19 +62,6 @@
       "advances",
       "avoid",
       "avert"
-    ]
-  },
-  {
-    "label": "Multiple Victims",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "shooting",
-      "milwaukee",
-      "islamic",
-      "center",
-      "multiple",
-      "victims"
     ]
   },
   {
