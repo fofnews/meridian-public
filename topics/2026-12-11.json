@@ -1,8 +1,8 @@
 [
   {
     "label": "Putin Agreed",
-    "count": 8,
-    "sources": 8,
+    "count": 9,
+    "sources": 9,
     "keywords": [
       "trump",
       "holiday",
@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Multiple Victims",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "shooting",
+      "milwaukee",
+      "islamic",
+      "center",
+      "multiple",
+      "victims"
+    ]
+  },
+  {
     "label": "Court Rules",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "israel",
       "netanyahu",
       "gadi"
-    ]
-  },
-  {
-    "label": "Ukraine Capital",
-    "count": 6,
-    "sources": 4,
-    "keywords": [
-      "kyiv",
-      "car",
-      "ukraine",
-      "capital",
-      "mayor",
-      "reuters"
     ]
   }
 ]
