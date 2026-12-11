@@ -24,5 +24,31 @@
       "mayor",
       "explodes"
     ]
+  },
+  {
+    "label": "Can Eisenkot",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "eisenkot",
+      "can",
+      "netanyahu",
+      "trump",
+      "match",
+      "closeness"
+    ]
+  },
+  {
+    "label": "Central Kyiv",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "car",
+      "kyiv",
+      "four",
+      "central",
+      "bomb",
+      "attack"
+    ]
   }
 ]
