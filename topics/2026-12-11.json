@@ -26,29 +26,42 @@
     ]
   },
   {
-    "label": "Prime Minister",
-    "count": 3,
-    "sources": 3,
+    "label": "Central Kyiv",
+    "count": 5,
+    "sources": 4,
     "keywords": [
-      "prime",
-      "minister",
-      "gadi",
-      "eisenkot",
-      "israel",
-      "israeli"
+      "car",
+      "kyiv",
+      "central",
+      "four",
+      "explosion",
+      "police"
     ]
   },
   {
-    "label": "Shutdown Senate",
-    "count": 3,
-    "sources": 3,
+    "label": "Prime Minister",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "prime",
+      "minister",
+      "eisenkot",
+      "gadi",
+      "israel",
+      "becomes"
+    ]
+  },
+  {
+    "label": "Senate Vote",
+    "count": 4,
+    "sources": 4,
     "keywords": [
       "shutdown",
       "senate",
-      "looming",
       "vote",
       "government",
-      "bill"
+      "bill",
+      "looming"
     ]
   },
   {
@@ -78,29 +91,16 @@
     ]
   },
   {
-    "label": "Central Kyiv",
+    "label": "Jensen Huang",
     "count": 3,
     "sources": 2,
     "keywords": [
-      "car",
-      "kyiv",
-      "four",
-      "central",
-      "bomb",
-      "attack"
-    ]
-  },
-  {
-    "label": "Prince Harry",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "meghan",
-      "prince",
-      "harry",
-      "markle",
-      "invictus",
-      "games"
+      "jensen",
+      "huang",
+      "nvidia",
+      "fallout",
+      "testimony",
+      "poll"
     ]
   }
 ]
