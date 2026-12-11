@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Car Explosion",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "car",
+      "killed",
+      "explosion",
+      "ukraine",
+      "kyiv",
+      "ukrainian"
+    ]
+  },
+  {
     "label": "American Pie",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "don",
       "mclean",
       "key"
-    ]
-  },
-  {
-    "label": "Amtrak Train",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "biden",
-      "reporter",
-      "amtrak",
-      "shuts",
-      "interview",
-      "train"
     ]
   }
 ]
