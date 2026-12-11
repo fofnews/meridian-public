@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Senate Advances",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "senate",
+      "bill",
+      "shutdown",
+      "advances",
+      "avoid",
+      "avert"
+    ]
+  },
+  {
     "label": "Court Rules",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "four",
       "bomb",
       "explosion"
-    ]
-  },
-  {
-    "label": "Netanyahu Ouster",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "netanyahu",
-      "ouster",
-      "trump",
-      "israeli",
-      "government",
-      "reacts"
     ]
   }
 ]
