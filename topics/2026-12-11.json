@@ -1,14 +1,14 @@
 [
   {
-    "label": "Funding Bill",
-    "count": 6,
-    "sources": 6,
+    "label": "Government Shutdown",
+    "count": 7,
+    "sources": 7,
     "keywords": [
       "shutdown",
       "senate",
       "bill",
-      "vote",
       "government",
+      "vote",
       "funding"
     ]
   },
@@ -66,15 +66,15 @@
   },
   {
     "label": "Netanyahu Ouster",
-    "count": 4,
+    "count": 5,
     "sources": 4,
     "keywords": [
       "netanyahu",
       "ouster",
       "trump",
       "israeli",
-      "prime",
-      "minister"
+      "government",
+      "reacts"
     ]
   },
   {
