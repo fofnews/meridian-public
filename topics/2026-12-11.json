@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Trump Announces",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "holiday",
+      "ceasefire",
+      "russia",
+      "ukraine",
+      "announces"
+    ]
+  },
+  {
     "label": "Prime Minister",
     "count": 6,
     "sources": 4,
@@ -88,19 +101,6 @@
       "israeli",
       "government",
       "reacts"
-    ]
-  },
-  {
-    "label": "Car Explosion",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "car",
-      "explosion",
-      "ukraine",
-      "killed",
-      "kyiv",
-      "ukrainian"
     ]
   }
 ]
