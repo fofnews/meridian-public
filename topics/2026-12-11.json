@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Netanyahu Ouster",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "netanyahu",
+      "ouster",
+      "trump",
+      "israeli",
+      "prime",
+      "minister"
+    ]
+  },
+  {
     "label": "American Pie",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "shuts",
       "interview",
       "train"
-    ]
-  },
-  {
-    "label": "Vice President",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "indonesia",
-      "vice",
-      "president",
-      "picks",
-      "agriculture",
-      "minister"
     ]
   }
 ]
