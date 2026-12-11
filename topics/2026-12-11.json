@@ -11,5 +11,18 @@
       "zoo",
       "internet"
     ]
+  },
+  {
+    "label": "Ukraine Capital",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "car",
+      "kyiv",
+      "ukraine",
+      "capital",
+      "mayor",
+      "explodes"
+    ]
   }
 ]
