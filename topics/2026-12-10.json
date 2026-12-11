@@ -1,7 +1,7 @@
 [
   {
     "label": "Don Mclean",
-    "count": 10,
+    "count": 11,
     "sources": 9,
     "keywords": [
       "don",
@@ -10,6 +10,19 @@
       "pie",
       "singer",
       "dies"
+    ]
+  },
+  {
+    "label": "State Murder",
+    "count": 10,
+    "sources": 8,
+    "keywords": [
+      "mangione",
+      "state",
+      "murder",
+      "judge",
+      "luigi",
+      "face"
     ]
   },
   {
@@ -23,19 +36,6 @@
       "israel",
       "netanyahu",
       "gadi"
-    ]
-  },
-  {
-    "label": "State Murder",
-    "count": 9,
-    "sources": 8,
-    "keywords": [
-      "mangione",
-      "state",
-      "murder",
-      "luigi",
-      "judge",
-      "face"
     ]
   },
   {
