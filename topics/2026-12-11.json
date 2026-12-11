@@ -1,5 +1,18 @@
 [
   {
+    "label": "Ukraine Capital",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "car",
+      "kyiv",
+      "ukraine",
+      "capital",
+      "mayor",
+      "explodes"
+    ]
+  },
+  {
     "label": "Punch Monkey",
     "count": 4,
     "sources": 4,
@@ -13,19 +26,6 @@
     ]
   },
   {
-    "label": "Ukraine Capital",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "car",
-      "kyiv",
-      "ukraine",
-      "capital",
-      "mayor",
-      "explodes"
-    ]
-  },
-  {
     "label": "Prime Minister",
     "count": 3,
     "sources": 3,
@@ -36,6 +36,19 @@
       "eisenkot",
       "israel",
       "israeli"
+    ]
+  },
+  {
+    "label": "Shutdown Senate",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "shutdown",
+      "senate",
+      "looming",
+      "vote",
+      "government",
+      "bill"
     ]
   },
   {
