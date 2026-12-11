@@ -50,5 +50,18 @@
       "bomb",
       "attack"
     ]
+  },
+  {
+    "label": "Prince Harry",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "meghan",
+      "prince",
+      "harry",
+      "markle",
+      "invictus",
+      "games"
+    ]
   }
 ]
