@@ -1,5 +1,18 @@
 [
   {
+    "label": "Putin Agreed",
+    "count": 8,
+    "sources": 8,
+    "keywords": [
+      "trump",
+      "holiday",
+      "ukraine",
+      "putin",
+      "ceasefire",
+      "agreed"
+    ]
+  },
+  {
     "label": "Government Shutdown",
     "count": 7,
     "sources": 7,
@@ -10,19 +23,6 @@
       "government",
       "vote",
       "funding"
-    ]
-  },
-  {
-    "label": "Trump Announces",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "trump",
-      "holiday",
-      "ukraine",
-      "ceasefire",
-      "russia",
-      "putin"
     ]
   },
   {
