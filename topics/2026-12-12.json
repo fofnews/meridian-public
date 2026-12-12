@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Trump Signs",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "bill",
+      "shutdown",
+      "signs",
+      "government",
+      "avoid"
+    ]
+  },
+  {
     "label": "Explosives Factory",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "fans",
       "lonely",
       "mourn"
-    ]
-  },
-  {
-    "label": "Trump Signs",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "bill",
-      "shutdown",
-      "avoid",
-      "signs",
-      "funding"
     ]
   }
 ]
