@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Government Shutdown",
+    "count": 8,
+    "sources": 6,
+    "keywords": [
+      "senate",
+      "government",
+      "shutdown",
+      "bill",
+      "passes",
+      "avoid"
+    ]
+  },
+  {
     "label": "Court Rules",
     "count": 7,
     "sources": 6,
@@ -75,19 +88,6 @@
       "israel",
       "netanyahu",
       "gadi"
-    ]
-  },
-  {
-    "label": "Government Shutdown",
-    "count": 7,
-    "sources": 5,
-    "keywords": [
-      "senate",
-      "government",
-      "shutdown",
-      "bill",
-      "avoid",
-      "passes"
     ]
   },
   {
