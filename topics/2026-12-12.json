@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "World Oldest",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "117",
+      "world",
+      "oldest",
+      "person",
+      "dies",
+      "aged"
+    ]
+  },
+  {
     "label": "Punch Lonely",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "shooting",
       "targeted",
       "police"
-    ]
-  },
-  {
-    "label": "Serbian Explosives",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "huge",
-      "serbian",
-      "explosives",
-      "factory",
-      "blast",
-      "injures"
     ]
   }
 ]
