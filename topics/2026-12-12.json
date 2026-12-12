@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Punch Lonely",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "japan",
+      "punch",
+      "monkey",
+      "fans",
+      "lonely",
+      "mourn"
+    ]
+  },
+  {
     "label": "Maryland Declares",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "factory",
       "blast",
       "injures"
-    ]
-  },
-  {
-    "label": "Explosives Factory",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "explosives",
-      "factory",
-      "blast",
-      "serbia",
-      "600",
-      "least"
     ]
   }
 ]
