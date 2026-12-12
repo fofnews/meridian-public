@@ -1,5 +1,18 @@
 [
   {
+    "label": "Prosecutors Seek",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "prosecutors",
+      "life",
+      "mangione",
+      "seek",
+      "sentence",
+      "luigi"
+    ]
+  },
+  {
     "label": "Avert Government",
     "count": 3,
     "sources": 3,
@@ -23,19 +36,6 @@
       "factory",
       "blast",
       "injures"
-    ]
-  },
-  {
-    "label": "Prosecutors Seek",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "prosecutors",
-      "life",
-      "mangione",
-      "seek",
-      "sentence",
-      "luigi"
     ]
   },
   {
