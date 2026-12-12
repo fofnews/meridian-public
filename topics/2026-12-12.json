@@ -63,5 +63,31 @@
       "prime",
       "minister"
     ]
+  },
+  {
+    "label": "World Oldest",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "117",
+      "world",
+      "oldest",
+      "person",
+      "dies",
+      "aged"
+    ]
+  },
+  {
+    "label": "Catalan Separatist",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "catalan",
+      "separatist",
+      "spain",
+      "puigdemont",
+      "exile",
+      "returns"
+    ]
   }
 ]
