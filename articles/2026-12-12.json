@@ -695,5 +695,49 @@
     "categories": [],
     "collectRun": "2026-12-12T07:00:00.000Z",
     "collectedAt": "2026-12-12T07:00:02.579Z"
+  },
+  {
+    "title": "What to Know About the Attack on a Milwaukee Mosque",
+    "description": "One person was killed in the shooting, which the police said targeted Muslims. There has been a string of recent attacks and threats against Islamic institutions in America.",
+    "link": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html",
+    "pubDate": "Sat, 12 Dec 2026 06:46:04 +0000",
+    "source": "NY Times",
+    "categories": [
+      "murders, attempted murders and homicides",
+      "deaths (fatalities)",
+      "mosques",
+      "muslims and islam",
+      "muslim americans",
+      "police department (milwaukee, wis)",
+      "wisconsin",
+      "milwaukee (wis)",
+      "council on american-islamic relations"
+    ],
+    "collectRun": "2026-12-12T07:15:00.000Z",
+    "collectedAt": "2026-12-12T07:15:01.466Z"
+  },
+  {
+    "title": "Huge blasts at Serbian explosives factory force evacuation of residents",
+    "description": "There have been no immediate reports of casualties from the incident in Baric, a southwestern suburb of the capital.",
+    "link": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+    "pubDate": "Sat, 12 Dec 2026 06:51:55 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-12T07:15:00.000Z",
+    "collectedAt": "2026-12-12T07:15:01.466Z"
+  },
+  {
+    "title": "India’s Modi faces Sikh protesters at Toronto rally",
+    "description": "Sikh separatist activists were heckled as they tried to protest Indian PM Narendra Modi at his rally in Toronto, Canada.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
+    "pubDate": "Sat, 12 Dec 2026 06:39:01 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "show types"
+    ],
+    "collectRun": "2026-12-12T07:15:00.000Z",
+    "collectedAt": "2026-12-12T07:15:01.466Z"
   }
 ]
