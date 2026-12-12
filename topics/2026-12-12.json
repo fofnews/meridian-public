@@ -39,6 +39,32 @@
     ]
   },
   {
+    "label": "Maryland Declares",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "maryland",
+      "declares",
+      "emergency",
+      "cyberattacks",
+      "government",
+      "rattle"
+    ]
+  },
+  {
+    "label": "Milwaukee Mosque",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "attack",
+      "milwaukee",
+      "mosque",
+      "shooting",
+      "targeted",
+      "police"
+    ]
+  },
+  {
     "label": "Serbian Explosives",
     "count": 3,
     "sources": 3,
@@ -75,32 +101,6 @@
       "fans",
       "lonely",
       "flowers"
-    ]
-  },
-  {
-    "label": "Gadi Eisenkot",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "gadi",
-      "eisenkot",
-      "israel",
-      "become",
-      "prime",
-      "minister"
-    ]
-  },
-  {
-    "label": "World Oldest",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "117",
-      "world",
-      "oldest",
-      "person",
-      "dies",
-      "aged"
     ]
   }
 ]
