@@ -1,5 +1,18 @@
 [
   {
+    "label": "Avert Government",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "senate",
+      "bill",
+      "avert",
+      "government",
+      "shutdown",
+      "trump"
+    ]
+  },
+  {
     "label": "Catalan Separatist",
     "count": 5,
     "sources": 4,
@@ -10,19 +23,6 @@
       "exile",
       "returns",
       "puigdemont"
-    ]
-  },
-  {
-    "label": "Avert Government",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "senate",
-      "bill",
-      "avert",
-      "government",
-      "shutdown",
-      "trump"
     ]
   },
   {
