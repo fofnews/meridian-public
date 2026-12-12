@@ -1061,5 +1061,63 @@
     "categories": [],
     "collectRun": "2026-12-12T09:15:00.000Z",
     "collectedAt": "2026-12-12T09:15:02.066Z"
+  },
+  {
+    "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+    "description": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
+    "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+    "pubDate": "Sat, 12 Dec 2026 04:18:01 -0500",
+    "source": "NPR",
+    "categories": [],
+    "collectRun": "2026-12-12T09:30:00.000Z",
+    "collectedAt": "2026-12-12T09:30:03.482Z"
+  },
+  {
+    "title": "Huge blast reported at Serbian explosives factory outside Belgrade",
+    "description": "An enormous explosion has been reported at an explosives factory some 18 miles southwest of the Serbian capital city of Belgrade.",
+    "link": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932",
+    "pubDate": "Sat, 12 Dec 2026 04:23:22 -0500",
+    "source": "ABC News",
+    "categories": [
+      "international"
+    ],
+    "collectRun": "2026-12-12T09:30:00.000Z",
+    "collectedAt": "2026-12-12T09:30:03.482Z"
+  },
+  {
+    "title": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
+    "description": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
+    "pubDate": "Sat, 12 Dec 2026 09:24:17 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "show types"
+    ],
+    "collectRun": "2026-12-12T09:30:00.000Z",
+    "collectedAt": "2026-12-12T09:30:03.482Z"
+  },
+  {
+    "title": "The lawyer who fled Madagascar while fighting for her father",
+    "description": "One family’s ordeal raises fears of political repression under military rule.",
+    "link": "https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss",
+    "pubDate": "Sat, 12 Dec 2026 09:18:58 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "features"
+    ],
+    "collectRun": "2026-12-12T09:30:00.000Z",
+    "collectedAt": "2026-12-12T09:30:03.482Z"
+  },
+  {
+    "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
+    "description": "Government forces say they have repelled attacks on several fronts as the siege of the city enters its 70th day.",
+    "link": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
+    "pubDate": "Sat, 12 Dec 2026 09:13:31 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-12T09:30:00.000Z",
+    "collectedAt": "2026-12-12T09:30:03.482Z"
   }
 ]
