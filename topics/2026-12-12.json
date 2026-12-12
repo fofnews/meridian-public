@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "World Oldest",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "117",
+      "world",
+      "oldest",
+      "person",
+      "dies",
+      "ethel"
+    ]
+  },
+  {
     "label": "Catalan Separatist",
     "count": 5,
     "sources": 4,
@@ -52,19 +65,6 @@
     ]
   },
   {
-    "label": "World Oldest",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "117",
-      "world",
-      "oldest",
-      "person",
-      "dies",
-      "aged"
-    ]
-  },
-  {
     "label": "Punch Lonely",
     "count": 4,
     "sources": 3,
@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Nyc Subway",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "judge",
+      "girl",
+      "nyc",
+      "subway",
+      "accused",
+      "clash"
+    ]
+  },
+  {
     "label": "Maryland Declares",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "cyberattacks",
       "government",
       "rattle"
-    ]
-  },
-  {
-    "label": "Milwaukee Mosque",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "attack",
-      "milwaukee",
-      "mosque",
-      "shooting",
-      "targeted",
-      "police"
     ]
   }
 ]
