@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Islamic Center",
+    "count": 8,
+    "sources": 7,
+    "keywords": [
+      "shooting",
+      "milwaukee",
+      "islamic",
+      "center",
+      "dead",
+      "including"
+    ]
+  },
+  {
     "label": "Government Shutdown",
     "count": 7,
     "sources": 7,
@@ -49,19 +62,6 @@
       "rules",
       "punish",
       "mark"
-    ]
-  },
-  {
-    "label": "Islamic Center",
-    "count": 7,
-    "sources": 6,
-    "keywords": [
-      "shooting",
-      "milwaukee",
-      "islamic",
-      "center",
-      "dead",
-      "including"
     ]
   },
   {
