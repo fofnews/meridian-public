@@ -1,5 +1,31 @@
 [
   {
+    "label": "Catalan Separatist",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "catalan",
+      "separatist",
+      "spain",
+      "exile",
+      "returns",
+      "puigdemont"
+    ]
+  },
+  {
+    "label": "Avert Government",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "senate",
+      "bill",
+      "avert",
+      "government",
+      "shutdown",
+      "trump"
+    ]
+  },
+  {
     "label": "Prosecutors Seek",
     "count": 4,
     "sources": 4,
@@ -13,32 +39,6 @@
     ]
   },
   {
-    "label": "Catalan Separatist",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "catalan",
-      "separatist",
-      "spain",
-      "exile",
-      "returns",
-      "puigdemont"
-    ]
-  },
-  {
-    "label": "Avert Government",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "senate",
-      "avert",
-      "shutdown",
-      "bill",
-      "government",
-      "sending"
-    ]
-  },
-  {
     "label": "Serbian Explosives",
     "count": 3,
     "sources": 3,
@@ -49,6 +49,19 @@
       "factory",
       "blast",
       "injures"
+    ]
+  },
+  {
+    "label": "Explosives Factory",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "explosives",
+      "factory",
+      "blasts",
+      "belgrade",
+      "reported",
+      "large"
     ]
   },
   {
