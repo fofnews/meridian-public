@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Government Shutdown",
+    "count": 7,
+    "sources": 5,
+    "keywords": [
+      "senate",
+      "government",
+      "shutdown",
+      "bill",
+      "avoid",
+      "passes"
+    ]
+  },
+  {
     "label": "Milwaukee Islamic",
     "count": 7,
     "sources": 5,
@@ -88,19 +101,6 @@
       "killed",
       "shooting",
       "one"
-    ]
-  },
-  {
-    "label": "Monkey Dies",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "punch",
-      "monkey",
-      "dies",
-      "zoo",
-      "japan",
-      "internet"
     ]
   }
 ]
