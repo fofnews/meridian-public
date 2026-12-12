@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Milwaukee Islamic",
+    "count": 7,
+    "sources": 5,
+    "keywords": [
+      "milwaukee",
+      "islamic",
+      "center",
+      "killed",
+      "shooting",
+      "one"
+    ]
+  },
+  {
     "label": "Monkey Dies",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "zoo",
       "japan",
       "internet"
-    ]
-  },
-  {
-    "label": "Senate Advances",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "senate",
-      "bill",
-      "shutdown",
-      "advances",
-      "avoid",
-      "avert"
     ]
   }
 ]
