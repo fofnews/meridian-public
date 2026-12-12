@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Life Sentence",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "prosecutors",
+      "life",
+      "mangione",
+      "sentence",
+      "seek",
+      "luigi"
+    ]
+  },
+  {
     "label": "Catalan Separatist",
     "count": 5,
     "sources": 4,
@@ -26,16 +39,16 @@
     ]
   },
   {
-    "label": "Prosecutors Seek",
+    "label": "Explosives Factory",
     "count": 4,
     "sources": 4,
     "keywords": [
-      "prosecutors",
-      "life",
-      "mangione",
-      "seek",
-      "sentence",
-      "luigi"
+      "explosives",
+      "factory",
+      "blasts",
+      "large",
+      "belgrade",
+      "reported"
     ]
   },
   {
@@ -75,19 +88,6 @@
       "factory",
       "blast",
       "injures"
-    ]
-  },
-  {
-    "label": "Explosives Factory",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "explosives",
-      "factory",
-      "blasts",
-      "belgrade",
-      "reported",
-      "large"
     ]
   },
   {
