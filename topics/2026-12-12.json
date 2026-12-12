@@ -1,5 +1,18 @@
 [
   {
+    "label": "Life Sentence",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "prosecutors",
+      "life",
+      "mangione",
+      "sentence",
+      "luigi",
+      "seek"
+    ]
+  },
+  {
     "label": "Avert Government",
     "count": 6,
     "sources": 5,
@@ -10,19 +23,6 @@
       "trump",
       "avert",
       "government"
-    ]
-  },
-  {
-    "label": "Life Sentence",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "prosecutors",
-      "life",
-      "mangione",
-      "sentence",
-      "seek",
-      "luigi"
     ]
   },
   {
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Israeli Strike",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "israeli",
+      "strike",
+      "gaza",
+      "baby",
+      "delivered",
+      "mother"
+    ]
+  },
+  {
     "label": "Punch Lonely",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "subway",
       "accused",
       "clash"
-    ]
-  },
-  {
-    "label": "Maryland Declares",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "maryland",
-      "declares",
-      "emergency",
-      "cyberattacks",
-      "government",
-      "rattle"
     ]
   }
 ]
