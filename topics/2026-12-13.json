@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Pope Leo",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "pope",
+      "cardinals",
+      "york",
+      "leo",
+      "including",
+      "archbishop"
+    ]
+  },
+  {
     "label": "Republicans Win",
     "count": 5,
     "sources": 5,
@@ -39,16 +52,16 @@
     ]
   },
   {
-    "label": "Pope Leo",
+    "label": "Death Toll",
     "count": 5,
-    "sources": 5,
+    "sources": 4,
     "keywords": [
-      "pope",
-      "cardinals",
-      "archbishop",
-      "york",
-      "leo",
-      "including"
+      "factory",
+      "death",
+      "toll",
+      "serbian",
+      "explosives",
+      "blast"
     ]
   },
   {
@@ -62,19 +75,6 @@
       "crime",
       "evidence",
       "mamdani"
-    ]
-  },
-  {
-    "label": "Death Toll",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "factory",
-      "death",
-      "toll",
-      "serbian",
-      "explosives",
-      "blast"
     ]
   },
   {
