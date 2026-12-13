@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Hate Crime",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "nyc",
+      "subway",
+      "hate",
+      "crime",
+      "evidence",
+      "mamdani"
+    ]
+  },
+  {
     "label": "Death Toll",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "cause",
       "plant",
       "killed"
-    ]
-  },
-  {
-    "label": "Hate Crime",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "nyc",
-      "evidence",
-      "subway",
-      "hate",
-      "crime",
-      "attack"
     ]
   }
 ]
