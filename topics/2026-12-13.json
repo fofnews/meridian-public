@@ -24,5 +24,18 @@
       "plant",
       "killed"
     ]
+  },
+  {
+    "label": "Tiger Captured",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "tiger",
+      "captured",
+      "india",
+      "day",
+      "escaped",
+      "eight"
+    ]
   }
 ]
