@@ -40,15 +40,15 @@
   },
   {
     "label": "Pope Leo",
-    "count": 4,
-    "sources": 4,
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "pope",
       "cardinals",
-      "including",
       "archbishop",
       "york",
-      "leo"
+      "leo",
+      "including"
     ]
   },
   {
@@ -62,6 +62,19 @@
       "serbian",
       "explosives",
       "blast"
+    ]
+  },
+  {
+    "label": "Funding Bill",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "government",
+      "trump",
+      "funding",
+      "bill",
+      "shutdown",
+      "signs"
     ]
   },
   {
