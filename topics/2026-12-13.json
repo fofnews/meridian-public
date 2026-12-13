@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Death Toll",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "factory",
+      "death",
+      "toll",
+      "serbia",
+      "rises",
+      "serbian"
+    ]
+  },
+  {
     "label": "Republicans Win",
     "count": 5,
     "sources": 5,
@@ -52,16 +65,16 @@
     ]
   },
   {
-    "label": "Death Toll",
-    "count": 5,
+    "label": "Israeli Gadi",
+    "count": 4,
     "sources": 4,
     "keywords": [
-      "factory",
-      "death",
-      "toll",
-      "serbian",
-      "explosives",
-      "blast"
+      "trump",
+      "eisenkot",
+      "set",
+      "meeting",
+      "israeli",
+      "gadi"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "bill",
       "shutdown",
       "signs"
-    ]
-  },
-  {
-    "label": "Law Bans",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "law",
-      "princess",
-      "becoming",
-      "empress",
-      "bans",
-      "japanese"
     ]
   }
 ]
