@@ -13,6 +13,32 @@
     ]
   },
   {
+    "label": "Lee Majors",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "lee",
+      "majors",
+      "six",
+      "million",
+      "dollar",
+      "man"
+    ]
+  },
+  {
+    "label": "Republicans Win",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "republicans",
+      "win",
+      "louisiana",
+      "runoffs",
+      "house",
+      "midterms"
+    ]
+  },
+  {
     "label": "Pope Leo",
     "count": 4,
     "sources": 4,
@@ -39,19 +65,6 @@
     ]
   },
   {
-    "label": "Republicans Win",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "republicans",
-      "win",
-      "louisiana",
-      "runoffs",
-      "house",
-      "midterms"
-    ]
-  },
-  {
     "label": "Cause Blasts",
     "count": 3,
     "sources": 3,
@@ -62,19 +75,6 @@
       "cause",
       "plant",
       "killed"
-    ]
-  },
-  {
-    "label": "Lee Majors",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "lee",
-      "majors",
-      "dead",
-      "star",
-      "six",
-      "million"
     ]
   },
   {
