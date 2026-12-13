@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Republicans Win",
+    "count": 6,
+    "sources": 4,
+    "keywords": [
+      "louisiana",
+      "runoffs",
+      "win",
+      "house",
+      "republicans",
+      "two"
+    ]
+  },
+  {
     "label": "Catalan Separatist",
     "count": 5,
     "sources": 4,
@@ -88,19 +101,6 @@
       "large",
       "belgrade",
       "reported"
-    ]
-  },
-  {
-    "label": "Israeli Strike",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "israeli",
-      "strike",
-      "gaza",
-      "baby",
-      "delivered",
-      "mother"
     ]
   }
 ]
