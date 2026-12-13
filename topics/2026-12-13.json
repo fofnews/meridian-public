@@ -1,8 +1,8 @@
 [
   {
     "label": "Golf Course",
-    "count": 10,
-    "sources": 10,
+    "count": 11,
+    "sources": 11,
     "keywords": [
       "judge",
       "golf",
@@ -23,6 +23,19 @@
       "archbishop",
       "york",
       "leo"
+    ]
+  },
+  {
+    "label": "Republicans Win",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "republicans",
+      "win",
+      "louisiana",
+      "runoffs",
+      "house",
+      "midterms"
     ]
   },
   {
