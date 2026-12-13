@@ -14,7 +14,7 @@
   },
   {
     "label": "Lee Majors",
-    "count": 11,
+    "count": 12,
     "sources": 10,
     "keywords": [
       "lee",
@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Host 2028",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "2028",
+      "philadelphia",
+      "convention",
+      "host",
+      "national",
+      "democratic"
+    ]
+  },
+  {
     "label": "Hate Crime",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "crime",
       "evidence",
       "mamdani"
-    ]
-  },
-  {
-    "label": "Philadelphia Host",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "2028",
-      "philadelphia",
-      "convention",
-      "host",
-      "national",
-      "democrats"
     ]
   }
 ]
