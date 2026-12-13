@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Jacky Liang",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "subway",
+      "chef",
+      "jacky",
+      "liang",
+      "killed",
+      "chinese"
+    ]
+  },
+  {
     "label": "Trump Signs",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "baby",
       "delivered",
       "mother"
-    ]
-  },
-  {
-    "label": "Jacky Liang",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "jacky",
-      "liang",
-      "subway",
-      "chef",
-      "killed",
-      "chinese"
     ]
   }
 ]
