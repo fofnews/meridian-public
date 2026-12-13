@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Death Toll",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "factory",
+      "death",
+      "toll",
+      "serbian",
+      "explosives",
+      "blast"
+    ]
+  },
+  {
     "label": "Republicans Win",
     "count": 3,
     "sources": 3,
@@ -52,16 +65,16 @@
     ]
   },
   {
-    "label": "Death Toll",
+    "label": "Lee Majors",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "factory",
-      "death",
-      "toll",
-      "serbian",
-      "rescuers",
-      "find"
+      "lee",
+      "majors",
+      "dead",
+      "star",
+      "six",
+      "million"
     ]
   },
   {
