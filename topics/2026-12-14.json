@@ -1,5 +1,18 @@
 [
   {
+    "label": "Ukraine Ceasefire",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "ukraine",
+      "christmas",
+      "ceasefire",
+      "russia",
+      "observe",
+      "western"
+    ]
+  },
+  {
     "label": "Nithya Raman",
     "count": 6,
     "sources": 6,
@@ -10,19 +23,6 @@
       "mayor",
       "los",
       "angeles"
-    ]
-  },
-  {
-    "label": "Ukraine Ceasefire",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "ukraine",
-      "christmas",
-      "ceasefire",
-      "russia",
-      "observe",
-      "western"
     ]
   },
   {
