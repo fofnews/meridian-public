@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "supreme",
+      "court",
+      "ten",
+      "commandments",
+      "declines",
+      "classrooms"
+    ]
+  },
+  {
     "label": "Instagram Facebook",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "government",
       "approves",
       "attacks"
-    ]
-  },
-  {
-    "label": "World Leaders",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "g20",
-      "world",
-      "leaders",
-      "trump",
-      "live",
-      "doral"
     ]
   }
 ]
