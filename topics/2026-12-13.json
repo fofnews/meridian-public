@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Hate Crime",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "subway",
+      "hate",
+      "crime",
+      "nyc",
+      "evidence",
+      "mamdani"
+    ]
+  },
+  {
     "label": "Death Toll",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "runoffs",
       "house",
       "two"
-    ]
-  },
-  {
-    "label": "Hate Crime",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "nyc",
-      "subway",
-      "hate",
-      "crime",
-      "evidence",
-      "mamdani"
     ]
   }
 ]
