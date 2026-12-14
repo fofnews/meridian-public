@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Supreme Court",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "supreme",
+      "court",
+      "ten",
+      "commandments",
+      "laws",
+      "schools"
+    ]
+  },
+  {
     "label": "G20 Summit",
     "count": 5,
     "sources": 5,
@@ -62,19 +75,6 @@
       "commandments",
       "declines",
       "classrooms"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "supreme",
-      "court",
-      "ten",
-      "commandments",
-      "schools",
-      "laws"
     ]
   },
   {
