@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Ukraine Ceasefire",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "ukraine",
+      "christmas",
+      "ceasefire",
+      "russia",
+      "observe",
+      "western"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "leaders",
       "world",
       "joining"
-    ]
-  },
-  {
-    "label": "Instagram Facebook",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "instagram",
-      "whatsapp",
-      "meta",
-      "users",
-      "facebook",
-      "thousands"
     ]
   }
 ]
