@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Ukraine Ceasefire",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "ukraine",
+      "christmas",
+      "ceasefire",
+      "russia",
+      "observe",
+      "western"
+    ]
+  },
+  {
     "label": "Supreme Court",
     "count": 6,
     "sources": 6,
@@ -49,19 +62,6 @@
       "almost",
       "cyberattack",
       "british"
-    ]
-  },
-  {
-    "label": "Ukraine Ceasefire",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "ukraine",
-      "christmas",
-      "ceasefire",
-      "russia",
-      "observe",
-      "western"
     ]
   },
   {
