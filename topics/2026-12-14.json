@@ -65,6 +65,32 @@
     ]
   },
   {
+    "label": "Trump Takes",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "g20",
+      "live",
+      "takes",
+      "stage",
+      "watch"
+    ]
+  },
+  {
+    "label": "World Leaders",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "g20",
+      "putin",
+      "leaders",
+      "world",
+      "joining"
+    ]
+  },
+  {
     "label": "Instagram Facebook",
     "count": 4,
     "sources": 4,
@@ -75,32 +101,6 @@
       "users",
       "facebook",
       "thousands"
-    ]
-  },
-  {
-    "label": "Ferrari Team",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "vasseur",
-      "ferrari",
-      "team",
-      "principal",
-      "resigns",
-      "fred"
-    ]
-  },
-  {
-    "label": "G20 Summit",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "trump",
-      "g20",
-      "summit",
-      "leaders",
-      "florida",
-      "some"
     ]
   }
 ]
