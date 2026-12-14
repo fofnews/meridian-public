@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Instagram Facebook",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "instagram",
+      "whatsapp",
+      "meta",
+      "users",
+      "facebook",
+      "outage"
+    ]
+  },
+  {
     "label": "G20 Summit",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "takes",
       "stage",
       "watch"
-    ]
-  },
-  {
-    "label": "World Leaders",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "trump",
-      "g20",
-      "putin",
-      "leaders",
-      "world",
-      "joining"
     ]
   }
 ]
