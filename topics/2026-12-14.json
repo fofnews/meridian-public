@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Behind Energy",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "russia",
+      "energy",
+      "behind",
+      "cyberattack",
+      "almost",
+      "british"
+    ]
+  },
+  {
     "label": "Kills Least",
     "count": 3,
     "sources": 3,
@@ -39,16 +52,16 @@
     ]
   },
   {
-    "label": "Behind Energy",
+    "label": "Israel Government",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "russia",
-      "energy",
-      "almost",
-      "behind",
-      "cyberattack",
-      "certainly"
+      "israel",
+      "oct",
+      "inquiry",
+      "government",
+      "approves",
+      "attacks"
     ]
   },
   {
