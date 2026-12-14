@@ -1,15 +1,41 @@
 [
   {
-    "label": "Thousands Users",
-    "count": 3,
-    "sources": 3,
+    "label": "Instagram Facebook",
+    "count": 4,
+    "sources": 4,
     "keywords": [
       "instagram",
       "whatsapp",
       "meta",
       "users",
-      "thousands",
-      "downdetector"
+      "facebook",
+      "thousands"
+    ]
+  },
+  {
+    "label": "G20 Summit",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "g20",
+      "leaders",
+      "south",
+      "florida",
+      "summit"
+    ]
+  },
+  {
+    "label": "Behind Energy",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "russia",
+      "energy",
+      "almost",
+      "behind",
+      "cyberattack",
+      "certainly"
     ]
   },
   {
