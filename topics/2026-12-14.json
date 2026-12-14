@@ -63,5 +63,18 @@
       "ambassador",
       "newsmax"
     ]
+  },
+  {
+    "label": "Iran Claims",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "iran",
+      "airbase",
+      "claims",
+      "drone",
+      "attack",
+      "kuwait"
+    ]
   }
 ]
