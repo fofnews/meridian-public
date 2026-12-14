@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Israel Government",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "israel",
+      "oct",
+      "inquiry",
+      "government",
+      "approves",
+      "attacks"
+    ]
+  },
+  {
     "label": "Kills Least",
     "count": 3,
     "sources": 3,
@@ -36,6 +49,19 @@
       "kills",
       "rescuers",
       "freezing"
+    ]
+  },
+  {
+    "label": "Nithya Raman",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "nithya",
+      "raman",
+      "sworn",
+      "mayor",
+      "los",
+      "angeles"
     ]
   },
   {
@@ -65,19 +91,6 @@
     ]
   },
   {
-    "label": "Israel Government",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "israel",
-      "oct",
-      "inquiry",
-      "government",
-      "approves",
-      "attacks"
-    ]
-  },
-  {
     "label": "Trump Floats",
     "count": 3,
     "sources": 2,
@@ -88,19 +101,6 @@
       "melania",
       "ambassador",
       "newsmax"
-    ]
-  },
-  {
-    "label": "Iran Claims",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "iran",
-      "airbase",
-      "claims",
-      "drone",
-      "attack",
-      "kuwait"
     ]
   }
 ]
