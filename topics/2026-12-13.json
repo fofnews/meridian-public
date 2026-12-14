@@ -14,7 +14,7 @@
   },
   {
     "label": "Lee Majors",
-    "count": 12,
+    "count": 13,
     "sources": 10,
     "keywords": [
       "lee",
@@ -26,9 +26,9 @@
     ]
   },
   {
-    "label": "Host 2028",
-    "count": 9,
-    "sources": 9,
+    "label": "Philadelphia 2028",
+    "count": 10,
+    "sources": 10,
     "keywords": [
       "2028",
       "philadelphia",
@@ -92,8 +92,8 @@
   },
   {
     "label": "Hate Crime",
-    "count": 4,
-    "sources": 4,
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "nyc",
       "subway",
