@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "G20 Summit",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "g20",
+      "summit",
+      "leaders",
+      "florida",
+      "some"
+    ]
+  },
+  {
     "label": "Israel Government",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "kills",
       "rescuers",
       "freezing"
-    ]
-  },
-  {
-    "label": "G20 Summit",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "g20",
-      "summit",
-      "leaders",
-      "florida",
-      "some"
     ]
   }
 ]
