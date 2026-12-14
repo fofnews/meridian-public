@@ -525,5 +525,49 @@
     ],
     "collectRun": "2026-12-14T06:45:00.000Z",
     "collectedAt": "2026-12-14T06:45:01.502Z"
+  },
+  {
+    "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+    "description": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+    "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+    "pubDate": "Mon, 14 Dec 2026 01:46:24 -0500",
+    "source": "NPR",
+    "categories": [],
+    "collectRun": "2026-12-14T07:00:00.000Z",
+    "collectedAt": "2026-12-14T07:00:01.357Z"
+  },
+  {
+    "title": "Nithya Raman sworn in as Los Angeles mayor",
+    "description": "Raman says the US city is suffering from a 'crisis of spirit' and urges residents to 'raise your expectations'.",
+    "link": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss",
+    "pubDate": "Mon, 14 Dec 2026 06:50:00 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-14T07:00:00.000Z",
+    "collectedAt": "2026-12-14T07:00:01.357Z"
+  },
+  {
+    "title": "Search underway for dozens trapped by India mine blast",
+    "description": "At least two workers have died and dozens remain trapped after a coal mine explosion in India's West Bengal state.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
+    "pubDate": "Mon, 14 Dec 2026 06:48:23 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-14T07:00:00.000Z",
+    "collectedAt": "2026-12-14T07:00:01.357Z"
+  },
+  {
+    "title": "WhatsApp, Instagram, Facebook Are Down for Users in Meta Outage",
+    "description": "Social media giant Meta has been hit by widespread issues after users of its major platforms reported problems.",
+    "link": "https://www.newsweek.com/whatsapp-instagram-facebook-are-down-for-users-in-meta-outage-12821528",
+    "pubDate": "Mon, 14 Dec 2026 01:46:26 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-14T07:00:00.000Z",
+    "collectedAt": "2026-12-14T07:00:01.357Z"
   }
 ]
