@@ -11,5 +11,18 @@
       "thousands",
       "downdetector"
     ]
+  },
+  {
+    "label": "Trump Floats",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "trump",
+      "floats",
+      "ivanka",
+      "melania",
+      "ambassador",
+      "newsmax"
+    ]
   }
 ]
