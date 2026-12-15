@@ -1,28 +1,28 @@
 [
   {
     "label": "Jfk Airport",
-    "count": 6,
-    "sources": 6,
+    "count": 7,
+    "sources": 7,
     "keywords": [
-      "collide",
       "jfk",
+      "collide",
       "airport",
-      "two",
       "planes",
-      "injuries"
+      "two",
+      "york"
     ]
   },
   {
     "label": "Trump Tells",
-    "count": 4,
-    "sources": 4,
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "trump",
       "g20",
       "leaders",
-      "like",
       "tells",
-      "few"
+      "respect",
+      "some"
     ]
   },
   {
