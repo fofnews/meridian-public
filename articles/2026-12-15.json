@@ -522,5 +522,55 @@
     ],
     "collectRun": "2026-12-15T07:15:00.000Z",
     "collectedAt": "2026-12-15T07:15:02.164Z"
+  },
+  {
+    "title": "Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home",
+    "description": "The meeting kicked off in Miami, “where all great diplomacy occurs,” Meyers said. “At a golf course.”",
+    "link": "https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html",
+    "pubDate": "Tue, 15 Dec 2026 07:04:54 +0000",
+    "source": "NY Times",
+    "categories": [
+      "television",
+      "kimmel, jimmy",
+      "jimmy kimmel live (tv program)",
+      "fallon, jimmy",
+      "the tonight show (tv program)",
+      "meyers, seth",
+      "late night with seth meyers (tv program)"
+    ],
+    "collectRun": "2026-12-15T07:30:00.000Z",
+    "collectedAt": "2026-12-15T07:30:01.334Z"
+  },
+  {
+    "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
+    "description": "The Russian president says sanctions on Moscow have brought 'deindustrialisation to Europe'.",
+    "link": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
+    "pubDate": "Tue, 15 Dec 2026 07:03:02 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-15T07:30:00.000Z",
+    "collectedAt": "2026-12-15T07:30:01.334Z"
+  },
+  {
+    "title": "Two Planes Collide At JFK Airport in New York",
+    "description": "Two aircraft collided on a taxiway at John F. Kennedy International Airport triggering an emergency response.",
+    "link": "https://www.newsweek.com/two-planes-collide-at-jfk-airport-in-new-york-12825508",
+    "pubDate": "Tue, 15 Dec 2026 02:22:21 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-15T07:30:00.000Z",
+    "collectedAt": "2026-12-15T07:30:01.334Z"
+  },
+  {
+    "title": "FBI Announces Rescue of Children From Sex Trafficking In Texas",
+    "description": "The FBI and Fort Worth PD busted 11 alleged members of a Venezuelan criminal gang.",
+    "link": "https://www.newsweek.com/fbi-announces-rescue-of-children-from-sex-trafficking-in-texas-12825504",
+    "pubDate": "Tue, 15 Dec 2026 02:18:54 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-15T07:30:00.000Z",
+    "collectedAt": "2026-12-15T07:30:01.334Z"
   }
 ]
