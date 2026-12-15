@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Trump Sit",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "trump",
+      "bbc",
+      "defamation",
+      "sit",
+      "deposition",
+      "lawsuit"
+    ]
+  },
+  {
     "label": "Alex Pretti",
     "count": 9,
     "sources": 6,
@@ -36,19 +49,6 @@
       "shooting",
       "agent",
       "border"
-    ]
-  },
-  {
-    "label": "Trump Sit",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "trump",
-      "bbc",
-      "defamation",
-      "sit",
-      "deposition",
-      "lawsuit"
     ]
   },
   {
