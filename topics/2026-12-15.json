@@ -76,5 +76,18 @@
       "northwest",
       "face"
     ]
+  },
+  {
+    "label": "Planes Collide",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "collide",
+      "airport",
+      "planes",
+      "jfk",
+      "tarmac",
+      "injured"
+    ]
   }
 ]
