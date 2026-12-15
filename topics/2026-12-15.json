@@ -52,6 +52,45 @@
     ]
   },
   {
+    "label": "Travis Hunter",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "metcalf",
+      "travis",
+      "hunter",
+      "jaguars",
+      "steelers",
+      "heated"
+    ]
+  },
+  {
+    "label": "Vote Short",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "court",
+      "death",
+      "california",
+      "governor",
+      "vote",
+      "short"
+    ]
+  },
+  {
+    "label": "Trump Administration",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "arch",
+      "asks",
+      "court",
+      "citing",
+      "administration"
+    ]
+  },
+  {
     "label": "Trade Deal",
     "count": 3,
     "sources": 2,
@@ -62,45 +101,6 @@
       "500bn",
       "sign",
       "benefit"
-    ]
-  },
-  {
-    "label": "Ukraine War",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "g20",
-      "ukraine",
-      "war",
-      "putin",
-      "tells",
-      "summit"
-    ]
-  },
-  {
-    "label": "Earthquake Northwest",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "china",
-      "displaced",
-      "deadly",
-      "earthquake",
-      "northwest",
-      "face"
-    ]
-  },
-  {
-    "label": "European Leaders",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "european",
-      "g20",
-      "putin",
-      "ukraine",
-      "leaders",
-      "war"
     ]
   }
 ]
