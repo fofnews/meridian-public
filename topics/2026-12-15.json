@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Marco Rubio",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "rubio",
+      "vance",
+      "g20",
+      "photos",
+      "marco",
+      "lavrov"
+    ]
+  },
+  {
     "label": "Jacky Liang",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "jaguars",
       "steelers",
       "heated"
-    ]
-  },
-  {
-    "label": "Vote Short",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "court",
-      "death",
-      "california",
-      "governor",
-      "vote",
-      "short"
     ]
   }
 ]
