@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Police Force",
+    "count": 7,
+    "sources": 5,
+    "keywords": [
+      "police",
+      "force",
+      "resigns",
+      "year",
+      "old",
+      "entire"
+    ]
+  },
+  {
     "label": "Jacky Liang",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "users",
       "facebook",
       "outage"
-    ]
-  },
-  {
-    "label": "G20 Summit",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "trump",
-      "g20",
-      "leaders",
-      "summit",
-      "world",
-      "florida"
     ]
   }
 ]
