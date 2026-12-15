@@ -1,5 +1,18 @@
 [
   {
+    "label": "Trump Tells",
+    "count": 10,
+    "sources": 7,
+    "keywords": [
+      "trump",
+      "g20",
+      "leaders",
+      "tells",
+      "respect",
+      "some"
+    ]
+  },
+  {
     "label": "Jfk Airport",
     "count": 7,
     "sources": 7,
@@ -10,19 +23,6 @@
       "planes",
       "two",
       "york"
-    ]
-  },
-  {
-    "label": "Trump Tells",
-    "count": 9,
-    "sources": 6,
-    "keywords": [
-      "trump",
-      "g20",
-      "leaders",
-      "tells",
-      "respect",
-      "some"
     ]
   },
   {
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Rubio Vance",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "rubio",
+      "vance",
+      "g20",
+      "photos",
+      "lavrov",
+      "russia"
+    ]
+  },
+  {
     "label": "Arch Work",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "release",
       "house",
       "continue"
-    ]
-  },
-  {
-    "label": "Disaster Aid",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "trump",
-      "aid",
-      "minnesota",
-      "disaster",
-      "admin",
-      "walz"
     ]
   }
 ]
