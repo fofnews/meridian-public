@@ -11,5 +11,18 @@
       "planes",
       "injuries"
     ]
+  },
+  {
+    "label": "Earthquake Northwest",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "china",
+      "displaced",
+      "deadly",
+      "earthquake",
+      "northwest",
+      "face"
+    ]
   }
 ]
