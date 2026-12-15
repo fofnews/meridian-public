@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Alex Pretti",
+    "count": 7,
+    "sources": 5,
+    "keywords": [
+      "alex",
+      "pretti",
+      "charged",
+      "agent",
+      "shooting",
+      "death"
+    ]
+  },
+  {
     "label": "Jfk Airport",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "lavrov",
       "russia",
       "marco"
-    ]
-  },
-  {
-    "label": "Alex Pretti",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "alex",
-      "pretti",
-      "charged",
-      "shooting",
-      "agent",
-      "immigration"
     ]
   }
 ]
