@@ -14,8 +14,8 @@
   },
   {
     "label": "Trump Tells",
-    "count": 7,
-    "sources": 5,
+    "count": 8,
+    "sources": 6,
     "keywords": [
       "trump",
       "g20",
@@ -23,6 +23,19 @@
       "tells",
       "respect",
       "some"
+    ]
+  },
+  {
+    "label": "Planes Collide",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "collide",
+      "airport",
+      "planes",
+      "jfk",
+      "tarmac",
+      "york"
     ]
   },
   {
@@ -75,19 +88,6 @@
       "earthquake",
       "northwest",
       "face"
-    ]
-  },
-  {
-    "label": "Planes Collide",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "collide",
-      "airport",
-      "planes",
-      "jfk",
-      "tarmac",
-      "injured"
     ]
   },
   {
