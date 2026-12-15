@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Judge Dismisses",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "judge",
+      "classified",
+      "comey",
+      "against",
+      "leak",
+      "case"
+    ]
+  },
+  {
     "label": "Jacky Liang",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "almost",
       "cyberattack",
       "british"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "supreme",
-      "court",
-      "ten",
-      "commandments",
-      "declines",
-      "classrooms"
     ]
   }
 ]
