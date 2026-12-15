@@ -26,6 +26,32 @@
     ]
   },
   {
+    "label": "Disaster Aid",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "aid",
+      "minnesota",
+      "disaster",
+      "admin",
+      "walz"
+    ]
+  },
+  {
+    "label": "Ukraine War",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "g20",
+      "ukraine",
+      "putin",
+      "war",
+      "tells",
+      "address"
+    ]
+  },
+  {
     "label": "Planes Collide",
     "count": 4,
     "sources": 3,
@@ -75,32 +101,6 @@
       "governor",
       "vote",
       "short"
-    ]
-  },
-  {
-    "label": "Trump Administration",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "arch",
-      "asks",
-      "court",
-      "citing",
-      "administration"
-    ]
-  },
-  {
-    "label": "Trump Admin",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "aid",
-      "minnesota",
-      "admin",
-      "walz",
-      "disaster"
     ]
   }
 ]
