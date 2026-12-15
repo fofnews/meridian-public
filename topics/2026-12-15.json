@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Alex Pretti",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "alex",
+      "pretti",
+      "murder",
+      "agent",
+      "charges",
+      "shot"
+    ]
+  },
+  {
     "label": "Jfk Airport",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "pet",
       "deputy",
       "kills"
-    ]
-  },
-  {
-    "label": "Marco Rubio",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "rubio",
-      "vance",
-      "g20",
-      "lavrov",
-      "russia",
-      "marco"
     ]
   }
 ]
