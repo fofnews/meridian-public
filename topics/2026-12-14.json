@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Judge Dismisses",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "judge",
+      "comey",
+      "doj",
+      "dismisses",
+      "trump",
+      "charge"
+    ]
+  },
+  {
     "label": "Instagram Facebook",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "summit",
       "world",
       "florida"
-    ]
-  },
-  {
-    "label": "Behind Energy",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "russia",
-      "energy",
-      "behind",
-      "almost",
-      "cyberattack",
-      "british"
     ]
   }
 ]
