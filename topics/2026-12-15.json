@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Putin Tells",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "g20",
+      "ukraine",
+      "putin",
+      "tells",
+      "russia",
+      "leaders"
+    ]
+  },
+  {
     "label": "Planes Collide",
     "count": 5,
     "sources": 4,
@@ -88,19 +101,6 @@
       "disaster",
       "admin",
       "walz"
-    ]
-  },
-  {
-    "label": "Ukraine War",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "g20",
-      "ukraine",
-      "putin",
-      "war",
-      "tells",
-      "address"
     ]
   }
 ]
