@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Jfk Airport",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "airport",
+      "collide",
+      "planes",
+      "jfk",
+      "york",
+      "tarmac"
+    ]
+  },
+  {
     "label": "Prisoner Swap",
     "count": 5,
     "sources": 5,
@@ -49,19 +62,6 @@
       "tells",
       "russia",
       "leaders"
-    ]
-  },
-  {
-    "label": "Planes Collide",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "collide",
-      "airport",
-      "planes",
-      "jfk",
-      "tarmac",
-      "york"
     ]
   },
   {
