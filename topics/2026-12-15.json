@@ -14,7 +14,7 @@
   },
   {
     "label": "Trump Tells",
-    "count": 8,
+    "count": 9,
     "sources": 6,
     "keywords": [
       "trump",
@@ -36,6 +36,19 @@
       "jfk",
       "tarmac",
       "york"
+    ]
+  },
+  {
+    "label": "Prisoner Swap",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "ukraine",
+      "russia",
+      "prisoner",
+      "swap",
+      "hold",
+      "largest"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "teen",
       "charged",
       "indifference"
-    ]
-  },
-  {
-    "label": "Travis Hunter",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "metcalf",
-      "travis",
-      "hunter",
-      "jaguars",
-      "steelers",
-      "heated"
     ]
   }
 ]
