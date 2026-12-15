@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Trump Sit",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "trump",
+      "bbc",
+      "defamation",
+      "sit",
+      "deposition",
+      "lawsuit"
+    ]
+  },
+  {
     "label": "Jfk Airport",
     "count": 6,
     "sources": 5,
@@ -36,6 +49,19 @@
       "jfk",
       "york",
       "tarmac"
+    ]
+  },
+  {
+    "label": "Blood Test",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "blood",
+      "test",
+      "cancer",
+      "approves",
+      "detecting",
+      "fda"
     ]
   },
   {
@@ -75,32 +101,6 @@
       "oversight",
       "release",
       "investigation"
-    ]
-  },
-  {
-    "label": "Bbc Defamation",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "trump",
-      "bbc",
-      "defamation",
-      "sit",
-      "deposition",
-      "lawsuit"
-    ]
-  },
-  {
-    "label": "Alex Pretti",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "alex",
-      "pretti",
-      "charged",
-      "immigration",
-      "shooting",
-      "death"
     ]
   }
 ]
