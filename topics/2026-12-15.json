@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Prisoner Swap",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "ukraine",
+      "russia",
+      "prisoner",
+      "swap",
+      "largest",
+      "hold"
+    ]
+  },
+  {
     "label": "Planes Collide",
     "count": 5,
     "sources": 4,
@@ -39,16 +52,29 @@
     ]
   },
   {
-    "label": "Prisoner Swap",
+    "label": "Arch Work",
     "count": 4,
     "sources": 4,
     "keywords": [
-      "ukraine",
-      "russia",
-      "prisoner",
-      "swap",
-      "hold",
-      "largest"
+      "trump",
+      "arch",
+      "asks",
+      "court",
+      "citing",
+      "work"
+    ]
+  },
+  {
+    "label": "Oversight Democrats",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "democrats",
+      "epstein",
+      "oversight",
+      "release",
+      "house",
+      "continue"
     ]
   },
   {
@@ -75,32 +101,6 @@
       "war",
       "tells",
       "address"
-    ]
-  },
-  {
-    "label": "Marco Rubio",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "rubio",
-      "vance",
-      "g20",
-      "photos",
-      "marco",
-      "lavrov"
-    ]
-  },
-  {
-    "label": "Jacky Liang",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "killing",
-      "liang",
-      "jacky",
-      "teen",
-      "charged",
-      "indifference"
     ]
   }
 ]
