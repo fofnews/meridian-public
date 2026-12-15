@@ -14,15 +14,28 @@
   },
   {
     "label": "Trump Tells",
-    "count": 3,
-    "sources": 3,
+    "count": 4,
+    "sources": 4,
     "keywords": [
       "trump",
       "g20",
       "leaders",
+      "like",
       "tells",
-      "don",
-      "respect"
+      "few"
+    ]
+  },
+  {
+    "label": "Trade Deal",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "india",
+      "trade",
+      "deal",
+      "500bn",
+      "sign",
+      "benefit"
     ]
   },
   {
