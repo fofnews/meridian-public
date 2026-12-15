@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Florida Daycare",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "raccoon",
+      "florida",
+      "daycare",
+      "pet",
+      "deputy",
+      "kills"
+    ]
+  },
+  {
     "label": "Marco Rubio",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "shooting",
       "agent",
       "immigration"
-    ]
-  },
-  {
-    "label": "Prisoner Swap",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "ukraine",
-      "russia",
-      "prisoner",
-      "swap",
-      "largest",
-      "hold"
     ]
   }
 ]
