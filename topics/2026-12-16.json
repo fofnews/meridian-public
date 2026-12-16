@@ -1,5 +1,18 @@
 [
   {
+    "label": "Supreme Court",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "supreme",
+      "court",
+      "jean",
+      "carroll",
+      "trump",
+      "appeal"
+    ]
+  },
+  {
     "label": "Nvidia Chips",
     "count": 4,
     "sources": 4,
@@ -23,19 +36,6 @@
       "nvidia",
       "admits",
       "foreign"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "supreme",
-      "court",
-      "trump",
-      "jean",
-      "carroll",
-      "million"
     ]
   },
   {
