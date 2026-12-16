@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Zelensky Willing",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "step",
+      "war",
+      "zelensky",
+      "willing",
+      "russia",
+      "end"
+    ]
+  },
+  {
     "label": "States Sue",
     "count": 3,
     "sources": 3,
@@ -66,20 +79,20 @@
   },
   {
     "label": "Jinping G20",
-    "count": 3,
+    "count": 4,
     "sources": 2,
     "keywords": [
       "trump",
-      "jinping",
       "g20",
+      "jinping",
       "dinner",
-      "meets",
-      "china"
+      "china",
+      "meets"
     ]
   },
   {
     "label": "Jensen Huang",
-    "count": 3,
+    "count": 4,
     "sources": 2,
     "keywords": [
       "jensen",
