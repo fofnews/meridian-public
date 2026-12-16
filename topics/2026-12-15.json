@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Blood Test",
+    "count": 8,
+    "sources": 7,
+    "keywords": [
+      "blood",
+      "test",
+      "cancer",
+      "approves",
+      "fda",
+      "can"
+    ]
+  },
+  {
     "label": "Jfk Airport",
     "count": 7,
     "sources": 7,
@@ -78,29 +91,16 @@
     ]
   },
   {
-    "label": "Blood Test",
-    "count": 7,
+    "label": "Grand Jury",
+    "count": 6,
     "sources": 6,
     "keywords": [
-      "blood",
-      "test",
-      "cancer",
-      "approves",
-      "fda",
-      "detecting"
-    ]
-  },
-  {
-    "label": "Pet Raccoon",
-    "count": 7,
-    "sources": 5,
-    "keywords": [
-      "raccoon",
-      "daycare",
-      "florida",
-      "pet",
-      "kills",
-      "baby"
+      "grand",
+      "jury",
+      "comey",
+      "indict",
+      "james",
+      "leak"
     ]
   }
 ]
