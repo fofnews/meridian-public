@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Alex Pretti",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "alex",
+      "pretti",
+      "murder",
+      "agent",
+      "charged",
+      "border"
+    ]
+  },
+  {
     "label": "Nvidia Chips",
     "count": 3,
     "sources": 3,
@@ -52,16 +65,29 @@
     ]
   },
   {
-    "label": "Alex Pretti",
+    "label": "Jinping G20",
     "count": 3,
     "sources": 2,
     "keywords": [
-      "charged",
-      "alex",
-      "pretti",
-      "murder",
-      "agent",
-      "trump"
+      "trump",
+      "jinping",
+      "g20",
+      "dinner",
+      "meets",
+      "china"
+    ]
+  },
+  {
+    "label": "Jensen Huang",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "jensen",
+      "huang",
+      "admits",
+      "affairs",
+      "foreign",
+      "nationals"
     ]
   }
 ]
