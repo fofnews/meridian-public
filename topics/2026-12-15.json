@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Pet Raccoon",
+    "count": 7,
+    "sources": 5,
+    "keywords": [
+      "raccoon",
+      "daycare",
+      "florida",
+      "pet",
+      "kills",
+      "baby"
+    ]
+  },
+  {
     "label": "Blood Test",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "approves",
       "detecting",
       "fda"
-    ]
-  },
-  {
-    "label": "Florida Daycare",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "raccoon",
-      "florida",
-      "daycare",
-      "pet",
-      "deputy",
-      "kills"
     ]
   }
 ]
