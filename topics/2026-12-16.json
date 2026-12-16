@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Charlie Kirk",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "charlie",
+      "kirk",
+      "posts",
+      "reaches",
+      "settlement",
+      "woman"
+    ]
+  },
+  {
     "label": "Alex Pretti",
     "count": 5,
     "sources": 4,
@@ -88,19 +101,6 @@
       "agent",
       "charged",
       "border"
-    ]
-  },
-  {
-    "label": "San Francisco",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "san",
-      "francisco",
-      "duty",
-      "shows",
-      "video",
-      "woman"
     ]
   }
 ]
