@@ -562,5 +562,50 @@
     "categories": [],
     "collectRun": "2026-12-16T07:00:00.000Z",
     "collectedAt": "2026-12-16T07:00:01.820Z"
+  },
+  {
+    "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
+    "description": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
+    "link": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+    "pubDate": "Wed, 16 Dec 2026 07:02:18 +0000",
+    "source": "NY Times",
+    "categories": [
+      "robberies and thefts",
+      "police",
+      "computer chips",
+      "organized crime",
+      "freight (cargo)",
+      "nvidia corporation",
+      "california",
+      "ontario (calif)",
+      "san bernardino county (calif)",
+      "nvidia security controversy",
+      "fontana (calif)",
+      "palmdale (calif)"
+    ],
+    "collectRun": "2026-12-16T07:15:00.000Z",
+    "collectedAt": "2026-12-16T07:15:01.874Z"
+  },
+  {
+    "title": "Opinion | Ukraine’s ‘killing machine’ continues. Russia’s casualty count keeps rising. - The Washington Post",
+    "description": "Opinion | Ukraine’s ‘killing machine’ continues. Russia’s casualty count keeps rising.  The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMXpuU2ZCbUZwcU9uUGx4aDdpWGZHUGNnVU5ZYXFGVl9RbVpYS0g1QW9hMzYxMFFMaDl0c1pxLWpaa25OVWpFaDlGcDBkSEgxb29ycDFSNzdJLWM5N1JBWmhqQlZ0ZjNZbUJZUlhXakUtNEtCNzViUTFkWk9QYmZsLVg4dnNDNGdRRkJDZk1ERzNKT29LcUlvbVlpeFZzZkJvQTR5aHdn?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 07:25:37 GMT",
+    "source": "Washington Post",
+    "categories": [],
+    "collectRun": "2026-12-16T07:15:00.000Z",
+    "collectedAt": "2026-12-16T07:15:01.874Z"
+  },
+  {
+    "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+    "description": "Prime Minister Anthony Albanese calls a virtual meeting of state and federal leaders next week to discuss the breaches.",
+    "link": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+    "pubDate": "Wed, 16 Dec 2026 06:40:21 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-16T07:15:00.000Z",
+    "collectedAt": "2026-12-16T07:15:01.874Z"
   }
 ]
