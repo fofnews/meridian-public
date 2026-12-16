@@ -39,6 +39,32 @@
     ]
   },
   {
+    "label": "States Sue",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "states",
+      "sue",
+      "giants",
+      "four",
+      "anthropic",
+      "chinese"
+    ]
+  },
+  {
+    "label": "Supreme Court",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "supreme",
+      "court",
+      "magazines",
+      "gun",
+      "high",
+      "capacity"
+    ]
+  },
+  {
     "label": "Alex Pretti",
     "count": 4,
     "sources": 3,
@@ -75,32 +101,6 @@
       "shows",
       "woman",
       "officer"
-    ]
-  },
-  {
-    "label": "Russia Ukraine",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "witkoff",
-      "kushner",
-      "russia",
-      "ukraine",
-      "prisoner",
-      "belarus"
-    ]
-  },
-  {
-    "label": "Movies 2026",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "2026",
-      "favorite",
-      "movies",
-      "desserts",
-      "america",
-      "washington"
     ]
   }
 ]
