@@ -1,8 +1,8 @@
 [
   {
     "label": "Supreme Court",
-    "count": 10,
-    "sources": 8,
+    "count": 11,
+    "sources": 9,
     "keywords": [
       "supreme",
       "court",
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "San Francisco",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "san",
+      "francisco",
+      "duty",
+      "shows",
+      "video",
+      "woman"
+    ]
+  },
+  {
     "label": "Jensen Huang",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "four",
       "anthropic",
       "chinese"
-    ]
-  },
-  {
-    "label": "Supreme Court",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "supreme",
-      "court",
-      "magazines",
-      "gun",
-      "high",
-      "capacity"
     ]
   }
 ]
