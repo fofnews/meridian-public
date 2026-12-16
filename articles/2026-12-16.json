@@ -891,5 +891,70 @@
     "categories": [],
     "collectRun": "2026-12-16T09:00:00.000Z",
     "collectedAt": "2026-12-16T09:00:01.645Z"
+  },
+  {
+    "title": "Morning news brief",
+    "description": "",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
+    "pubDate": "Wed, 16 Dec 2026 04:03:06 -0500",
+    "source": "NPR",
+    "categories": [],
+    "collectRun": "2026-12-16T09:15:00.000Z",
+    "collectedAt": "2026-12-16T09:15:03.234Z"
+  },
+  {
+    "title": "Mapping the growing threats facing mosques across the US",
+    "description": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
+    "link": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
+    "pubDate": "Wed, 16 Dec 2026 08:56:33 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-16T09:15:00.000Z",
+    "collectedAt": "2026-12-16T09:15:03.234Z"
+  },
+  {
+    "title": "Indonesia central bank hikes rates again to defend rupiah - Reuters",
+    "description": "Indonesia central bank hikes rates again to defend rupiah  Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 07:36:26 GMT",
+    "source": "Reuters",
+    "categories": [],
+    "collectRun": "2026-12-16T09:15:00.000Z",
+    "collectedAt": "2026-12-16T09:15:03.234Z"
+  },
+  {
+    "title": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
+    "description": "President Donald Trump touted $625 billion in new G20 trade deals at the Miami summit, linking U.S. market access to tariffs, AI and Ukraine.",
+    "link": "https://www.foxnews.com/politics/trumps-g20-victory-lap-mixes-ambitious-promises-blunt-warnings-allies-adversaries",
+    "pubDate": "Wed, 16 Dec 2026 04:00:23 -0500",
+    "source": "Fox News",
+    "categories": [
+      "10a64699-1110-5ab8-8bb6-c8892f6e0514",
+      "fnc",
+      "fox news",
+      "fox-news/person/donald-trump",
+      "fox-news/g20",
+      "fox-news/world/global-economy/trade",
+      "fox-news/person/xi-jinping",
+      "fox-news/world/personalities/vladimir-putin",
+      "fox-news/person/recep-tayyip-erdogan",
+      "fox-news/politics/foreign-policy",
+      "fox-news/politics",
+      "article"
+    ],
+    "collectRun": "2026-12-16T09:15:00.000Z",
+    "collectedAt": "2026-12-16T09:15:03.234Z"
+  },
+  {
+    "title": "Whoopi Goldberg admits to hiring an immigrant worker, claims he was ‘disappeared’ by Trump admin",
+    "description": "Goldberg revealed that she knew someone who was deported last month.",
+    "link": "https://nypost.com/2026/12/16/media/the-view-whoopi-goldberg-admits-to-hiring-an-immigrant-worker-claiming-he-was-deported-by-trump/",
+    "pubDate": "Wed, 16 Dec 2026 04:08:22 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-16T09:15:00.000Z",
+    "collectedAt": "2026-12-16T09:15:03.234Z"
   }
 ]
