@@ -40,6 +40,19 @@
   },
   {
     "label": "Alex Pretti",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "alex",
+      "pretti",
+      "murder",
+      "agent",
+      "charged",
+      "charges"
+    ]
+  },
+  {
+    "label": "Alex Pretti",
     "count": 9,
     "sources": 6,
     "keywords": [
@@ -52,29 +65,16 @@
     ]
   },
   {
-    "label": "Alex Pretti",
-    "count": 6,
+    "label": "Jfk Airport",
+    "count": 7,
     "sources": 6,
     "keywords": [
-      "alex",
-      "pretti",
-      "murder",
-      "agent",
-      "charges",
-      "shot"
-    ]
-  },
-  {
-    "label": "Jfk Airport",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
       "airport",
-      "collide",
       "planes",
       "jfk",
+      "collide",
       "york",
-      "tarmac"
+      "ground"
     ]
   },
   {
