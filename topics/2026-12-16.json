@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Russia Ukraine",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "witkoff",
+      "kushner",
+      "russia",
+      "ukraine",
+      "prisoner",
+      "belarus"
+    ]
+  },
+  {
     "label": "Zelensky Willing",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "dinner",
       "china",
       "meets"
-    ]
-  },
-  {
-    "label": "Jensen Huang",
-    "count": 4,
-    "sources": 2,
-    "keywords": [
-      "jensen",
-      "huang",
-      "admits",
-      "affairs",
-      "foreign",
-      "nationals"
     ]
   }
 ]
