@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Willing Export",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "china",
+      "willing",
+      "export",
+      "chips",
+      "told"
+    ]
+  },
+  {
     "label": "States Sue",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "leaders",
       "epoch",
       "times"
-    ]
-  },
-  {
-    "label": "San Francisco",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "san",
-      "francisco",
-      "duty",
-      "shows",
-      "woman",
-      "officer"
     ]
   }
 ]
