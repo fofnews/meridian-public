@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Blood Test",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "blood",
+      "test",
+      "cancer",
+      "approves",
+      "fda",
+      "detecting"
+    ]
+  },
+  {
     "label": "Pet Raccoon",
     "count": 7,
     "sources": 5,
@@ -88,19 +101,6 @@
       "pet",
       "kills",
       "baby"
-    ]
-  },
-  {
-    "label": "Blood Test",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "blood",
-      "test",
-      "cancer",
-      "approves",
-      "detecting",
-      "fda"
     ]
   }
 ]
