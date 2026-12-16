@@ -1,8 +1,8 @@
 [
   {
     "label": "Supreme Court",
-    "count": 9,
-    "sources": 7,
+    "count": 10,
+    "sources": 8,
     "keywords": [
       "supreme",
       "court",
@@ -84,23 +84,23 @@
     "keywords": [
       "supreme",
       "court",
+      "alabama",
+      "map",
+      "fight",
+      "tosses"
+    ]
+  },
+  {
+    "label": "Supreme Court",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "supreme",
+      "court",
       "magazines",
       "gun",
       "high",
       "capacity"
-    ]
-  },
-  {
-    "label": "Takeaways G20",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "g20",
-      "summit",
-      "takeaways",
-      "leaders",
-      "epoch",
-      "times"
     ]
   }
 ]
