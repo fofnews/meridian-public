@@ -1,15 +1,28 @@
 [
   {
-    "label": "York 2026",
-    "count": 4,
+    "label": "2026 Best",
+    "count": 5,
     "sources": 2,
     "keywords": [
       "2026",
       "best",
-      "york",
-      "dishes",
       "year",
-      "ever"
+      "ever",
+      "york",
+      "dishes"
+    ]
+  },
+  {
+    "label": "Alex Pretti",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "charged",
+      "alex",
+      "pretti",
+      "murder",
+      "agent",
+      "trump"
     ]
   }
 ]
