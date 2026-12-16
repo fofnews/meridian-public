@@ -1,5 +1,18 @@
 [
   {
+    "label": "Nvidia Chips",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "stolen",
+      "nvidia",
+      "chips",
+      "200",
+      "million",
+      "recovered"
+    ]
+  },
+  {
     "label": "Jensen Huang",
     "count": 4,
     "sources": 4,
@@ -10,6 +23,19 @@
       "nvidia",
       "admits",
       "foreign"
+    ]
+  },
+  {
+    "label": "Supreme Court",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "supreme",
+      "court",
+      "trump",
+      "jean",
+      "carroll",
+      "million"
     ]
   },
   {
@@ -26,16 +52,16 @@
     ]
   },
   {
-    "label": "Nvidia Chips",
-    "count": 3,
+    "label": "Takeaways G20",
+    "count": 4,
     "sources": 3,
     "keywords": [
-      "200",
-      "stolen",
-      "nvidia",
-      "chips",
-      "million",
-      "recovered"
+      "g20",
+      "summit",
+      "takeaways",
+      "leaders",
+      "epoch",
+      "times"
     ]
   },
   {
@@ -75,32 +101,6 @@
       "chinese",
       "four",
       "openai"
-    ]
-  },
-  {
-    "label": "2026 Best",
-    "count": 5,
-    "sources": 2,
-    "keywords": [
-      "2026",
-      "best",
-      "year",
-      "ever",
-      "york",
-      "dishes"
-    ]
-  },
-  {
-    "label": "Jinping G20",
-    "count": 4,
-    "sources": 2,
-    "keywords": [
-      "trump",
-      "g20",
-      "jinping",
-      "dinner",
-      "china",
-      "meets"
     ]
   }
 ]
