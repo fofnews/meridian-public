@@ -1,21 +1,21 @@
 [
   {
     "label": "Supreme Court",
-    "count": 6,
-    "sources": 6,
+    "count": 8,
+    "sources": 7,
     "keywords": [
       "supreme",
       "court",
       "jean",
       "carroll",
       "trump",
-      "appeal"
+      "hear"
     ]
   },
   {
     "label": "Nvidia Chips",
-    "count": 4,
-    "sources": 4,
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "stolen",
       "nvidia",
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "San Francisco",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "san",
+      "francisco",
+      "duty",
+      "shows",
+      "woman",
+      "officer"
+    ]
+  },
+  {
     "label": "Russia Ukraine",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "willing",
       "russia",
       "end"
-    ]
-  },
-  {
-    "label": "States Sue",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "states",
-      "sue",
-      "giants",
-      "chinese",
-      "four",
-      "openai"
     ]
   }
 ]
