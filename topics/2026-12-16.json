@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Charlie Kirk",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "charlie",
+      "kirk",
+      "posts",
+      "settlement",
+      "woman",
+      "reaches"
+    ]
+  },
+  {
     "label": "600 000",
     "count": 6,
     "sources": 6,
@@ -88,19 +101,6 @@
       "tosses",
       "against",
       "map"
-    ]
-  },
-  {
-    "label": "Let Schools",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "google",
-      "let",
-      "schools",
-      "opt",
-      "ftc",
-      "pay"
     ]
   }
 ]
