@@ -53,8 +53,8 @@
   },
   {
     "label": "Epstein Files",
-    "count": 5,
-    "sources": 4,
+    "count": 6,
+    "sources": 5,
     "keywords": [
       "trump",
       "epstein",
@@ -62,6 +62,19 @@
       "veto",
       "files",
       "happens"
+    ]
+  },
+  {
+    "label": "House Lords",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "abolish",
+      "house",
+      "lords",
+      "burnham",
+      "plan",
+      "leader"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "votes",
       "impeach",
       "philippines"
-    ]
-  },
-  {
-    "label": "Accused Training",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "marine",
-      "extradited",
-      "training",
-      "accused",
-      "chinese",
-      "pilots"
     ]
   }
 ]
