@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Tiktok Fined",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "tiktok",
+      "addictive",
+      "fined",
+      "features",
+      "record",
+      "billion"
+    ]
+  },
+  {
     "label": "Trump Vetoes",
     "count": 6,
     "sources": 5,
@@ -23,19 +36,6 @@
       "override",
       "vetoes",
       "house"
-    ]
-  },
-  {
-    "label": "Tiktok Fined",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "tiktok",
-      "fined",
-      "addictive",
-      "features",
-      "billion",
-      "record"
     ]
   },
   {
