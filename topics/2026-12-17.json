@@ -11,5 +11,18 @@
       "bill",
       "minutes"
     ]
+  },
+  {
+    "label": "Trump Vetoes",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "vetoes",
+      "epstein",
+      "bill",
+      "override",
+      "second"
+    ]
   }
 ]
