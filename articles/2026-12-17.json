@@ -1065,5 +1065,41 @@
     "categories": [],
     "collectRun": "2026-12-17T08:15:00.000Z",
     "collectedAt": "2026-12-17T08:15:01.357Z"
+  },
+  {
+    "title": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
+    "description": "Some claim that AI may already surpass human intelligence. What does that mean for us all?",
+    "link": "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over?traffic_source=rss",
+    "pubDate": "Thu, 17 Dec 2026 08:19:51 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news analysis"
+    ],
+    "collectRun": "2026-12-17T08:30:00.000Z",
+    "collectedAt": "2026-12-17T08:30:02.622Z"
+  },
+  {
+    "title": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
+    "description": "Argentina, Paraguay and Uruguay qualify despite hosting only one game each.",
+    "link": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss",
+    "pubDate": "Thu, 17 Dec 2026 08:02:31 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "sport"
+    ],
+    "collectRun": "2026-12-17T08:30:00.000Z",
+    "collectedAt": "2026-12-17T08:30:02.622Z"
+  },
+  {
+    "title": "Gaza live: Severe storms continue to batter Gaza amid Israeli blockade",
+    "description": "Rough weather brings added misery to over 1.4 million Palestinians living in tents or makeshift shelters.",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss",
+    "pubDate": "Thu, 17 Dec 2026 07:49:26 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-17T08:30:00.000Z",
+    "collectedAt": "2026-12-17T08:30:02.622Z"
   }
 ]
