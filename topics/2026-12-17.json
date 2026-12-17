@@ -13,6 +13,32 @@
     ]
   },
   {
+    "label": "Tiktok Fined",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "tiktok",
+      "fined",
+      "addictive",
+      "features",
+      "billion",
+      "record"
+    ]
+  },
+  {
+    "label": "Trump Vetoes",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "epstein",
+      "vetoes",
+      "bill",
+      "override",
+      "second"
+    ]
+  },
+  {
     "label": "Howard Lutnick",
     "count": 4,
     "sources": 4,
@@ -39,6 +65,19 @@
     ]
   },
   {
+    "label": "Philippine Senate",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "duterte",
+      "philippine",
+      "senate",
+      "votes",
+      "impeach",
+      "philippines"
+    ]
+  },
+  {
     "label": "Accused Training",
     "count": 3,
     "sources": 3,
@@ -52,19 +91,6 @@
     ]
   },
   {
-    "label": "Trump Vetoes",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "vetoes",
-      "epstein",
-      "bill",
-      "override",
-      "second"
-    ]
-  },
-  {
     "label": "Strike Peacekeepers",
     "count": 3,
     "sources": 2,
@@ -75,19 +101,6 @@
       "nepal",
       "strike",
       "calls"
-    ]
-  },
-  {
-    "label": "Philippine Senate",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "duterte",
-      "philippine",
-      "senate",
-      "votes",
-      "impeach",
-      "sarah"
     ]
   }
 ]
