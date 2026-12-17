@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "600 000",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "cuellar",
+      "ethics",
+      "house",
+      "600",
+      "finds",
+      "000"
+    ]
+  },
+  {
     "label": "Willing Export",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "reaches",
       "settlement",
       "woman"
-    ]
-  },
-  {
-    "label": "Ethics Panel",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "cuellar",
-      "ethics",
-      "finds",
-      "house",
-      "600",
-      "panel"
     ]
   }
 ]
