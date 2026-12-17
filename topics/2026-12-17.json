@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "House Lords",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "house",
+      "lords",
+      "burnham",
+      "plan",
+      "abolish",
+      "leader"
+    ]
+  },
+  {
     "label": "Trump Vetoes",
     "count": 7,
     "sources": 5,
@@ -62,19 +75,6 @@
       "veto",
       "files",
       "happens"
-    ]
-  },
-  {
-    "label": "House Lords",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "abolish",
-      "house",
-      "lords",
-      "burnham",
-      "plan",
-      "leader"
     ]
   },
   {
