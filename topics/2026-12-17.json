@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Veto Epstein",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "epstein",
+      "veto",
+      "bill",
+      "files",
+      "happens"
+    ]
+  },
+  {
     "label": "Trump Vetoes",
     "count": 3,
     "sources": 3,
@@ -23,19 +36,6 @@
       "bill",
       "override",
       "second"
-    ]
-  },
-  {
-    "label": "Veto Epstein",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "veto",
-      "epstein",
-      "bill",
-      "files",
-      "draws"
     ]
   }
 ]
