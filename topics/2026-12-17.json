@@ -27,15 +27,15 @@
   },
   {
     "label": "Trump Vetoes",
-    "count": 6,
+    "count": 7,
     "sources": 5,
     "keywords": [
       "trump",
       "epstein",
       "bill",
       "override",
-      "vetoes",
-      "house"
+      "house",
+      "veto"
     ]
   },
   {
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Senate Grilling",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "lutnick",
+      "senate",
+      "grilling",
+      "howard",
+      "nvidia",
+      "faces"
+    ]
+  },
+  {
     "label": "Philippine Senate",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "accused",
       "chinese",
       "pilots"
-    ]
-  },
-  {
-    "label": "Sara Duterte",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "philippine",
-      "duterte",
-      "sara",
-      "guilty",
-      "having",
-      "unexplained"
     ]
   }
 ]
