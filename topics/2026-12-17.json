@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Trump Vetoes",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "epstein",
+      "bill",
+      "override",
+      "vetoes",
+      "house"
+    ]
+  },
+  {
     "label": "Tiktok Fined",
     "count": 5,
     "sources": 5,
@@ -26,6 +39,19 @@
     ]
   },
   {
+    "label": "Commerce Secretary",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "nvidia",
+      "lutnick",
+      "senate",
+      "scandal",
+      "chip",
+      "hearing"
+    ]
+  },
+  {
     "label": "Epstein Files",
     "count": 5,
     "sources": 4,
@@ -36,32 +62,6 @@
       "veto",
       "files",
       "happens"
-    ]
-  },
-  {
-    "label": "Trump Vetoes",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "trump",
-      "epstein",
-      "vetoes",
-      "bill",
-      "override",
-      "second"
-    ]
-  },
-  {
-    "label": "Howard Lutnick",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "nvidia",
-      "lutnick",
-      "senate",
-      "scandal",
-      "hearing",
-      "howard"
     ]
   },
   {
