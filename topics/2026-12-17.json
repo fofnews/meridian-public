@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Alice Huang",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "huang",
+      "nvidia",
+      "lutnick",
+      "alice",
+      "jensen",
+      "scandal"
+    ]
+  },
+  {
     "label": "Trump Vetoes",
     "count": 7,
     "sources": 5,
@@ -88,19 +101,6 @@
       "veto",
       "files",
       "happens"
-    ]
-  },
-  {
-    "label": "Alice Huang",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "huang",
-      "indicted",
-      "soon",
-      "lutnick",
-      "very",
-      "alice"
     ]
   }
 ]
