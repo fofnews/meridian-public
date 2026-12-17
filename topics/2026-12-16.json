@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Prisoner Swap",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "ukraine",
+      "prisoner",
+      "russia",
+      "witkoff",
+      "kushner",
+      "largest"
+    ]
+  },
+  {
     "label": "Willing Export",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "opt",
       "ftc",
       "pay"
-    ]
-  },
-  {
-    "label": "Charlie Kirk",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "charlie",
-      "kirk",
-      "posts",
-      "reaches",
-      "settlement",
-      "woman"
     ]
   }
 ]
