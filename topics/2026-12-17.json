@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Epstein Files",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "epstein",
+      "bill",
+      "veto",
+      "files",
+      "happens"
+    ]
+  },
+  {
     "label": "Trump Vetoes",
     "count": 4,
     "sources": 4,
@@ -49,19 +62,6 @@
       "scandal",
       "hearing",
       "howard"
-    ]
-  },
-  {
-    "label": "Veto Epstein",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "epstein",
-      "veto",
-      "bill",
-      "files",
-      "happens"
     ]
   },
   {
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Strike Peacekeepers",
+    "label": "Senate Grilling",
     "count": 3,
-    "sources": 2,
+    "sources": 3,
     "keywords": [
-      "israeli",
-      "peacekeepers",
-      "syria",
-      "nepal",
-      "strike",
-      "calls"
+      "lutnick",
+      "senate",
+      "grilling",
+      "howard",
+      "nvidia",
+      "face"
     ]
   }
 ]
