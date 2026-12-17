@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Epstein Files",
+    "count": 8,
+    "sources": 6,
+    "keywords": [
+      "trump",
+      "epstein",
+      "files",
+      "veto",
+      "bill",
+      "house"
+    ]
+  },
+  {
     "label": "Tiktok Fined",
     "count": 6,
     "sources": 6,
@@ -78,28 +91,15 @@
     ]
   },
   {
-    "label": "Senate Grilling",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "lutnick",
-      "senate",
-      "grilling",
-      "howard",
-      "nvidia",
-      "faces"
-    ]
-  },
-  {
-    "label": "Indicted Very",
-    "count": 4,
-    "sources": 4,
+    "label": "Alice Huang",
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "huang",
       "indicted",
-      "very",
       "soon",
       "lutnick",
+      "very",
       "alice"
     ]
   }
