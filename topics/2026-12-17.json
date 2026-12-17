@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Senate Grilling",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "lutnick",
+      "senate",
+      "grilling",
+      "nvidia",
+      "chip",
+      "howard"
+    ]
+  },
+  {
     "label": "Override Trump",
     "count": 6,
     "sources": 6,
@@ -88,19 +101,6 @@
       "override",
       "house",
       "veto"
-    ]
-  },
-  {
-    "label": "Commerce Secretary",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "nvidia",
-      "lutnick",
-      "senate",
-      "commerce",
-      "secretary",
-      "howard"
     ]
   }
 ]
