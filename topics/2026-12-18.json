@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Farm Bill",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "senate",
+      "farm",
+      "bill",
+      "passes",
+      "trump",
+      "booker"
+    ]
+  },
+  {
     "label": "Congress Overrides",
     "count": 5,
     "sources": 5,
@@ -65,16 +78,16 @@
     ]
   },
   {
-    "label": "Farm Bill",
-    "count": 4,
+    "label": "Ethics Panel",
+    "count": 5,
     "sources": 4,
     "keywords": [
-      "senate",
-      "farm",
-      "bill",
-      "booker",
-      "overnight",
-      "speech"
+      "refers",
+      "ethics",
+      "doj",
+      "house",
+      "panel",
+      "gop"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "free",
       "press",
       "unitedhealthcare"
-    ]
-  },
-  {
-    "label": "Luigi Mangione",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "luigi",
-      "mangione",
-      "sentencing",
-      "brian",
-      "thompson",
-      "ahead"
     ]
   }
 ]
