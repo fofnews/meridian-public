@@ -1,5 +1,18 @@
 [
   {
+    "label": "Ukraine Strikes",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "ukraine",
+      "bridge",
+      "strikes",
+      "crimea",
+      "moscow",
+      "installed"
+    ]
+  },
+  {
     "label": "Luigi Mangione",
     "count": 3,
     "sources": 3,
@@ -10,19 +23,6 @@
       "killing",
       "unitedhealthcare",
       "ceo"
-    ]
-  },
-  {
-    "label": "Ukraine Strikes",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "ukraine",
-      "bridge",
-      "strikes",
-      "crimea",
-      "moscow",
-      "installed"
     ]
   },
   {
