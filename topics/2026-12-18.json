@@ -1,28 +1,41 @@
 [
   {
     "label": "Luigi Mangione",
-    "count": 5,
-    "sources": 4,
+    "count": 7,
+    "sources": 6,
     "keywords": [
-      "luigi",
       "mangione",
-      "sentenced",
+      "luigi",
       "killing",
-      "unitedhealthcare",
-      "ceo"
+      "ceo",
+      "sentenced",
+      "unitedhealthcare"
     ]
   },
   {
     "label": "Elizabeth Holmes",
-    "count": 5,
-    "sources": 4,
+    "count": 6,
+    "sources": 5,
     "keywords": [
       "elizabeth",
       "holmes",
       "seeks",
-      "fraud",
       "conviction",
+      "fraud",
       "suppressed"
+    ]
+  },
+  {
+    "label": "Ukraine Strikes",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "ukraine",
+      "bridge",
+      "strikes",
+      "crimea",
+      "moscow",
+      "installed"
     ]
   },
   {
@@ -36,19 +49,6 @@
       "bill",
       "congress",
       "overrides"
-    ]
-  },
-  {
-    "label": "Ukraine Strikes",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "ukraine",
-      "bridge",
-      "strikes",
-      "crimea",
-      "moscow",
-      "installed"
     ]
   },
   {
