@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Elizabeth Holmes",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "elizabeth",
+      "holmes",
+      "seeks",
+      "fraud",
+      "conviction",
+      "suppressed"
+    ]
+  },
+  {
     "label": "Epstein Bill",
     "count": 4,
     "sources": 4,
@@ -36,19 +49,6 @@
       "crimea",
       "moscow",
       "installed"
-    ]
-  },
-  {
-    "label": "Elizabeth Holmes",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "elizabeth",
-      "holmes",
-      "seeks",
-      "suppressed",
-      "overturn",
-      "fraud"
     ]
   },
   {
