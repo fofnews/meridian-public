@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Jie Cai",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "subway",
+      "chinese",
+      "funeral",
+      "jie",
+      "cai",
+      "liang"
+    ]
+  },
+  {
     "label": "Cory Mills",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "crimea",
       "moscow",
       "installed"
-    ]
-  },
-  {
-    "label": "Jie Cai",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "subway",
-      "funeral",
-      "jie",
-      "cai",
-      "liang",
-      "chinese"
     ]
   }
 ]
