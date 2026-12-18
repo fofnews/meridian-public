@@ -1,7 +1,7 @@
 [
   {
     "label": "Luigi Mangione",
-    "count": 4,
+    "count": 5,
     "sources": 4,
     "keywords": [
       "luigi",
@@ -10,6 +10,19 @@
       "killing",
       "unitedhealthcare",
       "ceo"
+    ]
+  },
+  {
+    "label": "Epstein Bill",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "epstein",
+      "trump",
+      "veto",
+      "bill",
+      "congress",
+      "overrides"
     ]
   },
   {
@@ -26,6 +39,19 @@
     ]
   },
   {
+    "label": "Elizabeth Holmes",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "elizabeth",
+      "holmes",
+      "seeks",
+      "suppressed",
+      "overturn",
+      "fraud"
+    ]
+  },
+  {
     "label": "Italian Island",
     "count": 4,
     "sources": 4,
@@ -36,32 +62,6 @@
       "rocks",
       "italian",
       "island"
-    ]
-  },
-  {
-    "label": "Epstein Bill",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "epstein",
-      "trump",
-      "veto",
-      "bill",
-      "congress",
-      "overrides"
-    ]
-  },
-  {
-    "label": "Elizabeth Holmes",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "elizabeth",
-      "holmes",
-      "seeks",
-      "overturn",
-      "fraud",
-      "conviction"
     ]
   },
   {
