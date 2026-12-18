@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Justin Timberlake",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "justin",
+      "timberlake",
+      "abuse",
+      "toddler",
+      "documentary",
+      "experienced"
+    ]
+  },
+  {
     "label": "Luigi Mangione",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "won",
       "sending",
       "chips"
-    ]
-  },
-  {
-    "label": "Luigi Mangione",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "luigi",
-      "mangione",
-      "killed",
-      "free",
-      "press",
-      "man"
     ]
   }
 ]
