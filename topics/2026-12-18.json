@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Luigi Mangione",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "luigi",
+      "mangione",
+      "sentencing",
+      "brian",
+      "thompson",
+      "ahead"
+    ]
+  },
+  {
     "label": "Justin Timberlake",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "toddler",
       "documentary",
       "experienced"
-    ]
-  },
-  {
-    "label": "Luigi Mangione",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "luigi",
-      "mangione",
-      "sentencing",
-      "brian",
-      "thompson",
-      "ahead"
     ]
   }
 ]
