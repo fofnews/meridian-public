@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Farm Bill",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "senate",
+      "farm",
+      "bill",
+      "booker",
+      "overnight",
+      "speech"
+    ]
+  },
+  {
     "label": "Luigi Mangione",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "brian",
       "thompson",
       "ahead"
-    ]
-  },
-  {
-    "label": "Justin Timberlake",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "justin",
-      "timberlake",
-      "abuse",
-      "toddler",
-      "documentary",
-      "experienced"
     ]
   }
 ]
