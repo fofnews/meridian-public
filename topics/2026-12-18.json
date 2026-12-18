@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Congress Overrides",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "epstein",
+      "trump",
+      "veto",
+      "bill",
+      "congress",
+      "overrides"
+    ]
+  },
+  {
     "label": "Ukraine Strikes",
     "count": 5,
     "sources": 5,
@@ -39,29 +52,29 @@
     ]
   },
   {
-    "label": "Epstein Bill",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "epstein",
-      "trump",
-      "veto",
-      "bill",
-      "congress",
-      "overrides"
-    ]
-  },
-  {
-    "label": "Italian Island",
-    "count": 4,
-    "sources": 4,
+    "label": "Least Migrants",
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "migrants",
+      "least",
       "dead",
       "dinghy",
       "rocks",
-      "italian",
-      "island"
+      "italian"
+    ]
+  },
+  {
+    "label": "Luigi Mangione",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "luigi",
+      "mangione",
+      "killed",
+      "free",
+      "press",
+      "unitedhealthcare"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "brian",
       "thompson",
       "ahead"
-    ]
-  },
-  {
-    "label": "Howard Lutnick",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "howard",
-      "lutnick",
-      "nvidia",
-      "won",
-      "sending",
-      "chips"
     ]
   }
 ]
