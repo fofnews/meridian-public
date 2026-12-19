@@ -1,5 +1,18 @@
 [
   {
+    "label": "Dalai Lama",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "dune",
+      "china",
+      "dalai",
+      "lama",
+      "premiere",
+      "part"
+    ]
+  },
+  {
     "label": "Trump Veto",
     "count": 3,
     "sources": 3,
@@ -23,19 +36,6 @@
       "south",
       "korea",
       "threatens"
-    ]
-  },
-  {
-    "label": "Dune Part",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "dune",
-      "premiere",
-      "part",
-      "three",
-      "china",
-      "dalai"
     ]
   }
 ]
