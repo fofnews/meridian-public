@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Epstein Files",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "melania",
+      "epstein",
+      "files",
+      "trump",
+      "embarrassing",
+      "massie"
+    ]
+  },
+  {
     "label": "Black Sea",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "some",
       "air",
       "traffic"
-    ]
-  },
-  {
-    "label": "France Deploys",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "france",
-      "deploys",
-      "cost",
-      "living",
-      "police",
-      "protests"
     ]
   }
 ]
