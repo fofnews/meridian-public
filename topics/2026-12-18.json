@@ -1,15 +1,28 @@
 [
   {
     "label": "Luigi Mangione",
-    "count": 12,
+    "count": 13,
     "sources": 7,
     "keywords": [
       "mangione",
       "luigi",
-      "sentenced",
       "killing",
+      "sentenced",
       "ceo",
       "unitedhealthcare"
+    ]
+  },
+  {
+    "label": "Cory Mills",
+    "count": 8,
+    "sources": 7,
+    "keywords": [
+      "refers",
+      "ethics",
+      "cory",
+      "mills",
+      "house",
+      "rep"
     ]
   },
   {
@@ -52,16 +65,16 @@
     ]
   },
   {
-    "label": "Cory Mills",
+    "label": "Wire Fraud",
     "count": 6,
     "sources": 5,
     "keywords": [
-      "refers",
-      "ethics",
-      "house",
-      "doj",
-      "cory",
-      "mills"
+      "soldier",
+      "maduro",
+      "convicted",
+      "wire",
+      "fraud",
+      "capture"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "bill",
       "congress",
       "overrides"
-    ]
-  },
-  {
-    "label": "Ukraine Strikes",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "ukraine",
-      "bridge",
-      "strikes",
-      "crimea",
-      "moscow",
-      "installed"
     ]
   }
 ]
