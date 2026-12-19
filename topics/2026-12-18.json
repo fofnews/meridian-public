@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Luigi Mangione",
+    "count": 8,
+    "sources": 7,
+    "keywords": [
+      "mangione",
+      "luigi",
+      "killing",
+      "sentenced",
+      "ceo",
+      "life"
+    ]
+  },
+  {
     "label": "Cory Mills",
     "count": 8,
     "sources": 7,
@@ -26,16 +39,16 @@
     ]
   },
   {
-    "label": "Luigi Mangione",
-    "count": 7,
+    "label": "Wire Fraud",
+    "count": 8,
     "sources": 6,
     "keywords": [
-      "mangione",
-      "luigi",
-      "killing",
-      "life",
-      "sentenced",
-      "ceo"
+      "soldier",
+      "maduro",
+      "wire",
+      "fraud",
+      "capture",
+      "convicted"
     ]
   },
   {
@@ -62,19 +75,6 @@
       "threatens",
       "pull",
       "north"
-    ]
-  },
-  {
-    "label": "Wire Fraud",
-    "count": 7,
-    "sources": 5,
-    "keywords": [
-      "soldier",
-      "maduro",
-      "wire",
-      "fraud",
-      "convicted",
-      "capture"
     ]
   },
   {
