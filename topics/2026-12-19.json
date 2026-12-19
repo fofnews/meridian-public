@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Chief Justice",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "arkansas",
+      "chief",
+      "justice",
+      "bar",
+      "scandal",
+      "supreme"
+    ]
+  },
+  {
     "label": "Pull Troops",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "cignetti",
       "loss",
       "big"
-    ]
-  },
-  {
-    "label": "Luka Doncic",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "luka",
-      "doncic",
-      "austin",
-      "reaves",
-      "rolling",
-      "wasn"
     ]
   }
 ]
