@@ -50,5 +50,18 @@
       "korea",
       "threatens"
     ]
+  },
+  {
+    "label": "Faa Officials",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "faa",
+      "officials",
+      "take",
+      "some",
+      "air",
+      "traffic"
+    ]
   }
 ]
