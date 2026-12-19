@@ -505,5 +505,50 @@
     ],
     "collectRun": "2026-12-19T06:45:00.000Z",
     "collectedAt": "2026-12-19T06:45:01.257Z"
+  },
+  {
+    "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
+    "description": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
+    "link": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
+    "pubDate": "Sat, 19 Dec 2026 06:52:02 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "features"
+    ],
+    "collectRun": "2026-12-19T07:00:00.000Z",
+    "collectedAt": "2026-12-19T07:00:01.169Z"
+  },
+  {
+    "title": "Federal judge rebukes DOJ prosecutors over handling of Comey grand jury decision",
+    "description": "Judge Zia Faruqui rebuked Justice Department prosecutors over \"irregularities\" after a Washington, D.C. grand jury declined to indict James Comey.",
+    "link": "https://www.foxnews.com/us/federal-judge-rebukes-doj-prosecutors-handling-comey-grand-jury-decision",
+    "pubDate": "Sat, 19 Dec 2026 01:36:04 -0500",
+    "source": "Fox News",
+    "categories": [
+      "76a0e288-5e72-5fbf-b88e-6971d8c3f375",
+      "fnc",
+      "fox news",
+      "fox-news/us",
+      "fox-news/politics/federal-judges",
+      "fox-news/politics/judiciary",
+      "fox-news/entertainment/events/in-court",
+      "fox-news/politics/justice-department",
+      "fox-news/person/james-comey",
+      "fox-news/tech/topics/fbi",
+      "fox-news/us",
+      "article"
+    ],
+    "collectRun": "2026-12-19T07:00:00.000Z",
+    "collectedAt": "2026-12-19T07:00:01.169Z"
+  },
+  {
+    "title": "NYPD releases photos of armed thugs accused of $10K Central Park stickup",
+    "description": "The NYPD on Friday released photos of four armed crooks wanted for stealing $10,000 worth of valuables from two men in Central Park last weekend.",
+    "link": "https://nypost.com/2026/12/19/us-news/nypd-looking-for-four-armed-crooks-who-stole-10k-in-central-park-robberies/",
+    "pubDate": "Sat, 19 Dec 2026 01:59:17 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-19T07:00:00.000Z",
+    "collectedAt": "2026-12-19T07:00:01.169Z"
   }
 ]
