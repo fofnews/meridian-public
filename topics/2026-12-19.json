@@ -1,5 +1,18 @@
 [
   {
+    "label": "Epstein Files",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "doj",
+      "epstein",
+      "files",
+      "oklahoma",
+      "sues",
+      "law"
+    ]
+  },
+  {
     "label": "Dalai Lama",
     "count": 4,
     "sources": 4,
@@ -36,19 +49,6 @@
       "south",
       "korea",
       "threatens"
-    ]
-  },
-  {
-    "label": "Epstein Files",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "doj",
-      "epstein",
-      "files",
-      "law",
-      "challenge",
-      "oklahoma"
     ]
   }
 ]
