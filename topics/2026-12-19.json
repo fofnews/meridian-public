@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Luigi Mangione",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "luigi",
+      "mangione",
+      "years",
+      "prison",
+      "sentenced",
+      "gets"
+    ]
+  },
+  {
     "label": "Nepal Syria",
     "count": 3,
     "sources": 2,
@@ -88,19 +101,6 @@
       "accountability",
       "israeli",
       "killed"
-    ]
-  },
-  {
-    "label": "Epstein Files",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "trump",
-      "epstein",
-      "files",
-      "bill",
-      "vetoes",
-      "minutes"
     ]
   }
 ]
