@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Luigi Mangione",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "mangione",
+      "luigi",
+      "life",
+      "killing",
+      "sentenced",
+      "ceo"
+    ]
+  },
+  {
     "label": "Farm Bill",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "passes",
       "trump",
       "booker"
-    ]
-  },
-  {
-    "label": "Congress Overrides",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "epstein",
-      "trump",
-      "veto",
-      "bill",
-      "congress",
-      "overrides"
     ]
   }
 ]
