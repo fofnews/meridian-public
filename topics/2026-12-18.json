@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Wire Fraud",
+    "count": 7,
+    "sources": 5,
+    "keywords": [
+      "soldier",
+      "maduro",
+      "wire",
+      "fraud",
+      "convicted",
+      "capture"
+    ]
+  },
+  {
     "label": "Elizabeth Holmes",
     "count": 6,
     "sources": 5,
@@ -62,19 +75,6 @@
       "jie",
       "cai",
       "liang"
-    ]
-  },
-  {
-    "label": "Wire Fraud",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "soldier",
-      "maduro",
-      "convicted",
-      "wire",
-      "fraud",
-      "capture"
     ]
   },
   {
