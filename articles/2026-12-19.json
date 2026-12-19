@@ -852,5 +852,54 @@
     "categories": [],
     "collectRun": "2026-12-19T09:00:00.000Z",
     "collectedAt": "2026-12-19T09:00:01.228Z"
+  },
+  {
+    "title": "Inside ICE’s hunt for criminal illegal aliens as agents bust child predator freed by DC suburb",
+    "description": "ICE arrested Neri Elizio Gonzalez-Ordonez in Springfield, Virginia, after Fairfax County released the previously deported Guatemalan over an ICE detainer.",
+    "link": "https://www.foxnews.com/politics/watch-inside-ice-hunt-criminal-illegal-aliens-agents-bust-child-predator-freed-dc-suburb",
+    "pubDate": "Sat, 19 Dec 2026 04:00:58 -0500",
+    "source": "Fox News",
+    "categories": [
+      "5a3e1ef7-2eef-5a04-8997-06c3a3ce2459",
+      "fnc",
+      "fox news",
+      "fox-news/politics",
+      "fox-news/us/immigration",
+      "fox-news/us/immigration/deportation",
+      "fox-news/us/us-regions/southeast/virginia",
+      "fox-news/us/immigration/migrant-crime",
+      "fox-news/us/immigration/illegal-immigrants",
+      "fox-news/politics/executive/homeland-security",
+      "fox-news/politics",
+      "article"
+    ],
+    "collectRun": "2026-12-19T09:15:00.000Z",
+    "collectedAt": "2026-12-19T09:15:01.950Z"
+  },
+  {
+    "title": "Amazon just launched a sale on last-minute gifts, and everything arrives by Christmas",
+    "description": "Amazon extends Super Saturday Christmas sales through Super Sunday, with last-minute gifts like the Kindle Paperwhite at 35% off and AirPods at $89.",
+    "link": "https://www.foxnews.com/deals/amazon-super-saturday-sunday-deals",
+    "pubDate": "Sat, 19 Dec 2026 04:00:52 -0500",
+    "source": "Fox News",
+    "categories": [
+      "8b52b09b-d66e-5940-a8b9-9d5d11d5b244",
+      "fnc",
+      "fox news",
+      "fox-news/deals",
+      "fox-news/commerce",
+      "fox-news/deals/trending/seasonal-deals",
+      "fox-news/deals/amazon-deals",
+      "fox-news/deals/gift/gifts-for-her-deals",
+      "fox-news/deals/gift/gifts-for-him-deals",
+      "fox-news/deals/gift/gifts-for-kids-deals",
+      "fox-news/deals/outdoor/apparel-deals",
+      "fox-news/deals/apple-deals",
+      "fox-news/shopping",
+      "fox-news/deals",
+      "article"
+    ],
+    "collectRun": "2026-12-19T09:15:00.000Z",
+    "collectedAt": "2026-12-19T09:15:01.950Z"
   }
 ]
