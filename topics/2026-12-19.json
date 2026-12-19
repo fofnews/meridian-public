@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Black Sea",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "russia",
+      "black",
+      "sea",
+      "romanian",
+      "president",
+      "blames"
+    ]
+  },
+  {
     "label": "Trump Veto",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "prison",
       "sentenced",
       "gets"
-    ]
-  },
-  {
-    "label": "Nepal Syria",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "nepal",
-      "syria",
-      "peacekeepers",
-      "accountability",
-      "israeli",
-      "killed"
     ]
   }
 ]
