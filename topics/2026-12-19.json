@@ -1,5 +1,18 @@
 [
   {
+    "label": "Dalai Lama",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "dune",
+      "china",
+      "dalai",
+      "lama",
+      "premiere",
+      "part"
+    ]
+  },
+  {
     "label": "Epstein Files",
     "count": 4,
     "sources": 4,
@@ -10,19 +23,6 @@
       "oklahoma",
       "sues",
       "law"
-    ]
-  },
-  {
-    "label": "Dalai Lama",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "dune",
-      "china",
-      "dalai",
-      "lama",
-      "premiere",
-      "part"
     ]
   },
   {
