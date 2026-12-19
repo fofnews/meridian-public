@@ -1707,5 +1707,48 @@
     ],
     "collectRun": "2026-12-19T11:45:00.000Z",
     "collectedAt": "2026-12-19T11:45:04.442Z"
+  },
+  {
+    "title": "Dune screening cancellations in China linked to Dalai Lama comments",
+    "description": "The cancellations of the highly anticipated film were linked to a costume designer saying Dalai Lama was an inspiration for a robe which appears on screen.",
+    "link": "https://www.cbsnews.com/news/dune-part-three-china-cancelled-dalai-lama/",
+    "pubDate": "Sat, 19 Dec 2026 06:41:23 -0500",
+    "source": "CBS News",
+    "categories": [],
+    "collectRun": "2026-12-19T12:00:00.000Z",
+    "collectedAt": "2026-12-19T12:00:01.373Z"
+  },
+  {
+    "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
+    "description": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
+    "link": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
+    "pubDate": "Sat, 19 Dec 2026 11:55:53 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "sport"
+    ],
+    "collectRun": "2026-12-19T12:00:00.000Z",
+    "collectedAt": "2026-12-19T12:00:01.373Z"
+  },
+  {
+    "title": "Desperate Cubans look to Trump to topple communist regime as US military pressure grows",
+    "description": "Cuban opposition leader José Daniel Ferrer says Cubans facing blackouts and hunger increasingly welcome possible U.S. military action against the regime.",
+    "link": "https://www.foxnews.com/world/desperate-cubans-look-trump-topple-communist-regime-us-military-pressure-grows",
+    "pubDate": "Sat, 19 Dec 2026 06:30:21 -0500",
+    "source": "Fox News",
+    "categories": [
+      "621dbf90-5b42-51ed-8a1f-50716d9061e3",
+      "fnc",
+      "fox news",
+      "fox-news/world/world-regions/cuba",
+      "fox-news/politics/executive/national-security",
+      "fox-news/person/donald-trump",
+      "fox-news/politics/foreign-policy",
+      "fox-news/world",
+      "fox-news/world",
+      "article"
+    ],
+    "collectRun": "2026-12-19T12:00:00.000Z",
+    "collectedAt": "2026-12-19T12:00:01.373Z"
   }
 ]
