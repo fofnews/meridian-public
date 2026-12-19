@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Trump Threatens",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "trump",
+      "korea",
+      "troops",
+      "threatens",
+      "pull",
+      "north"
+    ]
+  },
+  {
     "label": "Wire Fraud",
     "count": 7,
     "sources": 5,
@@ -88,19 +101,6 @@
       "killing",
       "sentenced",
       "ceo"
-    ]
-  },
-  {
-    "label": "Farm Bill",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "senate",
-      "farm",
-      "bill",
-      "passes",
-      "trump",
-      "booker"
     ]
   }
 ]
