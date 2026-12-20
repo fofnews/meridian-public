@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "France Deploys",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "france",
+      "deploys",
+      "police",
+      "cost",
+      "living",
+      "protests"
+    ]
+  },
+  {
     "label": "Deadly Serbian",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "romanian",
       "president",
       "blames"
-    ]
-  },
-  {
-    "label": "Threatens Holiday",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "threatens",
-      "travel",
-      "holiday",
-      "storm",
-      "christmas",
-      "powerful"
     ]
   }
 ]
