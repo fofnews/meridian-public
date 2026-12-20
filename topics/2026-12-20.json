@@ -76,5 +76,31 @@
       "spencer",
       "pratt"
     ]
+  },
+  {
+    "label": "Anti Government",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "hezbollah",
+      "beirut",
+      "anti",
+      "government",
+      "supporters",
+      "protest"
+    ]
+  },
+  {
+    "label": "Pope Welcomes",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "pope",
+      "welcomes",
+      "christmas",
+      "ukraine",
+      "initiatives",
+      "cuba"
+    ]
   }
 ]
