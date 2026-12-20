@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Alleged Drug",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "boat",
+      "strike",
+      "drug",
+      "three",
+      "people",
+      "rescued"
+    ]
+  },
+  {
     "label": "Black Sea",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "bar",
       "scandal",
       "supreme"
-    ]
-  },
-  {
-    "label": "Pull Troops",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "pull",
-      "troops",
-      "south",
-      "korea",
-      "threatens"
     ]
   }
 ]
