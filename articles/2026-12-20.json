@@ -692,5 +692,61 @@
     "categories": [],
     "collectRun": "2026-12-20T07:30:00.000Z",
     "collectedAt": "2026-12-20T07:30:01.822Z"
+  },
+  {
+    "title": "When is the 2026 winter solstice, and what does it mean?",
+    "description": "This year the winter solstice occurs on 21 December - but what does it mean?",
+    "link": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sun, 20 Dec 2026 03:20:28 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-20T07:45:00.000Z",
+    "collectedAt": "2026-12-20T07:45:02.414Z"
+  },
+  {
+    "title": "Senate passes landmark college sports bill, sending it to Trump",
+    "description": "The Senate voted early Sunday morning to pass the Protect College Sports Act, a landmark piece of legislation seeking to regulate the growing business of college sports.   Senators voted 71-27 in favor of the legislation, which would grant the NCAA a sweeping antitrust protection shielding it from litigation over the enforcement of its rules. It…",
+    "link": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
+    "pubDate": "\n\t\tSun, 20 Dec 2026 06:48:14 +0000\t\t",
+    "source": "The Hill",
+    "categories": [
+      "news",
+      "senate"
+    ],
+    "collectRun": "2026-12-20T07:45:00.000Z",
+    "collectedAt": "2026-12-20T07:45:02.414Z"
+  },
+  {
+    "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
+    "description": "Sen. Ted Cruz and Maria Cantwell's Protect College Sports Act adds a five-year eligibility framework and a $200 million catastrophic injury fund.",
+    "link": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature",
+    "pubDate": "Sun, 20 Dec 2026 02:21:33 -0500",
+    "source": "Fox News",
+    "categories": [
+      "d5da6995-5e47-5566-95c2-1c595b915d61",
+      "fnc",
+      "fox news",
+      "fox-news/outkick/outkick-sports",
+      "fox-news/politics",
+      "fox-news/us/congress",
+      "fox-news/politics/senate",
+      "fox-news/politics/house-of-representatives",
+      "fox-news/person/ted-cruz",
+      "fox-news/person/donald-trump",
+      "fox-news/outkick-sports",
+      "article"
+    ],
+    "collectRun": "2026-12-20T07:45:00.000Z",
+    "collectedAt": "2026-12-20T07:45:02.414Z"
+  },
+  {
+    "title": "Charlie Sheen eyes escape from California over rampant crime and soaring taxes",
+    "description": "Charlie Sheen says he wants to leave California for states like Nevada or Utah, citing high taxes, crime, and heavy traffic.",
+    "link": "https://nypost.com/2026/12/20/media/charlie-sheen-eyes-escape-from-california-over-rampant-crime-and-soaring-taxes/",
+    "pubDate": "Sun, 20 Dec 2026 02:42:46 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-20T07:45:00.000Z",
+    "collectedAt": "2026-12-20T07:45:02.414Z"
   }
 ]
