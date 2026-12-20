@@ -13,6 +13,32 @@
     ]
   },
   {
+    "label": "College Sports",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "college",
+      "sports",
+      "bill",
+      "senate",
+      "passes",
+      "congress"
+    ]
+  },
+  {
+    "label": "Sexual Relationships",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "sexual",
+      "senate",
+      "between",
+      "staff",
+      "relationships",
+      "senators"
+    ]
+  },
+  {
     "label": "Strike Alleged",
     "count": 4,
     "sources": 4,
@@ -23,19 +49,6 @@
       "boat",
       "kills",
       "latest"
-    ]
-  },
-  {
-    "label": "College Sports",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "college",
-      "sports",
-      "bill",
-      "senate",
-      "passes",
-      "landmark"
     ]
   },
   {
@@ -62,19 +75,6 @@
       "ukraine",
       "cuba",
       "prisoner"
-    ]
-  },
-  {
-    "label": "Sexual Relationships",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "sexual",
-      "senate",
-      "relationships",
-      "between",
-      "senators",
-      "staff"
     ]
   },
   {
