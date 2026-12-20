@@ -1959,5 +1959,39 @@
     ],
     "collectRun": "2026-12-20T11:30:00.000Z",
     "collectedAt": "2026-12-20T11:30:01.442Z"
+  },
+  {
+    "title": "I Was Ashamed of My Celiac Disease Diagnosis. Then My Family’s Response Went Viral",
+    "description": "The scene made me laugh so hard that I cried. I needed to show my friends, so I drafted a tweet.",
+    "link": "https://www.newsweek.com/ashamed-of-celiac-disease-diagnosis-familys-response-went-viral-12836638",
+    "pubDate": "Sun, 20 Dec 2026 06:30:00 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-20T11:45:00.000Z",
+    "collectedAt": "2026-12-20T11:45:02.571Z"
+  },
+  {
+    "title": "Major online travel agency warns holiday travelers of third-party breach exposing passport, ID data",
+    "description": "Booking.com says a third-party vendor breach may have exposed passports, government IDs and selfies; cybersecurity expert Leeza Garber warns customer data is still at risk.",
+    "link": "https://www.foxnews.com/travel/major-online-travel-agency-warns-holiday-travelers-third-party-breach-exposing-passport-id-data",
+    "pubDate": "Sun, 20 Dec 2026 06:30:29 -0500",
+    "source": "Fox News",
+    "categories": [
+      "80366c3c-19d7-5cea-86d9-17a738355559",
+      "fnc",
+      "fox news",
+      "fox-news/tech/topics/cybercrime",
+      "fox-news/us/personal-freedoms/privacy",
+      "fox-news/tech/topics/security",
+      "fox-news/politics/foreign-policy/state-department",
+      "fox-news/tech/topics",
+      "fox-news/lifestyle/occasions/christmas",
+      "fox-news/lifestyle",
+      "fox-news/travel",
+      "fox-news/travel",
+      "article"
+    ],
+    "collectRun": "2026-12-20T11:45:00.000Z",
+    "collectedAt": "2026-12-20T11:45:02.571Z"
   }
 ]
