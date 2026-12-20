@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Defense Bill",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "senate",
+      "defense",
+      "bill",
+      "approves",
+      "sinks",
+      "trillion"
+    ]
+  },
+  {
     "label": "Strike Alleged",
     "count": 3,
     "sources": 3,
@@ -52,16 +65,16 @@
     ]
   },
   {
-    "label": "Defense Bill",
+    "label": "Turning Point",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "senate",
-      "defense",
-      "bill",
-      "approves",
-      "sinks",
-      "trillion"
+      "turning",
+      "point",
+      "usa",
+      "speech",
+      "spencer",
+      "pratt"
     ]
   }
 ]
