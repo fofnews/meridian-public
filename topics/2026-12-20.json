@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Lake Ontario",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "lake",
+      "trump",
+      "ontario",
+      "faces",
+      "lawsuit",
+      "renaming"
+    ]
+  },
+  {
     "label": "Defense Bill",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "calls",
       "guardrails",
       "drops"
-    ]
-  },
-  {
-    "label": "Lake Ontario",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "lake",
-      "trump",
-      "ontario",
-      "faces",
-      "lawsuit",
-      "renaming"
     ]
   }
 ]
