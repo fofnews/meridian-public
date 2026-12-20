@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Attacks Crimea",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "attacks",
+      "ukraine",
+      "bridge",
+      "crimea",
+      "kyiv",
+      "kerch"
+    ]
+  },
+  {
     "label": "Pope Welcomes",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "ukraine",
       "cuba",
       "prisoner"
-    ]
-  },
-  {
-    "label": "Timoth Chalamet",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "timoth",
-      "chalamet",
-      "snl",
-      "calls",
-      "guardrails",
-      "drops"
     ]
   }
 ]
