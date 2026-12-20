@@ -1,8 +1,8 @@
 [
   {
     "label": "College Sports",
-    "count": 5,
-    "sources": 5,
+    "count": 6,
+    "sources": 6,
     "keywords": [
       "college",
       "sports",
@@ -23,6 +23,19 @@
       "landmark",
       "senate",
       "passes"
+    ]
+  },
+  {
+    "label": "Defense Bill",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "senate",
+      "defense",
+      "bill",
+      "approves",
+      "sinks",
+      "trillion"
     ]
   }
 ]
