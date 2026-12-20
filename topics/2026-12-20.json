@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Epstein Files",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "massie",
+      "epstein",
+      "melania",
+      "files",
+      "thomas"
+    ]
+  },
+  {
     "label": "Strike Alleged",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "crimea",
       "kyiv",
       "kerch"
-    ]
-  },
-  {
-    "label": "Election Fraud",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "trump",
-      "election",
-      "fraud",
-      "submits",
-      "foreign",
-      "interference"
     ]
   }
 ]
