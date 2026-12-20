@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Sexual Relationships",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "sexual",
+      "senate",
+      "relationships",
+      "between",
+      "senators",
+      "staff"
+    ]
+  },
+  {
     "label": "Timoth Chalamet",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "speech",
       "spencer",
       "pratt"
-    ]
-  },
-  {
-    "label": "Russian Attacks",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "attacks",
-      "ukraine",
-      "bridge",
-      "russian",
-      "kill",
-      "crimea"
     ]
   }
 ]
