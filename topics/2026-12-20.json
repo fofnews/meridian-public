@@ -1,8 +1,8 @@
 [
   {
     "label": "College Sports",
-    "count": 6,
-    "sources": 6,
+    "count": 7,
+    "sources": 7,
     "keywords": [
       "college",
       "sports",
@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Pope Welcomes",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "pope",
+      "welcomes",
+      "christmas",
+      "ukraine",
+      "cuba",
+      "prisoner"
+    ]
+  },
+  {
     "label": "Sexual Relationships",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "tech",
       "win",
       "hurricanes"
-    ]
-  },
-  {
-    "label": "Turning Point",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "turning",
-      "point",
-      "usa",
-      "speech",
-      "spencer",
-      "pratt"
     ]
   }
 ]
