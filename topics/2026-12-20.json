@@ -1,15 +1,15 @@
 [
   {
     "label": "College Sports",
-    "count": 3,
-    "sources": 3,
+    "count": 4,
+    "sources": 4,
     "keywords": [
       "college",
       "sports",
-      "bill",
-      "landmark",
+      "overhaul",
+      "trump",
       "senate",
-      "passes"
+      "sends"
     ]
   },
   {
@@ -19,10 +19,10 @@
     "keywords": [
       "college",
       "sports",
-      "overhaul",
-      "trump",
+      "bill",
+      "landmark",
       "senate",
-      "sends"
+      "passes"
     ]
   }
 ]
