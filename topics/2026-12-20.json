@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Russian Attacks",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "attacks",
+      "ukraine",
+      "bridge",
+      "russian",
+      "kill",
+      "crimea"
+    ]
+  },
+  {
     "label": "Anti Government",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "government",
       "supporters",
       "protest"
-    ]
-  },
-  {
-    "label": "Election Fraud",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "election",
-      "fraud",
-      "foreign",
-      "interference",
-      "submitted"
     ]
   }
 ]
