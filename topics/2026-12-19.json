@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Threatens Holiday",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "threatens",
+      "travel",
+      "holiday",
+      "storm",
+      "christmas",
+      "powerful"
+    ]
+  },
+  {
     "label": "Trump Veto",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "congress",
       "bill",
       "voted"
-    ]
-  },
-  {
-    "label": "Chief Justice",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "arkansas",
-      "chief",
-      "justice",
-      "bar",
-      "scandal",
-      "supreme"
     ]
   }
 ]
