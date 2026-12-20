@@ -14,15 +14,28 @@
   },
   {
     "label": "College Sports",
-    "count": 3,
-    "sources": 3,
+    "count": 4,
+    "sources": 4,
     "keywords": [
       "college",
       "sports",
       "bill",
-      "landmark",
       "senate",
-      "passes"
+      "passes",
+      "landmark"
+    ]
+  },
+  {
+    "label": "Strike Alleged",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "strike",
+      "alleged",
+      "boat",
+      "caribbean",
+      "drug",
+      "kills"
     ]
   },
   {
