@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Strike Alleged",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "strike",
+      "alleged",
+      "caribbean",
+      "boat",
+      "kills",
+      "latest"
+    ]
+  },
+  {
     "label": "College Sports",
     "count": 4,
     "sources": 4,
@@ -52,16 +65,16 @@
     ]
   },
   {
-    "label": "Strike Alleged",
+    "label": "Texas Tech",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "strike",
-      "alleged",
-      "boat",
-      "caribbean",
-      "drug",
-      "kills"
+      "miami",
+      "cfp",
+      "texas",
+      "tech",
+      "win",
+      "hurricanes"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "russian",
       "kill",
       "crimea"
-    ]
-  },
-  {
-    "label": "Anti Government",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "hezbollah",
-      "beirut",
-      "anti",
-      "government",
-      "supporters",
-      "protest"
     ]
   }
 ]
