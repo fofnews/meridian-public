@@ -9652,5 +9652,17 @@
     "categories": [],
     "collectRun": "2026-12-20T04:00:00.000Z",
     "collectedAt": "2026-12-20T04:00:01.414Z"
+  },
+  {
+    "title": "Australia’s Department of Home Affairs hit by cyberattack",
+    "description": "Australia’s most powerful government department has come under cyber attack.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+    "pubDate": "Sun, 20 Dec 2026 03:55:02 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "show types"
+    ],
+    "collectRun": "2026-12-20T04:15:00.000Z",
+    "collectedAt": "2026-12-20T04:15:01.729Z"
   }
 ]
