@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Senate Confirms",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "senate",
+      "trump",
+      "nominees",
+      "confirms",
+      "100",
+      "majority"
+    ]
+  },
+  {
     "label": "Defense Bill",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "approves",
       "sinks",
       "trillion"
-    ]
-  },
-  {
-    "label": "Attacks Crimea",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "attacks",
-      "ukraine",
-      "bridge",
-      "crimea",
-      "kyiv",
-      "kerch"
     ]
   }
 ]
