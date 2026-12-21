@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Hochul Endorses",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "hochul",
+      "senate",
+      "endorses",
+      "kathy",
+      "ocasio",
+      "cortez"
+    ]
+  },
+  {
     "label": "Stay Home",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "experiment",
       "model",
       "agents"
-    ]
-  },
-  {
-    "label": "Hochul Endorses",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "hochul",
-      "endorses",
-      "senate",
-      "kathy",
-      "ocasio",
-      "cortez"
     ]
   }
 ]
