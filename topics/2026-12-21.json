@@ -1,5 +1,18 @@
 [
   {
+    "label": "Lance Henriksen",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "actor",
+      "lance",
+      "henriksen",
+      "aliens",
+      "dies",
+      "millennium"
+    ]
+  },
+  {
     "label": "Stay Home",
     "count": 7,
     "sources": 7,
@@ -23,19 +36,6 @@
       "seasons",
       "singer",
       "dies"
-    ]
-  },
-  {
-    "label": "Lance Henriksen",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "actor",
-      "lance",
-      "henriksen",
-      "aliens",
-      "dies",
-      "millennium"
     ]
   },
   {
