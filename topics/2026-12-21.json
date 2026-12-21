@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Experimental Model",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "openai",
+      "goals",
+      "experimental",
+      "model",
+      "prioritized",
+      "self"
+    ]
+  },
+  {
     "label": "Virtual Wedding",
     "count": 4,
     "sources": 4,
@@ -78,29 +91,16 @@
     ]
   },
   {
-    "label": "Holiday Travel",
+    "label": "Stay Home",
     "count": 4,
-    "sources": 3,
+    "sources": 4,
     "keywords": [
-      "holiday",
-      "travel",
-      "country",
-      "storm",
-      "cross",
-      "threatens"
-    ]
-  },
-  {
-    "label": "Experimental Model",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "openai",
-      "experimental",
-      "model",
-      "goals",
-      "cut",
-      "prioritized"
+      "stay",
+      "home",
+      "parents",
+      "administration",
+      "trump",
+      "married"
     ]
   }
 ]
