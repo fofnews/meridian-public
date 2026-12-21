@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Turning Point",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "vance",
+      "heckled",
+      "turning",
+      "point",
+      "conference",
+      "trump"
+    ]
+  },
+  {
     "label": "Experimental Model",
     "count": 3,
     "sources": 3,
@@ -75,6 +88,19 @@
       "democrats",
       "guardrails",
       "trump"
+    ]
+  },
+  {
+    "label": "Senate Seat",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "klobuchar",
+      "morrison",
+      "senate",
+      "seat",
+      "amy",
+      "appoint"
     ]
   }
 ]
