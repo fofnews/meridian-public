@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Holiday Travel",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "country",
+      "holiday",
+      "travel",
+      "cross",
+      "storm",
+      "threatens"
+    ]
+  },
+  {
     "label": "Experimental Model",
     "count": 3,
     "sources": 3,
