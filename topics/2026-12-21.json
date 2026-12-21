@@ -24,5 +24,18 @@
       "jersey",
       "boys"
     ]
+  },
+  {
+    "label": "Experimental Model",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "openai",
+      "experimental",
+      "model",
+      "goals",
+      "cut",
+      "prioritized"
+    ]
   }
 ]
