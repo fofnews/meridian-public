@@ -40,14 +40,14 @@
   },
   {
     "label": "Holiday Travel",
-    "count": 3,
+    "count": 4,
     "sources": 3,
     "keywords": [
-      "country",
       "holiday",
       "travel",
-      "cross",
+      "country",
       "storm",
+      "cross",
       "threatens"
     ]
   },
