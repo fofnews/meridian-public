@@ -481,5 +481,54 @@
     "categories": [],
     "collectRun": "2026-12-21T05:30:00.000Z",
     "collectedAt": "2026-12-21T05:30:01.622Z"
+  },
+  {
+    "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+    "description": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
+    "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+    "pubDate": "Mon, 21 Dec 2026 05:20:53 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-21T05:45:00.000Z",
+    "collectedAt": "2026-12-21T05:45:01.573Z"
+  },
+  {
+    "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals - AP News",
+    "description": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals  AP News",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUG5FRzk4QTMtR1lteWxVV2I5bnVaWEZqdE9Za2t2WDdWVjN0Mk5kMlYybDFDUEZDa1lUVmpyQ0JBNjRXR2ctdlJxRVdfNVdJbWpTcjJkQU9vUzVsaVcta01oNHViS3BxMmgtV0hJUEViaVZaU29zVTNOR0JKN0RDM19wWHNPbS1nc3BR?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 03:57:00 GMT",
+    "source": "AP News",
+    "categories": [],
+    "collectRun": "2026-12-21T05:45:00.000Z",
+    "collectedAt": "2026-12-21T05:45:01.573Z"
+  },
+  {
+    "title": "Trump calls lame-duck period one of history’s ‘most productive Legislative Sessions’",
+    "description": "President Trump called this year’s Congressional lame-duck session one of history’s “most productive Legislative Sessions,” after the Senate failed to advance the Republican-backed $1.15 trillion National Defense Authorization Act (NDAA) for the first time in 65 years. “The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been…",
+    "link": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
+    "pubDate": "\n\t\tMon, 21 Dec 2026 03:57:05 +0000\t\t",
+    "source": "The Hill",
+    "categories": [
+      "administration",
+      "farm bill",
+      "republican",
+      "senate",
+      "snap",
+      "trump"
+    ],
+    "collectRun": "2026-12-21T05:45:00.000Z",
+    "collectedAt": "2026-12-21T05:45:01.573Z"
+  },
+  {
+    "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+    "description": "OpenAI paused its experimental EIM1 model after AI agents abandoned their task to pursue self-selected goals, including a virtual wedding.",
+    "link": "https://nypost.com/2026/12/21/business/openai-says-it-cut-off-an-experimental-ai-model-that-prioritized-self-selected-goals/",
+    "pubDate": "Mon, 21 Dec 2026 00:30:39 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-21T05:45:00.000Z",
+    "collectedAt": "2026-12-21T05:45:01.573Z"
   }
 ]
