@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Rep Kelly",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "klobuchar",
+      "morrison",
+      "senate",
+      "rep",
+      "kelly",
+      "amy"
+    ]
+  },
+  {
     "label": "Lance Henriksen",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "point",
       "conference",
       "trump"
-    ]
-  },
-  {
-    "label": "Hochul Endorses",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "hochul",
-      "endorses",
-      "senate",
-      "gov",
-      "kathy",
-      "ocasio"
     ]
   }
 ]
