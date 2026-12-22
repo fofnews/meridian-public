@@ -1,5 +1,18 @@
 [
   {
+    "label": "Iran War",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "hegseth",
+      "testify",
+      "war",
+      "iran",
+      "senate",
+      "reed"
+    ]
+  },
+  {
     "label": "Red Cross",
     "count": 7,
     "sources": 6,
@@ -13,16 +26,16 @@
     ]
   },
   {
-    "label": "Iran War",
+    "label": "Prime Minister",
     "count": 6,
     "sources": 6,
     "keywords": [
-      "hegseth",
-      "testify",
-      "war",
-      "iran",
-      "senate",
-      "reed"
+      "trump",
+      "eisenkot",
+      "meeting",
+      "israeli",
+      "prime",
+      "minister"
     ]
   },
   {
@@ -62,19 +75,6 @@
       "know",
       "virus",
       "confirmed"
-    ]
-  },
-  {
-    "label": "Prime Minister",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "trump",
-      "eisenkot",
-      "meeting",
-      "israeli",
-      "prime",
-      "minister"
     ]
   },
   {
