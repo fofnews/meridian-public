@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Death Penalty",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "death",
+      "penalty",
+      "buffalo",
+      "shooter",
+      "mass",
+      "federal"
+    ]
+  },
+  {
     "label": "Experimental Model",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "kathy",
       "ocasio",
       "cortez"
-    ]
-  },
-  {
-    "label": "Death Penalty",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "buffalo",
-      "death",
-      "penalty",
-      "shooter",
-      "federal",
-      "supermarket"
     ]
   }
 ]
