@@ -1,5 +1,31 @@
 [
   {
+    "label": "Red Cross",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "red",
+      "cross",
+      "white",
+      "house",
+      "headquarters",
+      "sale"
+    ]
+  },
+  {
+    "label": "Red Cross",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "red",
+      "cross",
+      "headquarters",
+      "library",
+      "sell"
+    ]
+  },
+  {
     "label": "Without Power",
     "count": 5,
     "sources": 5,
@@ -75,32 +101,6 @@
       "iran",
       "agenda",
       "israeli"
-    ]
-  },
-  {
-    "label": "Red Cross",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "red",
-      "cross",
-      "white",
-      "house",
-      "headquarters",
-      "sale"
-    ]
-  },
-  {
-    "label": "Red Cross",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "trump",
-      "red",
-      "cross",
-      "headquarters",
-      "plan",
-      "library"
     ]
   }
 ]
