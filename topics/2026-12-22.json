@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Export Controls",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "china",
+      "export",
+      "controls",
+      "congress",
+      "warns",
+      "countermeasures"
+    ]
+  },
+  {
     "label": "Mers Cases",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "woman",
       "arrest",
       "released"
-    ]
-  },
-  {
-    "label": "Xbox Outage",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "xbox",
-      "outage",
-      "major",
-      "games",
-      "leaves",
-      "players"
     ]
   }
 ]
