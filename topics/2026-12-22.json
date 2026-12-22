@@ -1,5 +1,18 @@
 [
   {
+    "label": "White House",
+    "count": 8,
+    "sources": 8,
+    "keywords": [
+      "director",
+      "white",
+      "house",
+      "jarrod",
+      "agen",
+      "communications"
+    ]
+  },
+  {
     "label": "Iran War",
     "count": 7,
     "sources": 7,
@@ -10,19 +23,6 @@
       "iran",
       "senate",
       "reed"
-    ]
-  },
-  {
-    "label": "White House",
-    "count": 7,
-    "sources": 7,
-    "keywords": [
-      "director",
-      "white",
-      "house",
-      "jarrod",
-      "agen",
-      "communications"
     ]
   },
   {
