@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "White House",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "director",
+      "white",
+      "house",
+      "jarrod",
+      "agen",
+      "communications"
+    ]
+  },
+  {
     "label": "Red Cross",
     "count": 7,
     "sources": 6,
@@ -49,19 +62,6 @@
       "elimination",
       "regain",
       "status"
-    ]
-  },
-  {
-    "label": "White House",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "white",
-      "house",
-      "director",
-      "communications",
-      "jarrod",
-      "agen"
     ]
   },
   {
