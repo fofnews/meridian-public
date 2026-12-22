@@ -37,5 +37,31 @@
       "headquarters",
       "sought"
     ]
+  },
+  {
+    "label": "Lauren Boebert",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "boebert",
+      "cameo",
+      "lauren",
+      "launches",
+      "account",
+      "price"
+    ]
+  },
+  {
+    "label": "Iranians Iraqi",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "iran",
+      "strike",
+      "killed",
+      "iranians",
+      "iraq",
+      "iraqi"
+    ]
   }
 ]
