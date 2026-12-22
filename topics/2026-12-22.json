@@ -26,6 +26,45 @@
     ]
   },
   {
+    "label": "Red Cross",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "red",
+      "cross",
+      "trump",
+      "sell",
+      "building",
+      "administration"
+    ]
+  },
+  {
+    "label": "Prime Minister",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "eisenkot",
+      "face",
+      "meeting",
+      "israeli",
+      "meet"
+    ]
+  },
+  {
+    "label": "Death Toll",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "death",
+      "toll",
+      "rises",
+      "serbia",
+      "russia",
+      "involvement"
+    ]
+  },
+  {
     "label": "Killed Three",
     "count": 4,
     "sources": 3,
@@ -36,19 +75,6 @@
       "iraq",
       "strike",
       "three"
-    ]
-  },
-  {
-    "label": "Red Cross",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "red",
-      "cross",
-      "trump",
-      "sell",
-      "headquarters",
-      "sought"
     ]
   },
   {
@@ -75,32 +101,6 @@
       "launches",
       "account",
       "price"
-    ]
-  },
-  {
-    "label": "Prime Minister",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "eisenkot",
-      "face",
-      "israeli",
-      "meet",
-      "prime"
-    ]
-  },
-  {
-    "label": "Death Toll",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "death",
-      "toll",
-      "rises",
-      "serbia",
-      "russia",
-      "denies"
     ]
   }
 ]
