@@ -40,6 +40,19 @@
   },
   {
     "label": "Red Cross",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "red",
+      "cross",
+      "headquarters",
+      "plan",
+      "library"
+    ]
+  },
+  {
+    "label": "Red Cross",
     "count": 4,
     "sources": 4,
     "keywords": [
@@ -88,19 +101,6 @@
       "cases",
       "confirmed",
       "here"
-    ]
-  },
-  {
-    "label": "Seattle Airport",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "seattle",
-      "airport",
-      "ice",
-      "woman",
-      "arrest",
-      "released"
     ]
   }
 ]
