@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "White House",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "white",
+      "house",
+      "director",
+      "communications",
+      "jarrod",
+      "agen"
+    ]
+  },
+  {
     "label": "Red Cross",
     "count": 7,
     "sources": 5,
@@ -78,29 +91,16 @@
     ]
   },
   {
-    "label": "Mers Cases",
+    "label": "Ruby Franke",
     "count": 5,
     "sources": 5,
     "keywords": [
-      "mers",
-      "china",
-      "cases",
-      "know",
-      "virus",
-      "confirmed"
-    ]
-  },
-  {
-    "label": "Seattle Airport",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "seattle",
-      "airport",
-      "ice",
-      "woman",
-      "arrested",
-      "judge"
+      "ruby",
+      "franke",
+      "denied",
+      "parole",
+      "youtuber",
+      "convicted"
     ]
   }
 ]
