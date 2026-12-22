@@ -65,6 +65,32 @@
     ]
   },
   {
+    "label": "Mers Cases",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "mers",
+      "china",
+      "know",
+      "cases",
+      "confirmed",
+      "here"
+    ]
+  },
+  {
+    "label": "Seattle Airport",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "seattle",
+      "airport",
+      "ice",
+      "woman",
+      "arrest",
+      "released"
+    ]
+  },
+  {
     "label": "Death Toll",
     "count": 4,
     "sources": 3,
@@ -75,32 +101,6 @@
       "serbia",
       "russia",
       "involvement"
-    ]
-  },
-  {
-    "label": "Killed Three",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "iran",
-      "killed",
-      "iranians",
-      "iraq",
-      "strike",
-      "three"
-    ]
-  },
-  {
-    "label": "Lauren Boebert",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "boebert",
-      "cameo",
-      "lauren",
-      "launches",
-      "account",
-      "price"
     ]
   }
 ]
