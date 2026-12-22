@@ -26,6 +26,32 @@
     ]
   },
   {
+    "label": "Seattle Airport",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "seattle",
+      "airport",
+      "ice",
+      "woman",
+      "arrested",
+      "judge"
+    ]
+  },
+  {
+    "label": "Summons Hegseth",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "hegseth",
+      "testify",
+      "war",
+      "iran",
+      "senate",
+      "summons"
+    ]
+  },
+  {
     "label": "Israel Eisenkot",
     "count": 5,
     "sources": 4,
@@ -75,32 +101,6 @@
       "parole",
       "youtuber",
       "parenting"
-    ]
-  },
-  {
-    "label": "Export Controls",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "china",
-      "export",
-      "controls",
-      "congress",
-      "warns",
-      "countermeasures"
-    ]
-  },
-  {
-    "label": "Mers Cases",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "mers",
-      "china",
-      "know",
-      "cases",
-      "confirmed",
-      "here"
     ]
   }
 ]
