@@ -1,5 +1,18 @@
 [
   {
+    "label": "Israel Eisenkot",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "eisenkot",
+      "meet",
+      "iran",
+      "agenda",
+      "israeli"
+    ]
+  },
+  {
     "label": "Without Power",
     "count": 4,
     "sources": 4,
@@ -13,16 +26,16 @@
     ]
   },
   {
-    "label": "Israel Eisenkot",
+    "label": "Killed Three",
     "count": 4,
-    "sources": 4,
+    "sources": 3,
     "keywords": [
-      "trump",
-      "eisenkot",
-      "meet",
       "iran",
-      "agenda",
-      "israel"
+      "killed",
+      "iranians",
+      "iraq",
+      "strike",
+      "three"
     ]
   },
   {
@@ -39,6 +52,19 @@
     ]
   },
   {
+    "label": "Ruby Franke",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "ruby",
+      "franke",
+      "denied",
+      "parole",
+      "parenting",
+      "youtuber"
+    ]
+  },
+  {
     "label": "Lauren Boebert",
     "count": 3,
     "sources": 3,
@@ -52,16 +78,16 @@
     ]
   },
   {
-    "label": "Iranians Iraqi",
+    "label": "Death Toll",
     "count": 3,
     "sources": 2,
     "keywords": [
-      "iran",
-      "strike",
-      "killed",
-      "iranians",
-      "iraq",
-      "iraqi"
+      "death",
+      "toll",
+      "rises",
+      "serbia",
+      "russia",
+      "denies"
     ]
   }
 ]
