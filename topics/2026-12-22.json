@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Measles Elimination",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "measles",
+      "cdc",
+      "plan",
+      "elimination",
+      "regain",
+      "status"
+    ]
+  },
+  {
     "label": "Red Cross",
     "count": 7,
     "sources": 5,
@@ -88,19 +101,6 @@
       "woman",
       "arrested",
       "judge"
-    ]
-  },
-  {
-    "label": "Measles Elimination",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "measles",
-      "cdc",
-      "plan",
-      "elimination",
-      "short",
-      "announces"
     ]
   }
 ]
