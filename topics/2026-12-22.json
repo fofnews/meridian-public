@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Mers Cases",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "mers",
+      "china",
+      "cases",
+      "know",
+      "virus",
+      "confirmed"
+    ]
+  },
+  {
     "label": "Prime Minister",
     "count": 5,
     "sources": 5,
@@ -69,38 +82,25 @@
     "count": 5,
     "sources": 4,
     "keywords": [
+      "red",
+      "cross",
+      "white",
+      "house",
+      "headquarters",
+      "sale"
+    ]
+  },
+  {
+    "label": "Red Cross",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
       "trump",
       "red",
       "cross",
       "headquarters",
       "plan",
       "library"
-    ]
-  },
-  {
-    "label": "Red Cross",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "red",
-      "cross",
-      "trump",
-      "sell",
-      "building",
-      "administration"
-    ]
-  },
-  {
-    "label": "Ruby Franke",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "ruby",
-      "franke",
-      "denied",
-      "parole",
-      "youtuber",
-      "parenting"
     ]
   }
 ]
