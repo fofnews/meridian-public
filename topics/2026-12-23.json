@@ -13,22 +13,9 @@
     ]
   },
   {
-    "label": "Christmas Ceasefire",
+    "label": "Somali Refugees",
     "count": 6,
     "sources": 6,
-    "keywords": [
-      "ukraine",
-      "christmas",
-      "ceasefire",
-      "russian",
-      "strikes",
-      "ahead"
-    ]
-  },
-  {
-    "label": "Somali Refugees",
-    "count": 5,
-    "sources": 5,
     "keywords": [
       "deport",
       "somali",
@@ -40,8 +27,8 @@
   },
   {
     "label": "Ice Officer",
-    "count": 5,
-    "sources": 5,
+    "count": 6,
+    "sources": 6,
     "keywords": [
       "ice",
       "officer",
@@ -49,6 +36,19 @@
       "fires",
       "shot",
       "colombian"
+    ]
+  },
+  {
+    "label": "Christmas Ceasefire",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "ukraine",
+      "christmas",
+      "ceasefire",
+      "russian",
+      "strikes",
+      "ahead"
     ]
   },
   {
