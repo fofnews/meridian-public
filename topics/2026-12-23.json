@@ -1,5 +1,18 @@
 [
   {
+    "label": "Christmas Ceasefire",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "ukraine",
+      "christmas",
+      "ceasefire",
+      "russian",
+      "strikes",
+      "ahead"
+    ]
+  },
+  {
     "label": "Clint Eastwood",
     "count": 6,
     "sources": 5,
@@ -10,19 +23,6 @@
       "oscar",
       "winning",
       "director"
-    ]
-  },
-  {
-    "label": "Christmas Ceasefire",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "ukraine",
-      "christmas",
-      "ceasefire",
-      "ahead",
-      "russia",
-      "hours"
     ]
   },
   {
@@ -49,6 +49,19 @@
       "threatens",
       "christmas",
       "cross"
+    ]
+  },
+  {
+    "label": "Red Cross",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "red",
+      "cross",
+      "library",
+      "buys",
+      "foundation"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "export",
       "trade",
       "war"
-    ]
-  },
-  {
-    "label": "Hezbollah Supporters",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "hezbollah",
-      "supporters",
-      "beirut",
-      "protests",
-      "block",
-      "many"
     ]
   }
 ]
