@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Trump Family",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "crypto",
+      "firm",
+      "family",
+      "uae",
+      "investors"
+    ]
+  },
+  {
     "label": "Holiday Travel",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "leave",
       "feb",
       "self"
-    ]
-  },
-  {
-    "label": "Trump Immediate",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "trump",
-      "immediate",
-      "action",
-      "military",
-      "israel",
-      "eisenkot"
     ]
   }
 ]
