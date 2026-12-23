@@ -992,5 +992,46 @@
     "categories": [],
     "collectRun": "2026-12-23T09:15:00.000Z",
     "collectedAt": "2026-12-23T09:15:01.342Z"
+  },
+  {
+    "title": "‘Jackass’ Star Bam Margera Arrested in Florida on DUI Charge",
+    "description": "Bam Margera was detained after police were called to a Circle K convenience store in Ocala on Tuesday.",
+    "link": "https://www.newsweek.com/jackass-star-bam-margera-arrested-in-florida-on-dui-charge-12858704",
+    "pubDate": "Wed, 23 Dec 2026 04:14:57 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-23T09:30:00.000Z",
+    "collectedAt": "2026-12-23T09:30:01.215Z"
+  },
+  {
+    "title": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop",
+    "description": "ICE officer David Brouillette faced an incomplete background check and a database probe before the fatal Biddeford traffic stop shooting, sources told Fox News.",
+    "link": "https://www.foxnews.com/us/dhs-fires-ice-officer-who-shot-killed-colombian-national-during-maine-traffic-stop",
+    "pubDate": "Wed, 23 Dec 2026 04:13:22 -0500",
+    "source": "Fox News",
+    "categories": [
+      "5f208523-318e-539f-87e8-5d58c2b1de08",
+      "fnc",
+      "fox news",
+      "fox-news/us",
+      "fox-news/crime",
+      "fox-news/us/crime/police-and-law-enforcement",
+      "fox-news/politics/executive/homeland-security",
+      "fox-news/us/us-regions/northeast/maine",
+      "fox-news/us",
+      "article"
+    ],
+    "collectRun": "2026-12-23T09:30:00.000Z",
+    "collectedAt": "2026-12-23T09:30:01.215Z"
+  },
+  {
+    "title": "One 9-hour window is the absolute worst time to drive for Christmas this week",
+    "description": "AAA warns congestion expected to peak in such metro areas as New York City, Houston and LA.",
+    "link": "https://nypost.com/2026/12/23/lifestyle/one-9-hour-window-is-the-absolute-worst-time-to-drive-for-christmas-this-week/",
+    "pubDate": "Wed, 23 Dec 2026 04:28:59 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-23T09:30:00.000Z",
+    "collectedAt": "2026-12-23T09:30:01.215Z"
   }
 ]
