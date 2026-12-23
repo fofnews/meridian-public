@@ -1,5 +1,18 @@
 [
   {
+    "label": "Ice Officer",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "ice",
+      "officer",
+      "maine",
+      "fires",
+      "shot",
+      "colombian"
+    ]
+  },
+  {
     "label": "Clint Eastwood",
     "count": 7,
     "sources": 6,
@@ -23,19 +36,6 @@
       "trump",
       "administration",
       "judge"
-    ]
-  },
-  {
-    "label": "Ice Officer",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "ice",
-      "officer",
-      "maine",
-      "fires",
-      "shot",
-      "colombian"
     ]
   },
   {
