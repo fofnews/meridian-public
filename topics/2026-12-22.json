@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Double Catch",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "spacex",
+      "double",
+      "catch",
+      "historic",
+      "starship",
+      "rocket"
+    ]
+  },
+  {
     "label": "Red Cross",
     "count": 8,
     "sources": 5,
@@ -88,19 +101,6 @@
       "without",
       "winter",
       "storm"
-    ]
-  },
-  {
-    "label": "Ruby Franke",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "ruby",
-      "franke",
-      "denied",
-      "parole",
-      "youtuber",
-      "convicted"
     ]
   }
 ]
