@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Ice Officer",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "ice",
+      "officer",
+      "maine",
+      "fires",
+      "shot",
+      "colombian"
+    ]
+  },
+  {
     "label": "Chip Export",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "eisenkot",
       "syria",
       "israeli"
-    ]
-  },
-  {
-    "label": "Somali Refugees",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "somali",
-      "refugees",
-      "leave",
-      "dhs",
-      "feb",
-      "must"
     ]
   }
 ]
