@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Red Cross",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "red",
+      "cross",
+      "library",
+      "buys",
+      "building"
+    ]
+  },
+  {
     "label": "Meeting Trump",
     "count": 4,
     "sources": 3,
@@ -49,19 +62,6 @@
       "threatens",
       "christmas",
       "cross"
-    ]
-  },
-  {
-    "label": "Red Cross",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "red",
-      "cross",
-      "library",
-      "buys",
-      "foundation"
     ]
   },
   {
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Chip Export",
+    "label": "Strike Alleged",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "trump",
-      "warns",
-      "chip",
-      "export",
-      "trade",
-      "war"
+      "strike",
+      "alleged",
+      "drug",
+      "boat",
+      "caribbean",
+      "military"
     ]
   }
 ]
