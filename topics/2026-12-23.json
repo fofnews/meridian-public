@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Christmas Ceasefire",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "ukraine",
+      "christmas",
+      "ceasefire",
+      "ahead",
+      "russia",
+      "hours"
+    ]
+  },
+  {
     "label": "Somali Refugees",
     "count": 3,
     "sources": 3,
@@ -23,19 +36,6 @@
       "dhs",
       "feb",
       "must"
-    ]
-  },
-  {
-    "label": "Ukraine Ahead",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "ukraine",
-      "christmas",
-      "ahead",
-      "ceasefire",
-      "russia",
-      "deadly"
     ]
   }
 ]
