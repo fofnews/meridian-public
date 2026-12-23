@@ -37,5 +37,31 @@
       "feb",
       "must"
     ]
+  },
+  {
+    "label": "Trump Immediate",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "immediate",
+      "action",
+      "military",
+      "against",
+      "iran"
+    ]
+  },
+  {
+    "label": "Trump Eisenkot",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "trump",
+      "eisenkot",
+      "iran",
+      "meeting",
+      "newsmax",
+      "face"
+    ]
   }
 ]
