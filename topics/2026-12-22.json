@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Clint Eastwood",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "clint",
+      "eastwood",
+      "oscar",
+      "winning",
+      "director",
+      "dies"
+    ]
+  },
+  {
     "label": "Red Cross",
     "count": 7,
     "sources": 6,
@@ -88,19 +101,6 @@
       "library",
       "sell",
       "headquarters"
-    ]
-  },
-  {
-    "label": "Without Power",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "travel",
-      "power",
-      "thousands",
-      "without",
-      "winter",
-      "storm"
     ]
   }
 ]
