@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Trump Immediate",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "immediate",
+      "action",
+      "military",
+      "israel",
+      "eisenkot"
+    ]
+  },
+  {
     "label": "Chip Export",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "dhs",
       "feb",
       "must"
-    ]
-  },
-  {
-    "label": "Trump Immediate",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "immediate",
-      "action",
-      "military",
-      "against",
-      "iran"
     ]
   }
 ]
