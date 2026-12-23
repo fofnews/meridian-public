@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Holiday Travel",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "holiday",
+      "travel",
+      "storm",
+      "christmas",
+      "threatens",
+      "heavy"
+    ]
+  },
+  {
     "label": "Red Cross",
     "count": 4,
     "sources": 4,
@@ -75,19 +88,6 @@
       "eisenkot",
       "syria",
       "israeli"
-    ]
-  },
-  {
-    "label": "Holiday Travel",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "storm",
-      "holiday",
-      "travel",
-      "threatens",
-      "christmas",
-      "cross"
     ]
   },
   {
