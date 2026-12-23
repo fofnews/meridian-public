@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Somali Refugees",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "deport",
+      "somali",
+      "refugees",
+      "trump",
+      "administration",
+      "judge"
+    ]
+  },
+  {
     "label": "Ice Officer",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "military",
       "israel",
       "eisenkot"
-    ]
-  },
-  {
-    "label": "Deport Somali",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "deport",
-      "somali",
-      "refugees",
-      "trump",
-      "administration",
-      "judge"
     ]
   }
 ]
