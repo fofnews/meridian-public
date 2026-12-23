@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Ice Officer",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "ice",
+      "officer",
+      "maine",
+      "fires",
+      "shot",
+      "colombian"
+    ]
+  },
+  {
     "label": "Holiday Travel",
     "count": 4,
     "sources": 4,
@@ -52,6 +65,19 @@
     ]
   },
   {
+    "label": "Somali Refugees",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "somali",
+      "refugees",
+      "dhs",
+      "leave",
+      "feb",
+      "self"
+    ]
+  },
+  {
     "label": "Trump Immediate",
     "count": 4,
     "sources": 4,
@@ -65,19 +91,6 @@
     ]
   },
   {
-    "label": "Ice Officer",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "ice",
-      "officer",
-      "maine",
-      "fires",
-      "shot",
-      "colombian"
-    ]
-  },
-  {
     "label": "Chip Export",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "export",
       "trade",
       "war"
-    ]
-  },
-  {
-    "label": "Meeting Trump",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "israel",
-      "meeting",
-      "eisenkot",
-      "syria",
-      "israeli"
     ]
   }
 ]
