@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Meeting Trump",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "israel",
+      "meeting",
+      "eisenkot",
+      "syria",
+      "israeli"
+    ]
+  },
+  {
     "label": "Holiday Travel",
     "count": 3,
     "sources": 3,
@@ -65,29 +78,29 @@
     ]
   },
   {
-    "label": "Trump Israel",
+    "label": "Chip Export",
     "count": 3,
-    "sources": 2,
+    "sources": 3,
     "keywords": [
       "trump",
-      "israel",
-      "syria",
-      "israeli",
-      "meeting",
-      "eisenkot"
+      "warns",
+      "chip",
+      "export",
+      "trade",
+      "war"
     ]
   },
   {
-    "label": "Trump Eisenkot",
+    "label": "Hezbollah Supporters",
     "count": 3,
     "sources": 2,
     "keywords": [
-      "trump",
-      "eisenkot",
-      "iran",
-      "meeting",
-      "newsmax",
-      "face"
+      "hezbollah",
+      "supporters",
+      "beirut",
+      "protests",
+      "block",
+      "many"
     ]
   }
 ]
