@@ -1,5 +1,18 @@
 [
   {
+    "label": "Clint Eastwood",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "clint",
+      "eastwood",
+      "hollywood",
+      "oscar",
+      "winning",
+      "director"
+    ]
+  },
+  {
     "label": "Christmas Ceasefire",
     "count": 6,
     "sources": 6,
@@ -13,19 +26,6 @@
     ]
   },
   {
-    "label": "Clint Eastwood",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "clint",
-      "eastwood",
-      "hollywood",
-      "oscar",
-      "winning",
-      "director"
-    ]
-  },
-  {
     "label": "Red Cross",
     "count": 4,
     "sources": 4,
@@ -36,6 +36,19 @@
       "library",
       "buys",
       "building"
+    ]
+  },
+  {
+    "label": "Chip Export",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "warns",
+      "chip",
+      "export",
+      "trade",
+      "war"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "military",
       "against",
       "iran"
-    ]
-  },
-  {
-    "label": "Strike Alleged",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "strike",
-      "alleged",
-      "drug",
-      "boat",
-      "caribbean",
-      "military"
     ]
   }
 ]
