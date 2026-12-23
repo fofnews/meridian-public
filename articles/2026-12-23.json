@@ -1623,5 +1623,440 @@
     "categories": [],
     "collectRun": "2026-12-23T11:00:00.000Z",
     "collectedAt": "2026-12-23T11:00:01.818Z"
+  },
+  {
+    "title": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
+    "description": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China, a CBS News analysis has found.",
+    "link": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
+    "pubDate": "Wed, 23 Dec 2026 06:00:10 -0500",
+    "source": "CBS News",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+    "description": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.",
+    "link": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+    "pubDate": "Wed, 23 Dec 2026 11:00:21 +0000",
+    "source": "NY Times",
+    "categories": [
+      "united states politics and government",
+      "united states international relations",
+      "oil (petroleum) and gasoline",
+      "us-venezuela conflict (2025- )",
+      "nationalization of industry",
+      "presidential power (us)",
+      "treasury department",
+      "energy department",
+      "trump, donald j",
+      "rubio, marco",
+      "bessent, scott",
+      "machado, maria corina",
+      "maduro, nicolas",
+      "rodriguez, delcy (1969- )",
+      "venezuela"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "How Clint Eastwood Navigated Hollywood as a Conservative",
+    "description": "The actor and director was, by his own admission, something of a rarity in the industry in which he saw sustained success like few others.",
+    "link": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-politics-conservative-hollywood.html",
+    "pubDate": "Wed, 23 Dec 2026 10:04:07 +0000",
+    "source": "NY Times",
+    "categories": [
+      "movies",
+      "conservatism (us politics)",
+      "eastwood, clint",
+      "content type: personal profile"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "How Safe Is the Subway? Here’s What the Data Shows.",
+    "description": "Murders and felony assaults in the New York subway system are up this year and continue to unsettle riders. Overall, major crimes on the subway have been trending down since 2018.",
+    "link": "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-crime-safety-data.html",
+    "pubDate": "Wed, 23 Dec 2026 08:00:13 +0000",
+    "source": "NY Times",
+    "categories": [
+      "subways",
+      "transit systems",
+      "crime and criminals",
+      "assaults",
+      "deaths (fatalities)",
+      "metropolitan transportation authority",
+      "liang jiecai (jacky)",
+      "new york city"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "The Subtle Choreography of the Vigilant Subway Rider",
+    "description": "The killing of Liang Jiecai on a New York subway platform has prompted some commuters to take new precautions in order to feel safe.",
+    "link": "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html",
+    "pubDate": "Wed, 23 Dec 2026 08:00:11 +0000",
+    "source": "NY Times",
+    "categories": [
+      "subways",
+      "liang jiecai (jacky)",
+      "new york city"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+    "description": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+    "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+    "pubDate": "Wed, 23 Dec 2026 10:12:22 +0000",
+    "source": "NY Times",
+    "categories": [
+      "russian invasion of ukraine (2022)",
+      "gru (russia)",
+      "putin, vladimir v",
+      "russia",
+      "ukraine",
+      "zaporizhzhia (ukraine)"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+    "description": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+    "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+    "pubDate": "Wed, 23 Dec 2026 10:59:23 +0000",
+    "source": "NY Times",
+    "categories": [
+      "russian invasion of ukraine (2022)",
+      "missiles and missile defense systems",
+      "defense and military forces",
+      "trump, donald j",
+      "europe",
+      "kyiv (ukraine)",
+      "russia",
+      "ukraine"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+    "description": "Prime Minister Gadi Eisenkot’s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+    "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+    "pubDate": "Wed, 23 Dec 2026 10:50:00 +0000",
+    "source": "NY Times",
+    "categories": [
+      "united states international relations",
+      "international relations",
+      "us and israeli attack on iran (2026)",
+      "defense and military forces",
+      "politics and government",
+      "war and armed conflicts",
+      "eisenkot, gadi",
+      "netanyahu, benjamin",
+      "trump, donald j",
+      "israel",
+      "gaza strip",
+      "iran",
+      "united states",
+      "west bank"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+    "description": "An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.",
+    "link": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
+    "pubDate": "Wed, 23 Dec 2026 10:02:09 +0000",
+    "source": "NY Times",
+    "categories": [
+      "jewels and jewelry",
+      "conflict minerals and resources",
+      "regulation and deregulation of industry",
+      "metals and minerals",
+      "gold",
+      "responsible jewelry council",
+      "pandora a/s",
+      "tiffany & company",
+      "zales jewelers",
+      "freudiger, nicolas"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Napa 84-Year-Old Could Lose His ‘Christmas Tree House’",
+    "description": "Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city.",
+    "link": "https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html",
+    "pubDate": "Wed, 23 Dec 2026 10:02:21 +0000",
+    "source": "NY Times",
+    "categories": [
+      "christmas trees",
+      "christmas",
+      "demolition",
+      "gardens and gardening",
+      "home depot inc",
+      "transportation department (calif)",
+      "napa (calif)"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Jolly and jacked: The protein-maxxing craze comes for holiday treats",
+    "description": "Even Santa might be counting his macros this year.",
+    "link": "https://www.nbcnews.com/pop-culture/lifestyle/protein-maxxing-craze-holiday-treats-rcna615261",
+    "pubDate": "Wed, 23 Dec 2026 11:00:00 GMT",
+    "source": "NBC News",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Why actors like to die on ‘Only Murders’ - The Washington Post",
+    "description": "Why actors like to die on ‘Only Murders’  The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcnhJZ1JwZHJfUEJBLURLX2NWdmlaMzNkSDQ4ZFhhVnVLTmNEbUQxRXY1VnRmZm80T0hKZ1JPdGxmUTk3SmY3X0JJcVRteDJoVVF3N3N2dGsyQVBOWjJqRm0tUC1RVDg0ckk5ckFTQUtXWGoxa2pnMnVVdDVDRlJHdHN0VUc2NWNVSjhXaEFreHVRMkVNSzdQRnlnVTg5V3JWTzZSVkxjV1A?oc=5",
+    "pubDate": "Tue, 22 Dec 2026 18:00:00 GMT",
+    "source": "Washington Post",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Israeli attacks kill at least four people in Gaza",
+    "description": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
+    "link": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+    "pubDate": "Wed, 23 Dec 2026 10:39:05 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "How Much Trump's 'Socialism' Policies are Costing Taxpayers",
+    "description": "\"Yes, all of these push toward socialism,\" Adam Michel, of the libertarian Cato Institute, told Newsweek.",
+    "link": "https://www.newsweek.com/how-much-trumps-socialism-policies-are-costing-taxpayers-12855762",
+    "pubDate": "Wed, 23 Dec 2026 06:00:00 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Greg Gutfeld reflects on becoming a dad at 60, tells childless singles 'you've been lied to'",
+    "description": "Greg Gutfeld told Riley Gaines at AmericaFest that parents hide how great raising kids is, saying single people without kids have been lied to.",
+    "link": "https://www.foxnews.com/media/greg-gutfeld-personal-becoming-dad-60-tells-childless-singles-youve-been-lied",
+    "pubDate": "Wed, 23 Dec 2026 06:00:48 -0500",
+    "source": "Fox News",
+    "categories": [
+      "c5bd34e2-68c7-545a-a748-00c97c1908c5",
+      "fnc",
+      "fox news",
+      "fox-news/topic/fox-news-flash",
+      "fox-news/shows/riley-gaines-podcast",
+      "fox-news/faith-values/family",
+      "fox-news/lifestyle/parenting",
+      "fox-news/media",
+      "fox-news/culture-trends",
+      "fox-news/media",
+      "article"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Schumer's retirement sparks debate over AOC's influence as Dems acknowledge 'appetite for change'",
+    "description": "Senate Minority Leader Chuck Schumer D-N.Y. is retiring as Democrats demand new leadership, with Ted Cruz claiming a primary challenge would have crushed him.",
+    "link": "https://www.foxnews.com/politics/schumers-retirement-sparks-debate-over-aocs-influence-dems-acknowledge-appetite-change",
+    "pubDate": "Wed, 23 Dec 2026 06:00:38 -0500",
+    "source": "Fox News",
+    "categories": [
+      "20bc95d7-715d-5cd9-b55c-984b5920422c",
+      "fnc",
+      "fox news",
+      "fox-news/person/alexandria-ocasio-cortez",
+      "fox-news/person/chuck-schumer",
+      "fox-news/politics",
+      "fox-news/politics/senate",
+      "fox-news/us/congress",
+      "fox-news/person/ted-cruz",
+      "fox-news/politics",
+      "article"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Mom called 'wolf in sheep's clothing' for burning husband, running him over as sons turn, daughters defend",
+    "description": "Director Dani Sloane says Linda Stermer is a \"lightning rod\" in the Todd Stermer case, a Michigan murder that split five children into bitter camps.",
+    "link": "https://www.foxnews.com/us/mom-called-wolf-sheeps-clothing-burning-husband-running-him-over-sons-turn-daughters-defend",
+    "pubDate": "Wed, 23 Dec 2026 06:00:27 -0500",
+    "source": "Fox News",
+    "categories": [
+      "08fbbf8c-b4fe-582b-ba9b-ca141e5a302c",
+      "fnc",
+      "fox news",
+      "fox-news/us/us-regions/midwest/michigan",
+      "fox-news/us/true-crime",
+      "fox-news/us/crime/homicide",
+      "fox-news/crime",
+      "fox-news/entertainment/genres/documentary",
+      "fox-news/us",
+      "fox-news/us",
+      "article"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Anti-Trump union boss sentenced to prison for stealing nearly $1M in union funds to bankroll swanky lifestyle",
+    "description": "Ex-AFGE union boss Kimberly Goodwin was sentenced to 42 months in federal prison for wire fraud and money laundering after routing $1 million to herself.",
+    "link": "https://www.foxnews.com/politics/anti-trump-union-boss-sentenced-prison-stealing-nearly-1m-union-funds-bankroll-swanky-lifestyle",
+    "pubDate": "Wed, 23 Dec 2026 06:00:18 -0500",
+    "source": "Fox News",
+    "categories": [
+      "f724f74c-6e89-5f33-813b-38c89216a7e9",
+      "fnc",
+      "fox news",
+      "fox-news/politics",
+      "fox-news/us/economy/labor-unions",
+      "fox-news/corruption",
+      "fox-news/corruption",
+      "fox-news/politics/justice-department",
+      "fox-news/politics",
+      "article"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Eating like an Italian grandmother: Inside the Mediterranean diet trend known as 'Nonnamaxxing'",
+    "description": "Experts say \"Nonnamaxxing\" home-cooked meals and healthy fats support heart health and lower stress as grandmothers like \"Nonna Gracie\" Geramita go viral.",
+    "link": "https://www.foxnews.com/food-drink/eating-like-italian-grandmother-inside-mediterranean-diet-trend-known-nonnamaxxing",
+    "pubDate": "Wed, 23 Dec 2026 06:00:02 -0500",
+    "source": "Fox News",
+    "categories": [
+      "21ac1419-2571-5cea-b031-df7b8012f070",
+      "fnc",
+      "fox news",
+      "fox-news/food-drink",
+      "fox-news/lifestyle",
+      "fox-news/food-drink/food/food-trends",
+      "fox-news/lifestyle/food",
+      "fox-news/food-drink/food",
+      "fox-news/food-drink/recipes/cuisines/italian",
+      "fox-news/food-drink",
+      "article"
+    ],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "New Yorkers cannot settle for a subway that’s dirty, unsafe and frightening — not to mention expensive",
+    "description": "Above ground we bask in New York City’s exceptionalism. Below it, we’ve learned to tolerate the intolerable.",
+    "link": "https://nypost.com/2026/12/23/lifestyle/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
+    "pubDate": "Wed, 23 Dec 2026 06:00:00 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "The Post’s 225 icons: The Naked Cowboy bares it all for NYC",
+    "description": "Robert Burck, 55, who is more known by many as The Naked Cowboy has become just as synonymous as the Statue of Liberty, the Empire State Building and the Times Square as people all over the world get to see his musical performances.",
+    "link": "https://nypost.com/2026/12/23/us-news/the-posts-225-icons-the-naked-cowboy-bares-it-all-for-nyc/",
+    "pubDate": "Wed, 23 Dec 2026 06:00:00 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Trump, Russiagate and Mamdani, oh my!",
+    "description": "In this week’s Pod Force One episode, we look back at our most fascinating stories and never-before-told behind-the-scenes details from Glenn Beck, Rudy Giuliani, General Michael Flynn and Hans Mahncke. You won’t want to miss it!",
+    "link": "https://nypost.com/video/trump-russiagate-and-mamdani-oh-my/",
+    "pubDate": "Wed, 23 Dec 2026 06:00:00 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Residents of NYC affordable housing hit with 28% hikes — and Mamdani’s ‘rent freeze’ can’t help them",
+    "description": "Residents of nine Big Apple affordable housing buildings could get walloped with rent hikes as high as 28% and spikes in co-op fees reaching...",
+    "link": "https://nypost.com/2026/12/23/us-news/nyc-affordable-housing-residents-hit-with-28-hikes-and-mamdanis-rent-freeze-cant-help/",
+    "pubDate": "Wed, 23 Dec 2026 06:00:00 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "The Economic Miracle of Christmas Lights",
+    "description": "A great benefit of abundant energy is that we can afford to use it for purposes that have little to do with the necessities of life.",
+    "link": "https://www.nationalreview.com/article/the-economic-miracle-of-christmas-lights",
+    "pubDate": "Wed, 23 Dec 2026 11:00:00 +0000",
+    "source": "National Review",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "JD Vance’s Math Problem",
+    "description": "The vice president’s attempt to pit a minority of the GOP against the majority doesn’t add up.",
+    "link": "https://www.nationalreview.com/article/jd-vance-s-math-problem",
+    "pubDate": "Wed, 23 Dec 2026 11:00:00 +0000",
+    "source": "National Review",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "The Supreme Court Must Affirm Supremacy in Federal Drug-Pricing Program",
+    "description": "State laws have inappropriately expanded the 340B program.",
+    "link": "https://www.nationalreview.com/article/the-supreme-court-must-affirm-supremacy-in-federal-drug-pricing-program",
+    "pubDate": "Wed, 23 Dec 2026 11:00:00 +0000",
+    "source": "National Review",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "After the Blue Wave, Democrats Are Coming Down on the Side of School Choice",
+    "description": "Seven Democratic leaders have now opted into the Federal Scholarship Tax Credit program despite union opposition.",
+    "link": "https://www.nationalreview.com/article/after-the-blue-wave-democrats-are-coming-down-on-the-side-of-school-choice",
+    "pubDate": "Wed, 23 Dec 2026 11:00:00 +0000",
+    "source": "National Review",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "Is Wes Moore Guilty of Stolen Valor?",
+    "description": "The Maryland governor should address the evidence against him before beginning any 2028 presidential campaign.",
+    "link": "https://www.nationalreview.com/article/is-wes-moore-guilty-of-stolen-valor",
+    "pubDate": "Wed, 23 Dec 2026 11:00:00 +0000",
+    "source": "National Review",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
+  },
+  {
+    "title": "The Condescending Smell of <i>The Debut</i>",
+    "description": "Show-off politics ruin community theater tribute.",
+    "link": "https://www.nationalreview.com/article/the-condescending-smell-of-the-debut",
+    "pubDate": "Wed, 23 Dec 2026 11:00:00 +0000",
+    "source": "National Review",
+    "categories": [],
+    "collectRun": "2026-12-23T11:15:00.000Z",
+    "collectedAt": "2026-12-23T11:15:01.372Z"
   }
 ]
