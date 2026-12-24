@@ -1,5 +1,18 @@
 [
   {
+    "label": "Criminal Charges",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "singapore",
+      "megaspeed",
+      "criminal",
+      "charges",
+      "bring",
+      "against"
+    ]
+  },
+  {
     "label": "Ukraine Russia",
     "count": 5,
     "sources": 5,
@@ -13,16 +26,16 @@
     ]
   },
   {
-    "label": "Criminal Charges",
+    "label": "Presidential Library",
     "count": 4,
     "sources": 4,
     "keywords": [
-      "singapore",
-      "megaspeed",
-      "criminal",
-      "charges",
-      "charge",
-      "court"
+      "judge",
+      "trump",
+      "library",
+      "miami",
+      "presidential",
+      "lawsuit"
     ]
   },
   {
@@ -62,19 +75,6 @@
       "russia",
       "begin",
       "day"
-    ]
-  },
-  {
-    "label": "Presidential Library",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "judge",
-      "trump",
-      "presidential",
-      "library",
-      "lawsuit",
-      "block"
     ]
   },
   {
