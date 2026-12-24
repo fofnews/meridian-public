@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Presidential Library",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "judge",
+      "trump",
+      "library",
+      "presidential",
+      "miami",
+      "lawsuit"
+    ]
+  },
+  {
     "label": "Dutch Court",
     "count": 6,
     "sources": 6,
@@ -36,19 +49,6 @@
       "court",
       "sales",
       "netherlands"
-    ]
-  },
-  {
-    "label": "Presidential Library",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "judge",
-      "trump",
-      "library",
-      "miami",
-      "presidential",
-      "challenge"
     ]
   },
   {
