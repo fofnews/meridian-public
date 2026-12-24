@@ -1,15 +1,28 @@
 [
   {
-    "label": "Russia Ukraine",
-    "count": 4,
-    "sources": 4,
+    "label": "Ukraine Russia",
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "russia",
       "ukraine",
       "begins",
       "ceasefire",
-      "holiday",
-      "brokered"
+      "truce",
+      "holiday"
+    ]
+  },
+  {
+    "label": "Criminal Charges",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "singapore",
+      "megaspeed",
+      "criminal",
+      "charges",
+      "charge",
+      "court"
     ]
   },
   {
@@ -39,19 +52,6 @@
     ]
   },
   {
-    "label": "Criminal Charges",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "singapore",
-      "megaspeed",
-      "criminal",
-      "charges",
-      "charge",
-      "court"
-    ]
-  },
-  {
     "label": "Presidential Library",
     "count": 3,
     "sources": 3,
@@ -62,6 +62,19 @@
       "library",
       "lawsuit",
       "block"
+    ]
+  },
+  {
+    "label": "Dutch Court",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "meta",
+      "glasses",
+      "dutch",
+      "court",
+      "orders",
+      "smart"
     ]
   },
   {
