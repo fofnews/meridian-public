@@ -1,7 +1,7 @@
 [
   {
     "label": "Trade Truce",
-    "count": 3,
+    "count": 4,
     "sources": 3,
     "keywords": [
       "china",
@@ -9,7 +9,7 @@
       "truce",
       "extend",
       "months",
-      "newsmax"
+      "reuters"
     ]
   }
 ]
