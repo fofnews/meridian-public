@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Trump Sign",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "sign",
+      "export",
+      "bill",
+      "controls",
+      "despite"
+    ]
+  },
+  {
     "label": "Ukraine Russia",
     "count": 5,
     "sources": 5,
@@ -36,19 +49,6 @@
       "court",
       "orders",
       "sales"
-    ]
-  },
-  {
-    "label": "Trump Sign",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "trump",
-      "sign",
-      "export",
-      "bill",
-      "despite",
-      "controls"
     ]
   },
   {
