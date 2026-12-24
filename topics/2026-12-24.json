@@ -14,8 +14,8 @@
   },
   {
     "label": "Trump Sign",
-    "count": 6,
-    "sources": 5,
+    "count": 7,
+    "sources": 6,
     "keywords": [
       "trump",
       "sign",
@@ -23,6 +23,32 @@
       "bill",
       "controls",
       "despite"
+    ]
+  },
+  {
+    "label": "Dutch Court",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "meta",
+      "glasses",
+      "dutch",
+      "court",
+      "sales",
+      "netherlands"
+    ]
+  },
+  {
+    "label": "Presidential Library",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "judge",
+      "trump",
+      "library",
+      "miami",
+      "presidential",
+      "challenge"
     ]
   },
   {
@@ -36,32 +62,6 @@
       "ceasefire",
       "truce",
       "holiday"
-    ]
-  },
-  {
-    "label": "Dutch Court",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "meta",
-      "glasses",
-      "dutch",
-      "court",
-      "orders",
-      "sales"
-    ]
-  },
-  {
-    "label": "Presidential Library",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "judge",
-      "trump",
-      "library",
-      "miami",
-      "presidential",
-      "lawsuit"
     ]
   },
   {
