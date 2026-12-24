@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Northwestern Pakistan",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "kills",
+      "funeral",
+      "pakistan",
+      "suicide",
+      "people",
+      "northwestern"
+    ]
+  },
+  {
     "label": "Christmas Ceasefire",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "democrats",
       "trump",
       "headquarters"
-    ]
-  },
-  {
-    "label": "Northwestern Pakistan",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "kills",
-      "funeral",
-      "pakistan",
-      "people",
-      "northwestern",
-      "suicide"
     ]
   }
 ]
