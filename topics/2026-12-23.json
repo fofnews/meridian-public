@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Starlink Ukraine",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "spacex",
+      "starlink",
+      "ukraine",
+      "drone",
+      "unauthorized",
+      "restricted"
+    ]
+  },
+  {
     "label": "Farm Bill",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "family",
       "uae",
       "investors"
-    ]
-  },
-  {
-    "label": "Ukraine Russia",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "russia",
-      "ukraine",
-      "christmas",
-      "ceasefire",
-      "effect",
-      "deadly"
     ]
   }
 ]
