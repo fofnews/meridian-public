@@ -1,5 +1,18 @@
 [
   {
+    "label": "Russia Ukraine",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "russia",
+      "ukraine",
+      "begins",
+      "ceasefire",
+      "holiday",
+      "brokered"
+    ]
+  },
+  {
     "label": "Trade Truce",
     "count": 4,
     "sources": 3,
@@ -26,16 +39,29 @@
     ]
   },
   {
-    "label": "Ceasefire Begins",
+    "label": "Presidential Library",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "russia",
-      "ukraine",
-      "begins",
-      "ceasefire",
-      "holiday",
-      "history"
+      "judge",
+      "trump",
+      "presidential",
+      "library",
+      "lawsuit",
+      "block"
+    ]
+  },
+  {
+    "label": "Red Cross",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "red",
+      "cross",
+      "deal",
+      "democrats",
+      "trump",
+      "headquarters"
     ]
   },
   {
