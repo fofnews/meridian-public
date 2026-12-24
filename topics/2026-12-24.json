@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Space Station",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "spacewalk",
+      "space",
+      "station",
+      "christmas",
+      "eve",
+      "astronauts"
+    ]
+  },
+  {
     "label": "Trade Truce",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "suicide",
       "people",
       "northwestern"
-    ]
-  },
-  {
-    "label": "Space Station",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "spacewalk",
-      "space",
-      "station",
-      "astronauts",
-      "urgent",
-      "christmas"
     ]
   }
 ]
