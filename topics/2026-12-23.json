@@ -1,15 +1,15 @@
 [
   {
     "label": "Somali Refugees",
-    "count": 9,
-    "sources": 8,
+    "count": 10,
+    "sources": 9,
     "keywords": [
       "somali",
       "refugees",
       "trump",
-      "deport",
       "judge",
-      "administration"
+      "administration",
+      "deport"
     ]
   },
   {
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Red Cross",
+    "label": "Ukraine Russia",
     "count": 5,
-    "sources": 4,
+    "sources": 5,
     "keywords": [
-      "trump",
-      "red",
-      "cross",
-      "library",
-      "foundation",
-      "buys"
+      "russia",
+      "ukraine",
+      "christmas",
+      "ceasefire",
+      "effect",
+      "deadly"
     ]
   }
 ]
