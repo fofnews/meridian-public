@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Trump Sign",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "sign",
+      "export",
+      "bill",
+      "despite",
+      "controls"
+    ]
+  },
+  {
     "label": "Presidential Library",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "russia",
       "begin",
       "day"
-    ]
-  },
-  {
-    "label": "Christmas Eve",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "christmas",
-      "2026",
-      "eve",
-      "can",
-      "open",
-      "closed"
     ]
   }
 ]
