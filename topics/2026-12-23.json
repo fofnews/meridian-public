@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Trade Truce",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "china",
+      "trade",
+      "truce",
+      "months",
+      "extend",
+      "trump"
+    ]
+  },
+  {
     "label": "Farm Bill",
     "count": 6,
     "sources": 5,
@@ -75,19 +88,6 @@
       "family",
       "uae",
       "investors"
-    ]
-  },
-  {
-    "label": "Trade Truce",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "china",
-      "trade",
-      "truce",
-      "months",
-      "extend",
-      "trump"
     ]
   },
   {
