@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Dutch Court",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "meta",
+      "glasses",
+      "dutch",
+      "court",
+      "netherlands",
+      "orders"
+    ]
+  },
+  {
     "label": "Trade Truce",
     "count": 4,
     "sources": 3,
@@ -62,19 +75,6 @@
       "library",
       "lawsuit",
       "block"
-    ]
-  },
-  {
-    "label": "Dutch Court",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "meta",
-      "glasses",
-      "dutch",
-      "court",
-      "orders",
-      "smart"
     ]
   },
   {
