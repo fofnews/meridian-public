@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Trade Truce",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "china",
+      "trade",
+      "truce",
+      "months",
+      "extend",
+      "trump"
+    ]
+  },
+  {
     "label": "Red Cross",
     "count": 5,
     "sources": 4,
@@ -88,19 +101,6 @@
       "library",
       "foundation",
       "buys"
-    ]
-  },
-  {
-    "label": "Holiday Travel",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "holiday",
-      "travel",
-      "storm",
-      "christmas",
-      "threatens",
-      "heavy"
     ]
   }
 ]
