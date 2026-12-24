@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Openai Releases",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "openai",
+      "wedding",
+      "agents",
+      "releases",
+      "images",
+      "bizarre"
+    ]
+  },
+  {
     "label": "Trade Truce",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "extend",
       "months",
       "reuters"
-    ]
-  },
-  {
-    "label": "Northwestern Pakistan",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "kills",
-      "funeral",
-      "pakistan",
-      "suicide",
-      "people",
-      "northwestern"
     ]
   }
 ]
