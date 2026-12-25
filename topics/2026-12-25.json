@@ -1,5 +1,18 @@
 [
   {
+    "label": "Russian Cruise",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "russian",
+      "missile",
+      "president",
+      "object",
+      "cruise",
+      "finnish"
+    ]
+  },
+  {
     "label": "Trump Sign",
     "count": 6,
     "sources": 5,
@@ -23,19 +36,6 @@
       "church",
       "flu",
       "queen"
-    ]
-  },
-  {
-    "label": "Russian Cruise",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "president",
-      "object",
-      "russian",
-      "missile",
-      "finnish",
-      "cruise"
     ]
   },
   {
