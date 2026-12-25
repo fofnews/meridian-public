@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Christmas Charity",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "christmas",
+      "charity",
+      "event",
+      "nigeria",
+      "stampede",
+      "least"
+    ]
+  },
+  {
     "label": "Sudan Military",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "trump",
       "questions",
       "send"
-    ]
-  },
-  {
-    "label": "South Korea",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "860",
-      "south",
-      "korea",
-      "suspected",
-      "hack",
-      "data"
     ]
   }
 ]
