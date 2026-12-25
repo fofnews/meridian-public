@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Trump Sign",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "sign",
+      "bill",
+      "chip",
+      "export",
+      "control"
+    ]
+  },
+  {
     "label": "Openai Releases",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "releases",
       "images",
       "bizarre"
-    ]
-  },
-  {
-    "label": "Delta Plane",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "delta",
-      "plane",
-      "slides",
-      "runway",
-      "christmas",
-      "eve"
     ]
   }
 ]
