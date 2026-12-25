@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Russian Cruise",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "president",
+      "object",
+      "russian",
+      "missile",
+      "finnish",
+      "cruise"
+    ]
+  },
+  {
     "label": "Around World",
     "count": 4,
     "sources": 4,
@@ -39,16 +52,29 @@
     ]
   },
   {
-    "label": "Russian Cruise",
-    "count": 4,
-    "sources": 4,
+    "label": "Storm Disrupts",
+    "count": 3,
+    "sources": 2,
     "keywords": [
-      "president",
-      "object",
-      "russian",
-      "cruise",
-      "missile",
-      "finnish"
+      "storm",
+      "travel",
+      "disrupts",
+      "holiday",
+      "snow",
+      "rain"
+    ]
+  },
+  {
+    "label": "Harry Potter",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "harry",
+      "potter",
+      "series",
+      "cast",
+      "guide",
+      "meet"
     ]
   },
   {
