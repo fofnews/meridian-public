@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Christmas Eve",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "spacewalk",
+      "christmas",
+      "eve",
+      "space",
+      "station",
+      "astronauts"
+    ]
+  },
+  {
     "label": "Ukraine Russia",
     "count": 5,
     "sources": 5,
@@ -62,19 +75,6 @@
       "ceasefire",
       "truce",
       "holiday"
-    ]
-  },
-  {
-    "label": "Space Station",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "spacewalk",
-      "space",
-      "station",
-      "christmas",
-      "eve",
-      "astronauts"
     ]
   },
   {
