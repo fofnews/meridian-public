@@ -382,5 +382,29 @@
     "categories": [],
     "collectRun": "2026-12-25T05:15:00.000Z",
     "collectedAt": "2026-12-25T05:15:01.795Z"
+  },
+  {
+    "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+    "description": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
+    "link": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+    "pubDate": "Fri, 25 Dec 2026 04:58:44 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-25T05:30:00.000Z",
+    "collectedAt": "2026-12-25T05:30:01.387Z"
+  },
+  {
+    "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+    "description": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+    "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+    "pubDate": "Fri, 25 Dec 2026 04:52:42 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-25T05:30:00.000Z",
+    "collectedAt": "2026-12-25T05:30:01.387Z"
   }
 ]
