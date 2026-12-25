@@ -1,5 +1,18 @@
 [
   {
+    "label": "Christmas Eve",
+    "count": 8,
+    "sources": 7,
+    "keywords": [
+      "spacewalk",
+      "astronauts",
+      "christmas",
+      "eve",
+      "space",
+      "station"
+    ]
+  },
+  {
     "label": "Criminal Charges",
     "count": 7,
     "sources": 6,
@@ -10,19 +23,6 @@
       "criminal",
       "charge",
       "court"
-    ]
-  },
-  {
-    "label": "Christmas Eve",
-    "count": 7,
-    "sources": 6,
-    "keywords": [
-      "spacewalk",
-      "christmas",
-      "eve",
-      "astronauts",
-      "space",
-      "station"
     ]
   },
   {
