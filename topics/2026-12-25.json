@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "South Korea",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "860",
+      "south",
+      "korea",
+      "suspected",
+      "hack",
+      "data"
+    ]
+  },
+  {
     "label": "King Charles",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "holiday",
       "snow",
       "rain"
-    ]
-  },
-  {
-    "label": "Harry Potter",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "harry",
-      "potter",
-      "series",
-      "cast",
-      "guide",
-      "meet"
     ]
   }
 ]
