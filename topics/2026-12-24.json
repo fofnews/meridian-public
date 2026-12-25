@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Christmas Eve",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "spacewalk",
+      "christmas",
+      "eve",
+      "astronauts",
+      "space",
+      "station"
+    ]
+  },
+  {
     "label": "Trump Sign",
     "count": 7,
     "sources": 6,
@@ -49,19 +62,6 @@
       "court",
       "sales",
       "netherlands"
-    ]
-  },
-  {
-    "label": "Christmas Eve",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "spacewalk",
-      "christmas",
-      "eve",
-      "space",
-      "station",
-      "astronauts"
     ]
   },
   {
