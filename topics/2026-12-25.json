@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "King Charles",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "king",
+      "christmas",
+      "charles",
+      "message",
+      "full",
+      "2026"
+    ]
+  },
+  {
     "label": "Sudan Military",
     "count": 4,
     "sources": 3,
@@ -78,29 +91,16 @@
     ]
   },
   {
-    "label": "King Charles",
+    "label": "Pope Leo",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "king",
+      "pope",
+      "leo",
       "christmas",
-      "charles",
-      "message",
-      "delivers",
-      "home"
-    ]
-  },
-  {
-    "label": "Storm Disrupts",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "storm",
-      "travel",
-      "disrupts",
-      "holiday",
-      "snow",
-      "rain"
+      "sounds",
+      "alarm",
+      "sermon"
     ]
   }
 ]
