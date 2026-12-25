@@ -1,15 +1,28 @@
 [
   {
     "label": "Russian Cruise",
-    "count": 7,
-    "sources": 7,
+    "count": 8,
+    "sources": 8,
     "keywords": [
       "russian",
       "missile",
       "cruise",
       "likely",
-      "president",
-      "object"
+      "object",
+      "finland"
+    ]
+  },
+  {
+    "label": "Pope Leo",
+    "count": 7,
+    "sources": 6,
+    "keywords": [
+      "christmas",
+      "pope",
+      "leo",
+      "suffering",
+      "ukraine",
+      "gaza"
     ]
   },
   {
@@ -26,19 +39,6 @@
     ]
   },
   {
-    "label": "Pope Leo",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "christmas",
-      "pope",
-      "leo",
-      "around",
-      "world",
-      "xiv"
-    ]
-  },
-  {
     "label": "Church Service",
     "count": 5,
     "sources": 5,
@@ -49,6 +49,19 @@
       "church",
       "flu",
       "queen"
+    ]
+  },
+  {
+    "label": "Sudan Military",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "sudan",
+      "rsf",
+      "ethiopia",
+      "border",
+      "military",
+      "crossed"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "cast",
       "guide",
       "meet"
-    ]
-  },
-  {
-    "label": "Crossed Border",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "sudan",
-      "rsf",
-      "ethiopia",
-      "crossed",
-      "border",
-      "military"
     ]
   }
 ]
