@@ -1,5 +1,18 @@
 [
   {
+    "label": "Church Service",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "camilla",
+      "service",
+      "flu",
+      "christmas",
+      "church",
+      "royal"
+    ]
+  },
+  {
     "label": "Trump Sign",
     "count": 4,
     "sources": 3,
@@ -23,19 +36,6 @@
       "celebrations",
       "photos",
       "epoch"
-    ]
-  },
-  {
-    "label": "Queen Camilla",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "camilla",
-      "service",
-      "flu",
-      "queen",
-      "christmas",
-      "day"
     ]
   }
 ]
