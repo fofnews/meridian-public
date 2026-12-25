@@ -3620,5 +3620,105 @@
     "categories": [],
     "collectRun": "2026-12-25T16:30:00.000Z",
     "collectedAt": "2026-12-25T16:30:03.060Z"
+  },
+  {
+    "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+    "description": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+    "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+    "pubDate": "Fri, 25 Dec 2026 16:09:27 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-25T16:45:00.000Z",
+    "collectedAt": "2026-12-25T16:45:01.330Z"
+  },
+  {
+    "title": "GLP-1s could lower risk of obstructive sleep apnea: Study",
+    "description": "In obstructive sleep apnea, the throat muscles relax and block the airway",
+    "link": "https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/",
+    "pubDate": "\n\t\tFri, 25 Dec 2026 16:40:00 +0000\t\t",
+    "source": "The Hill",
+    "categories": [
+      "healthcare",
+      "policy"
+    ],
+    "collectRun": "2026-12-25T16:45:00.000Z",
+    "collectedAt": "2026-12-25T16:45:01.330Z"
+  },
+  {
+    "title": "Holiday spending to cross $1 trillion this season",
+    "description": "The staggering figure comes despite surveys finding roughly half of Americans plan to buy fewer gifts this holiday season.",
+    "link": "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/",
+    "pubDate": "\n\t\tFri, 25 Dec 2026 16:36:31 +0000\t\t",
+    "source": "The Hill",
+    "categories": [
+      "business",
+      "news",
+      "personal finance"
+    ],
+    "collectRun": "2026-12-25T16:45:00.000Z",
+    "collectedAt": "2026-12-25T16:45:01.330Z"
+  },
+  {
+    "title": "Trump Rants Against Crime and Immigrants in Blue States in Christmas Post",
+    "description": "The president said he could fix crime in New York, Chicago and L.A. in \"weeks or months.\" Murders are already down in all three.",
+    "link": "https://www.newsweek.com/trump-rants-against-crime-and-immigrants-in-blue-states-in-christmas-post-12873490",
+    "pubDate": "Fri, 25 Dec 2026 11:38:32 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-25T16:45:00.000Z",
+    "collectedAt": "2026-12-25T16:45:01.330Z"
+  },
+  {
+    "title": "Social Security cuts state access after cyberattacks",
+    "description": "The Social Security Administration cut ties with state unemployment systems after cyberattacks hit a dozen states, leaving new claims at risk of delays.",
+    "link": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks",
+    "pubDate": "Fri, 25 Dec 2026 11:31:24 -0500",
+    "source": "Fox News",
+    "categories": [
+      "7df94dba-cc95-52f2-9817-4abcda900bda",
+      "fnc",
+      "fox news",
+      "fox-news/politics/executive/social-security",
+      "fox-news/tech/topics/cybercrime",
+      "fox-news/tech/topics/security",
+      "fox-news/tech/topics/hackers",
+      "fox-news/tech/topics/privacy",
+      "fox-news/tech",
+      "article"
+    ],
+    "collectRun": "2026-12-25T16:45:00.000Z",
+    "collectedAt": "2026-12-25T16:45:01.330Z"
+  },
+  {
+    "title": "Popular frozen raw cat food recalled in 17 states and DC over salmonella risk",
+    "description": "No illnesses have been reported, but consumers are urged to stop feeding the affected Rawr Chicken Eats product to their cats",
+    "link": "https://nypost.com/2026/12/25/business/frozen-raw-cat-food-like-a-lion-recalled-in-17-states-and-dc-over-salmonella-risk/",
+    "pubDate": "Fri, 25 Dec 2026 11:39:44 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-25T16:45:00.000Z",
+    "collectedAt": "2026-12-25T16:45:01.330Z"
+  },
+  {
+    "title": "Wealthy Texans eye Florida’s luxury real estate market after Democrats seize statewide offices",
+    "description": "Miami-based developer Mast Capital has seen an uptick in interest from deep-pocketed Lone Star State residents.",
+    "link": "https://nypost.com/2026/12/25/business/wealthy-texans-eye-floridas-luxury-real-estate-market-after-democrats-seize-statewide-offices/",
+    "pubDate": "Fri, 25 Dec 2026 11:33:16 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-25T16:45:00.000Z",
+    "collectedAt": "2026-12-25T16:45:01.330Z"
+  },
+  {
+    "title": "Massive Christmas landslide sends wall of rocks crashing onto famed California coastal highway",
+    "description": "A Christmas scare near an iconic California enclave as a wall of rock cascaded down onto a critical coastal highway, shutting it down until further notice.",
+    "link": "https://nypost.com/2026/12/25/us-news/california-landslide-shuts-down-iconic-highway-on-christmas/",
+    "pubDate": "Fri, 25 Dec 2026 11:32:18 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-25T16:45:00.000Z",
+    "collectedAt": "2026-12-25T16:45:01.330Z"
   }
 ]
