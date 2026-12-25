@@ -1,5 +1,18 @@
 [
   {
+    "label": "Trump Sign",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "china",
+      "sign",
+      "bill",
+      "chip",
+      "curbing"
+    ]
+  },
+  {
     "label": "Church Service",
     "count": 5,
     "sources": 5,
@@ -23,19 +36,6 @@
       "celebrations",
       "pope",
       "leo"
-    ]
-  },
-  {
-    "label": "Trump Sign",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "china",
-      "trump",
-      "sign",
-      "bill",
-      "trade",
-      "chip"
     ]
   },
   {
