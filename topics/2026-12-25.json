@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Trinidad Tobago",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "cuba",
+      "trinidad",
+      "tobago",
+      "downgrades",
+      "ties",
+      "tensions"
+    ]
+  },
+  {
     "label": "King Charles",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "border",
       "military",
       "crossed"
-    ]
-  },
-  {
-    "label": "Trump Questions",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "serbia",
-      "russia",
-      "blasts",
-      "trump",
-      "questions",
-      "send"
     ]
   }
 ]
