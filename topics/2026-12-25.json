@@ -1,15 +1,28 @@
 [
   {
     "label": "Church Service",
-    "count": 4,
-    "sources": 4,
+    "count": 5,
+    "sources": 5,
     "keywords": [
       "camilla",
       "service",
-      "flu",
       "christmas",
       "church",
-      "royal"
+      "flu",
+      "queen"
+    ]
+  },
+  {
+    "label": "Around World",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "christmas",
+      "around",
+      "world",
+      "celebrations",
+      "pope",
+      "leo"
     ]
   },
   {
@@ -26,16 +39,16 @@
     ]
   },
   {
-    "label": "Around World",
+    "label": "Crossed Border",
     "count": 3,
-    "sources": 3,
+    "sources": 2,
     "keywords": [
-      "christmas",
-      "around",
-      "world",
-      "celebrations",
-      "photos",
-      "epoch"
+      "sudan",
+      "rsf",
+      "ethiopia",
+      "crossed",
+      "border",
+      "military"
     ]
   }
 ]
