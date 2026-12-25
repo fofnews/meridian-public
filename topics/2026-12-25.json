@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Trump Questions",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "serbia",
+      "russia",
+      "blasts",
+      "trump",
+      "questions",
+      "send"
+    ]
+  },
+  {
     "label": "South Korea",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "suspected",
       "hack",
       "data"
-    ]
-  },
-  {
-    "label": "Pope Leo",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "pope",
-      "leo",
-      "christmas",
-      "sounds",
-      "alarm",
-      "sermon"
     ]
   }
 ]
