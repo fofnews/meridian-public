@@ -522,5 +522,48 @@
     "categories": [],
     "collectRun": "2026-12-25T06:15:00.000Z",
     "collectedAt": "2026-12-25T06:15:01.382Z"
+  },
+  {
+    "title": "Moment building collapses in Egypt’s Assiut governorate",
+    "description": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
+    "pubDate": "Fri, 25 Dec 2026 06:17:18 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-25T06:30:00.000Z",
+    "collectedAt": "2026-12-25T06:30:01.486Z"
+  },
+  {
+    "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
+    "description": "Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins",
+    "link": "https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Fri, 25 Dec 2026 06:03:59 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-25T06:30:00.000Z",
+    "collectedAt": "2026-12-25T06:30:01.486Z"
+  },
+  {
+    "title": "Clint Eastwood's son breaks silence following legendary actor's death",
+    "description": "Scott Eastwood broke his silence on social media on Christmas Eve after his father Clint Eastwood died at 96, thanking fans for the support his family has received.",
+    "link": "https://www.foxnews.com/entertainment/scott-eastwood-breaks-silence-clint-eastwood-death",
+    "pubDate": "Fri, 25 Dec 2026 01:21:08 -0500",
+    "source": "Fox News",
+    "categories": [
+      "3d4a19d7-55a8-5f74-857a-5689806bf36a",
+      "fnc",
+      "fox news",
+      "fox-news/entertainment/events/obituary",
+      "fox-news/entertainment",
+      "fox-news/special/sponsored/american-legends",
+      "fox-news/entertainment/movies",
+      "fox-news/entertainment/events/departed",
+      "fox-news/entertainment",
+      "article"
+    ],
+    "collectRun": "2026-12-25T06:30:00.000Z",
+    "collectedAt": "2026-12-25T06:30:01.486Z"
   }
 ]
