@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Trinidad Tobago",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "cuba",
+      "trinidad",
+      "tobago",
+      "ties",
+      "military",
+      "downgrades"
+    ]
+  },
+  {
     "label": "Church Service",
     "count": 5,
     "sources": 5,
@@ -49,19 +62,6 @@
       "church",
       "flu",
       "queen"
-    ]
-  },
-  {
-    "label": "Trinidad Tobago",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "cuba",
-      "trinidad",
-      "tobago",
-      "downgrades",
-      "ties",
-      "tensions"
     ]
   },
   {
