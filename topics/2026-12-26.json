@@ -1,5 +1,18 @@
 [
   {
+    "label": "Boko Haram",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "boko",
+      "haram",
+      "soldiers",
+      "attack",
+      "kills",
+      "chadian"
+    ]
+  },
+  {
     "label": "Christmas Ceasefire",
     "count": 5,
     "sources": 5,
@@ -10,19 +23,6 @@
       "kyiv",
       "ends",
       "ukraine"
-    ]
-  },
-  {
-    "label": "Boko Haram",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "boko",
-      "haram",
-      "soldiers",
-      "attack",
-      "kills",
-      "chadian"
     ]
   },
   {
