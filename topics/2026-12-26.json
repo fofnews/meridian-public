@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Least Dead",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "crush",
+      "christmas",
+      "nigeria",
+      "least",
+      "dead",
+      "crowd"
+    ]
+  },
+  {
     "label": "Gaza Kill",
     "count": 4,
     "sources": 4,
@@ -65,6 +78,19 @@
     ]
   },
   {
+    "label": "Zaire Franklin",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "zaire",
+      "franklin",
+      "packers",
+      "bears",
+      "kyle",
+      "monangai"
+    ]
+  },
+  {
     "label": "Kataib Hezbollah",
     "count": 4,
     "sources": 3,
@@ -75,32 +101,6 @@
       "kataib",
       "hezbollah",
       "warns"
-    ]
-  },
-  {
-    "label": "Warship Spotted",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "warship",
-      "spotted",
-      "cuba",
-      "near",
-      "military",
-      "trinidad"
-    ]
-  },
-  {
-    "label": "Retirement Home",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "least",
-      "killed",
-      "retirement",
-      "home",
-      "fire",
-      "brazil"
     ]
   }
 ]
