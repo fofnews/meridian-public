@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Warship Spotted",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "warship",
+      "spotted",
+      "cuba",
+      "near",
+      "military",
+      "trinidad"
+    ]
+  },
+  {
     "label": "Retirement Home",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "toll",
       "surpasses",
       "000"
-    ]
-  },
-  {
-    "label": "Packers Zaire",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "packers",
-      "zaire",
-      "franklin",
-      "bears",
-      "family",
-      "play"
     ]
   }
 ]
