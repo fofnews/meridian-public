@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Warship Spotted",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "warship",
+      "spotted",
+      "cuba",
+      "strike",
+      "fears",
+      "military"
+    ]
+  },
+  {
     "label": "Trump Sign",
     "count": 6,
     "sources": 5,
@@ -88,19 +101,6 @@
       "christmas",
       "launches",
       "strikes"
-    ]
-  },
-  {
-    "label": "King Charles",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "king",
-      "christmas",
-      "charles",
-      "message",
-      "full",
-      "2026"
     ]
   }
 ]
