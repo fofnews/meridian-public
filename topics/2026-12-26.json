@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Least Dead",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "crush",
+      "christmas",
+      "nigeria",
+      "least",
+      "dead",
+      "charity"
+    ]
+  },
+  {
     "label": "Death Toll",
     "count": 3,
     "sources": 3,
@@ -65,6 +78,19 @@
     ]
   },
   {
+    "label": "Gaza Kill",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "israeli",
+      "gaza",
+      "kill",
+      "least",
+      "people",
+      "news"
+    ]
+  },
+  {
     "label": "Sean Mcvay",
     "count": 4,
     "sources": 2,
@@ -75,32 +101,6 @@
       "blame",
       "seahawks",
       "christmas"
-    ]
-  },
-  {
-    "label": "Astronauts Conduct",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "christmas",
-      "astronauts",
-      "conduct",
-      "eve",
-      "spacewalk",
-      "washington"
-    ]
-  },
-  {
-    "label": "Bangladesh Ousted",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "bangladesh",
-      "ousted",
-      "hasina",
-      "return",
-      "leader",
-      "home"
     ]
   }
 ]
