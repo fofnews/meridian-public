@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Israel Targeted",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "hezbollah",
+      "israel",
+      "targeted",
+      "chief",
+      "strike",
+      "staff"
+    ]
+  },
+  {
     "label": "Least Dead",
     "count": 4,
     "sources": 4,
@@ -52,6 +65,19 @@
     ]
   },
   {
+    "label": "Sean Mcvay",
+    "count": 5,
+    "sources": 3,
+    "keywords": [
+      "rams",
+      "sean",
+      "mcvay",
+      "blame",
+      "seahawks",
+      "loss"
+    ]
+  },
+  {
     "label": "Kataib Hezbollah",
     "count": 5,
     "sources": 3,
@@ -75,32 +101,6 @@
       "conduct",
       "eve",
       "repair"
-    ]
-  },
-  {
-    "label": "Bangladesh Ousted",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "bangladesh",
-      "ousted",
-      "hasina",
-      "return",
-      "leader",
-      "home"
-    ]
-  },
-  {
-    "label": "Zaire Franklin",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "zaire",
-      "franklin",
-      "packers",
-      "bears",
-      "kyle",
-      "monangai"
     ]
   }
 ]
