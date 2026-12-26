@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Kataib Hezbollah",
+    "count": 5,
+    "sources": 3,
+    "keywords": [
+      "iraq",
+      "security",
+      "embassy",
+      "kataib",
+      "hezbollah",
+      "warns"
+    ]
+  },
+  {
     "label": "Astronauts Conduct",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "bears",
       "kyle",
       "monangai"
-    ]
-  },
-  {
-    "label": "Kataib Hezbollah",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "iraq",
-      "security",
-      "embassy",
-      "kataib",
-      "hezbollah",
-      "warns"
     ]
   }
 ]
