@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "King Charles",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "king",
+      "charles",
+      "christmas",
+      "calls",
+      "warns",
+      "message"
+    ]
+  },
+  {
     "label": "Russia Launches",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "message",
       "full",
       "2026"
-    ]
-  },
-  {
-    "label": "Christmas Charity",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "christmas",
-      "charity",
-      "event",
-      "nigeria",
-      "stampede",
-      "least"
     ]
   }
 ]
