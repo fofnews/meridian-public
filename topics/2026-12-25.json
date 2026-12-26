@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Russia Launches",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "russia",
+      "ukraine",
+      "ceasefire",
+      "christmas",
+      "launches",
+      "strikes"
+    ]
+  },
+  {
     "label": "King Charles",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "nigeria",
       "stampede",
       "least"
-    ]
-  },
-  {
-    "label": "Sudan Military",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "sudan",
-      "rsf",
-      "ethiopia",
-      "border",
-      "military",
-      "crossed"
     ]
   }
 ]
