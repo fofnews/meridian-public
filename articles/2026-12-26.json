@@ -830,5 +830,38 @@
     "categories": [],
     "collectRun": "2026-12-26T09:15:00.000Z",
     "collectedAt": "2026-12-26T09:15:01.922Z"
+  },
+  {
+    "title": "Chad says 56 soldiers killed in Boko Haram attack",
+    "description": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+    "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+    "pubDate": "Sat, 26 Dec 2026 09:08:28 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-26T09:30:00.000Z",
+    "collectedAt": "2026-12-26T09:30:01.667Z"
+  },
+  {
+    "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
+    "description": "Shawnelliott Caldwell, 5, was found dead in the water off Navy Pier Court hours after vanishing from his Staten Island home on Christmas Day, police said.",
+    "link": "https://www.foxnews.com/us/body-missing-5-year-old-boy-recovered-water-near-staten-island-home-police-say",
+    "pubDate": "Sat, 26 Dec 2026 04:09:54 -0500",
+    "source": "Fox News",
+    "categories": [
+      "f0bb3e65-d863-50cb-8790-9b3893edabb8",
+      "fnc",
+      "fox news",
+      "fox-news/us",
+      "fox-news/topic/missing-persons",
+      "fox-news/us/new-york-city",
+      "fox-news/us/us-regions/northeast/new-york",
+      "fox-news/health/healthy-living/childrens-health",
+      "fox-news/us",
+      "article"
+    ],
+    "collectRun": "2026-12-26T09:30:00.000Z",
+    "collectedAt": "2026-12-26T09:30:01.667Z"
   }
 ]
