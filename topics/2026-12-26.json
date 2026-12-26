@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Gaza Kill",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "israeli",
+      "gaza",
+      "least",
+      "people",
+      "news",
+      "kill"
+    ]
+  },
+  {
     "label": "Astronauts Conduct",
     "count": 4,
     "sources": 3,
@@ -36,6 +49,19 @@
       "conduct",
       "eve",
       "repair"
+    ]
+  },
+  {
+    "label": "Bangladesh Ousted",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "bangladesh",
+      "ousted",
+      "hasina",
+      "return",
+      "leader",
+      "home"
     ]
   },
   {
@@ -75,32 +101,6 @@
       "home",
       "fire",
       "brazil"
-    ]
-  },
-  {
-    "label": "Least Dead",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "crush",
-      "christmas",
-      "nigeria",
-      "least",
-      "dead",
-      "charity"
-    ]
-  },
-  {
-    "label": "Death Toll",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "congo",
-      "ebola",
-      "death",
-      "toll",
-      "surpasses",
-      "000"
     ]
   }
 ]
