@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Astronauts Conduct",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "astronauts",
+      "christmas",
+      "spacewalk",
+      "conduct",
+      "eve",
+      "repair"
+    ]
+  },
+  {
     "label": "Kataib Hezbollah",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "least",
       "people",
       "news"
-    ]
-  },
-  {
-    "label": "Sean Mcvay",
-    "count": 4,
-    "sources": 2,
-    "keywords": [
-      "rams",
-      "sean",
-      "mcvay",
-      "blame",
-      "seahawks",
-      "christmas"
     ]
   }
 ]
