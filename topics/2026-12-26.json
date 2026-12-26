@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Boko Haram",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "boko",
+      "haram",
+      "soldiers",
+      "attack",
+      "kills",
+      "chadian"
+    ]
+  },
+  {
     "label": "Retirement Home",
     "count": 3,
     "sources": 3,
@@ -23,19 +36,6 @@
       "home",
       "fire",
       "brazil"
-    ]
-  },
-  {
-    "label": "Boko Haram",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "boko",
-      "haram",
-      "soldiers",
-      "attack",
-      "kills",
-      "army"
     ]
   }
 ]
