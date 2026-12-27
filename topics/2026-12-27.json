@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Livvy Dunne",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "livvy",
+      "dunne",
+      "paul",
+      "skenes",
+      "engaged",
+      "years"
+    ]
+  },
+  {
     "label": "Doj Judge",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "commander",
       "launches",
       "wave"
-    ]
-  },
-  {
-    "label": "Cameroon Stadium",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "crush",
-      "cameroon",
-      "concert",
-      "killed",
-      "stadium",
-      "reuters"
     ]
   }
 ]
