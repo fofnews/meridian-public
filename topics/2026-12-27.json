@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Kirk Cousins",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "commanders",
+      "kirk",
+      "cousins",
+      "interception",
+      "vikings",
+      "keep"
+    ]
+  },
+  {
     "label": "Tops 000",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "lebanon",
       "kills",
       "warned"
-    ]
-  },
-  {
-    "label": "Bucky Irving",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "bucky",
-      "irving",
-      "buccaneers",
-      "latest",
-      "states",
-      "never"
     ]
   }
 ]
