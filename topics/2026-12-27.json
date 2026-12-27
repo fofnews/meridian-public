@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Trump Sign",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "bill",
+      "sign",
+      "export",
+      "allow",
+      "chip"
+    ]
+  },
+  {
     "label": "Presidential Election",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "interception",
       "vikings",
       "keep"
-    ]
-  },
-  {
-    "label": "Tops 000",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "congo",
-      "ebola",
-      "tops",
-      "000",
-      "confirmed",
-      "cases"
     ]
   }
 ]
