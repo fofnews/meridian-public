@@ -1,5 +1,18 @@
 [
   {
+    "label": "Hezbollah Chief",
+    "count": 8,
+    "sources": 7,
+    "keywords": [
+      "hezbollah",
+      "israel",
+      "strike",
+      "chief",
+      "targeted",
+      "staff"
+    ]
+  },
+  {
     "label": "Boko Haram",
     "count": 7,
     "sources": 7,
@@ -23,19 +36,6 @@
       "ceasefire",
       "kyiv",
       "ukraine"
-    ]
-  },
-  {
-    "label": "Hezbollah Chief",
-    "count": 7,
-    "sources": 6,
-    "keywords": [
-      "hezbollah",
-      "israel",
-      "chief",
-      "strike",
-      "targeted",
-      "staff"
     ]
   },
   {
