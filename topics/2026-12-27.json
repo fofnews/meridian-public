@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Doj Judge",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "doj",
+      "judge",
+      "trump",
+      "projects",
+      "accuses",
+      "shopping"
+    ]
+  },
+  {
     "label": "Hezbollah Commander",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "killed",
       "stadium",
       "reuters"
-    ]
-  },
-  {
-    "label": "Season Episode",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "season",
-      "episode",
-      "release",
-      "date",
-      "tonight",
-      "cbs"
     ]
   }
 ]
