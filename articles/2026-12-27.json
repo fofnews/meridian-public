@@ -1431,5 +1431,46 @@
     "categories": [],
     "collectRun": "2026-12-27T12:15:00.000Z",
     "collectedAt": "2026-12-27T12:15:02.525Z"
+  },
+  {
+    "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+    "description": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+    "link": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+    "pubDate": "Sun, 27 Dec 2026 12:13:07 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-27T12:30:00.000Z",
+    "collectedAt": "2026-12-27T12:30:03.563Z"
+  },
+  {
+    "title": "DOJ Wants Judge Trump Called ‘Crazed Lunatic’ Off DC Projects Case",
+    "description": "The Trump administration is trying to get a judge removed from a lawsuit related to the president’s construction projects.",
+    "link": "https://www.newsweek.com/doj-wants-judge-trump-called-crazed-lunatic-projects-case-12876650",
+    "pubDate": "Sun, 27 Dec 2026 07:24:38 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-27T12:30:00.000Z",
+    "collectedAt": "2026-12-27T12:30:03.563Z"
+  },
+  {
+    "title": "Blood test giant's data breach exposes 2.45 million patients",
+    "description": "Quest Diagnostics says a hacker accessed its Quanum system for nine days, exposing Social Security numbers and private lab results for 2.45 million people.",
+    "link": "https://www.foxnews.com/tech/blood-test-giant-data-breach-exposes-2-45-million-patients",
+    "pubDate": "Sun, 27 Dec 2026 07:19:25 -0500",
+    "source": "Fox News",
+    "categories": [
+      "e6b45758-b430-5e76-a5f6-a6ebf870a58f",
+      "fnc",
+      "fox news",
+      "fox-news/tech/topics/security",
+      "fox-news/tech/topics/privacy",
+      "fox-news/tech/topics/cybercrime",
+      "fox-news/tech",
+      "article"
+    ],
+    "collectRun": "2026-12-27T12:30:00.000Z",
+    "collectedAt": "2026-12-27T12:30:03.563Z"
   }
 ]
