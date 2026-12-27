@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Tops 000",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "congo",
+      "ebola",
+      "tops",
+      "000",
+      "confirmed",
+      "cases"
+    ]
+  },
+  {
     "label": "Doj Judge",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "latest",
       "states",
       "never"
-    ]
-  },
-  {
-    "label": "Hezbollah Commander",
-    "count": 4,
-    "sources": 2,
-    "keywords": [
-      "israel",
-      "lebanon",
-      "hezbollah",
-      "commander",
-      "launches",
-      "wave"
     ]
   }
 ]
