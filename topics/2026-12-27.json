@@ -1,5 +1,18 @@
 [
   {
+    "label": "Kill Ukraine",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "russian",
+      "kill",
+      "ukraine",
+      "drone",
+      "incursions",
+      "attacks"
+    ]
+  },
+  {
     "label": "Hezbollah Commander",
     "count": 3,
     "sources": 3,
@@ -10,19 +23,6 @@
       "lebanon",
       "kills",
       "warned"
-    ]
-  },
-  {
-    "label": "Kill Ukraine",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "russian",
-      "kill",
-      "ukraine",
-      "drone",
-      "incursions",
-      "attacks"
     ]
   },
   {
@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Cameroon Stadium",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "crush",
+      "cameroon",
+      "concert",
+      "killed",
+      "stadium",
+      "reuters"
+    ]
+  },
+  {
     "label": "Season Episode",
     "count": 3,
     "sources": 2,
@@ -62,6 +75,19 @@
       "date",
       "tonight",
       "cbs"
+    ]
+  },
+  {
+    "label": "Jets Patriots",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "jets",
+      "patriots",
+      "week",
+      "prediction",
+      "best",
+      "bets"
     ]
   },
   {
