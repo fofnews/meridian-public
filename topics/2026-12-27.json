@@ -1,6 +1,19 @@
 [
   {
     "label": "Hezbollah Commander",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "israel",
+      "hezbollah",
+      "commander",
+      "lebanon",
+      "kills",
+      "warned"
+    ]
+  },
+  {
+    "label": "Hezbollah Commander",
     "count": 4,
     "sources": 2,
     "keywords": [
