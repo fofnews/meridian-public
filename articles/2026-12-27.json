@@ -130,5 +130,59 @@
     "categories": [],
     "collectRun": "2026-12-27T05:00:00.000Z",
     "collectedAt": "2026-12-27T05:00:01.818Z"
+  },
+  {
+    "title": "Will Serbia’s New Government Take On Russia?",
+    "description": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+    "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+    "pubDate": "Sun, 27 Dec 2026 05:01:22 +0000",
+    "source": "NY Times",
+    "categories": [
+      "russian invasion of ukraine (2022)",
+      "european union",
+      "gru (russia)",
+      "putin, vladimir v",
+      "vucic, aleksandar",
+      "baric (serbia)",
+      "europe",
+      "serbia",
+      "russia"
+    ],
+    "collectRun": "2026-12-27T05:15:00.000Z",
+    "collectedAt": "2026-12-27T05:15:03.546Z"
+  },
+  {
+    "title": "England faces more water restrictions this summer unless heavy rain falls",
+    "description": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sun, 27 Dec 2026 05:08:33 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-27T05:15:00.000Z",
+    "collectedAt": "2026-12-27T05:15:03.546Z"
+  },
+  {
+    "title": "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive",
+    "description": "Kirk Cousins' late interception sealed the Minnesota Vikings' fate against the Washington Commanders, marking his eighth straight game with a pick.",
+    "link": "https://www.foxnews.com/outkick-sports/kirk-cousins-disastrous-fourth-quarter-interception-sinks-vikings-commanders-keep-playoff-hopes-alive",
+    "pubDate": "Sat, 26 Dec 2026 23:55:15 -0500",
+    "source": "Fox News",
+    "categories": [
+      "74eaf42a-250c-50de-a29e-66305a731cfc",
+      "fnc",
+      "fox news",
+      "fox-news/outkick/outkick-sports",
+      "fox-news/sports/nfl/minnesota-vikings",
+      "fox-news/sports/nfl/washington-commanders",
+      "fox-news/person/kirk-cousins",
+      "fox-news/person/jayden-daniels",
+      "fox-news/person/justin-jefferson",
+      "fox-news/sports/nfl",
+      "fox-news/outkick/betting",
+      "fox-news/outkick-sports",
+      "article"
+    ],
+    "collectRun": "2026-12-27T05:15:00.000Z",
+    "collectedAt": "2026-12-27T05:15:03.546Z"
   }
 ]
