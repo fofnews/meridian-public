@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Lawmakers Warn",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "lawmakers",
+      "warn",
+      "trump",
+      "against",
+      "cuba",
+      "strike"
+    ]
+  },
+  {
     "label": "Hezbollah Commander",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "prediction",
       "best",
       "bets"
-    ]
-  },
-  {
-    "label": "French Rapper",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "rapper",
-      "least",
-      "stampede",
-      "french",
-      "concert",
-      "kills"
     ]
   }
 ]
