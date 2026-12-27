@@ -1900,5 +1900,64 @@
     "categories": [],
     "collectRun": "2026-12-27T13:30:00.000Z",
     "collectedAt": "2026-12-27T13:30:04.794Z"
+  },
+  {
+    "title": "Spacewalkers make second attempt to disconnect jammed coolant line",
+    "description": "Spacewalkers are attempting an improvised \"plan B\" to restore lost cooling to critical space station systems.",
+    "link": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
+    "pubDate": "Sun, 27 Dec 2026 08:34:51 -0500",
+    "source": "CBS News",
+    "categories": [],
+    "collectRun": "2026-12-27T13:45:00.000Z",
+    "collectedAt": "2026-12-27T13:45:01.617Z"
+  },
+  {
+    "title": "How doctors’ AI note-takers can generate surprise bills for patients - The Washington Post",
+    "description": "How doctors’ AI note-takers can generate surprise bills for patients  The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYU5Pd01feWRFMWY2WmIzblBiemQ1RWFFaUlIUWVyU1lnZTZMcTdXbm1zQkcxek1RRUd6b25scmVwWWYxdzdWQ1RlNWZzalp6enRnWE12V2c0UG1VN0pqQnZiQVA4bDRiS0RnWGpLNGYwcDdIaTRTOHBRNV8wLWRVeWJUQ0NjTkJJazFlMDAzV0N2U05Uc20tQUJwM3VTSHUyNWxQdnJXaWQtZUdZSkUtRmlvQQ?oc=5",
+    "pubDate": "Sat, 26 Dec 2026 10:03:03 GMT",
+    "source": "Washington Post",
+    "categories": [],
+    "collectRun": "2026-12-27T13:45:00.000Z",
+    "collectedAt": "2026-12-27T13:45:01.617Z"
+  },
+  {
+    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sun, 27 Dec 2026 13:34:38 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-27T13:45:00.000Z",
+    "collectedAt": "2026-12-27T13:45:01.617Z"
+  },
+  {
+    "title": "Conservatives Divided Over Cuba After Steve Bannon Issues MAGA Warning",
+    "description": "Tensions between the U.S. and Cuba are rising, as questions grow over Washington's next steps.",
+    "link": "https://www.newsweek.com/cuba-conservatives-divided-steve-bannon-maga-warning-12876619",
+    "pubDate": "Sun, 27 Dec 2026 08:39:50 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-27T13:45:00.000Z",
+    "collectedAt": "2026-12-27T13:45:01.617Z"
+  },
+  {
+    "title": "Your iPhone just got smarter with 5 new Siri tricks",
+    "description": "Apple's iOS 27.3 lets Siri organize trip photos, move up to 1,000 emails at once and reschedule a meeting, but not every iPhone supports these AI tricks.",
+    "link": "https://www.foxnews.com/tech/iphone-smarter-5-new-siri-tricks",
+    "pubDate": "Sun, 27 Dec 2026 08:32:39 -0500",
+    "source": "Fox News",
+    "categories": [
+      "fa58f656-7c26-5f09-a3f3-59921c1e3e9f",
+      "fnc",
+      "fox news",
+      "fox-news/tech/technologies/iphone",
+      "fox-news/tech/technologies/smartphones",
+      "fox-news/tech/artificial-intelligence",
+      "fox-news/tech",
+      "article"
+    ],
+    "collectRun": "2026-12-27T13:45:00.000Z",
+    "collectedAt": "2026-12-27T13:45:01.617Z"
   }
 ]
