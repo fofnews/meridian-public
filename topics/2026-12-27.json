@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "French Rapper",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "rapper",
+      "least",
+      "stampede",
+      "french",
+      "concert",
+      "kills"
+    ]
+  },
+  {
     "label": "Livvy Dunne",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "projects",
       "accuses",
       "shopping"
-    ]
-  },
-  {
-    "label": "Hezbollah Commander",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "israel",
-      "hezbollah",
-      "commander",
-      "lebanon",
-      "kills",
-      "warned"
     ]
   }
 ]
