@@ -24,5 +24,31 @@
       "launches",
       "wave"
     ]
+  },
+  {
+    "label": "Season Episode",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "season",
+      "episode",
+      "release",
+      "date",
+      "tonight",
+      "cbs"
+    ]
+  },
+  {
+    "label": "French Rapper",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "rapper",
+      "least",
+      "stampede",
+      "french",
+      "concert",
+      "kills"
+    ]
   }
 ]
