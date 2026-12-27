@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Presidential Election",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "serbia",
+      "presidential",
+      "election",
+      "votes",
+      "wake",
+      "deadly"
+    ]
+  },
+  {
     "label": "Lawmakers Warn",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "000",
       "confirmed",
       "cases"
-    ]
-  },
-  {
-    "label": "Doj Judge",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "doj",
-      "judge",
-      "trump",
-      "projects",
-      "accuses",
-      "shopping"
     ]
   }
 ]
