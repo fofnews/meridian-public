@@ -4626,5 +4626,44 @@
     "categories": [],
     "collectRun": "2026-12-27T19:00:00.000Z",
     "collectedAt": "2026-12-27T19:00:01.978Z"
+  },
+  {
+    "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+    "description": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sun, 27 Dec 2026 19:04:16 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-27T19:15:00.000Z",
+    "collectedAt": "2026-12-27T19:15:03.844Z"
+  },
+  {
+    "title": "Trump Moves to Ban Money Transfers to Somalia Amid Welfare Fraud Probe",
+    "description": "The proposed ban could have significant consequences for Somali Americans who send money to relatives overseas.",
+    "link": "https://www.newsweek.com/trump-moves-to-ban-money-transfers-to-somalia-amid-welfare-fraud-probe-12877486",
+    "pubDate": "Sun, 27 Dec 2026 14:02:12 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-27T19:15:00.000Z",
+    "collectedAt": "2026-12-27T19:15:03.844Z"
+  },
+  {
+    "title": "‘Baywatch’ star Carmen Electra gives blunt warning to reboot cast about iconic red swimsuit",
+    "description": "Carmen Electra shares blunt advice for the \"Baywatch\" reboot cast on the iconic red swimsuit and recalls her intense 1997 rookie school lifeguard training.",
+    "link": "https://www.foxnews.com/entertainment/baywatch-star-carmen-electra-blunt-warning-reboot-cast-iconic-red-swimsuit",
+    "pubDate": "Sun, 27 Dec 2026 14:00:37 -0500",
+    "source": "Fox News",
+    "categories": [
+      "511a36b8-c4e7-5262-859f-3be861442847",
+      "fnc",
+      "fox news",
+      "fox-news/entertainment",
+      "fox-news/features/exclusive",
+      "fox-news/entertainment/tv",
+      "fox-news/entertainment",
+      "article"
+    ],
+    "collectRun": "2026-12-27T19:15:00.000Z",
+    "collectedAt": "2026-12-27T19:15:03.844Z"
   }
 ]
