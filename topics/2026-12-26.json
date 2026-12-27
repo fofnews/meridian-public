@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Three Children",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "florida",
+      "killed",
+      "stabbing",
+      "three",
+      "children",
+      "four"
+    ]
+  },
+  {
     "label": "Kataib Hezbollah",
     "count": 6,
     "sources": 3,
@@ -88,19 +101,6 @@
       "blame",
       "seahawks",
       "loss"
-    ]
-  },
-  {
-    "label": "Astronauts Conduct",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "astronauts",
-      "christmas",
-      "spacewalk",
-      "conduct",
-      "eve",
-      "repair"
     ]
   }
 ]
