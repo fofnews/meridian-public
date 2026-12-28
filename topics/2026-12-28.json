@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Part China",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "taiwan",
+      "part",
+      "china",
+      "calls",
+      "island"
+    ]
+  },
+  {
     "label": "Cuba Drone",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "action",
       "trump",
       "cubans"
-    ]
-  },
-  {
-    "label": "Part China",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "trump",
-      "taiwan",
-      "part",
-      "china",
-      "calls",
-      "rejects"
     ]
   }
 ]
