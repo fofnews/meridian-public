@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Trump Announces",
+    "count": 8,
+    "sources": 5,
+    "keywords": [
+      "cuba",
+      "trump",
+      "military",
+      "strike",
+      "announces",
+      "reuters"
+    ]
+  },
+  {
     "label": "Alleged Illegal",
     "count": 6,
     "sources": 5,
@@ -26,16 +39,16 @@
     ]
   },
   {
-    "label": "Cuba Trump",
-    "count": 7,
+    "label": "Part China",
+    "count": 4,
     "sources": 4,
     "keywords": [
-      "cuba",
       "trump",
-      "military",
-      "strike",
-      "reuters",
-      "announces"
+      "taiwan",
+      "part",
+      "china",
+      "calls",
+      "rejects"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "radomir",
       "saicic",
       "presidential"
-    ]
-  },
-  {
-    "label": "Sheikh Hasina",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "sheikh",
-      "hasina",
-      "bangladesh",
-      "former",
-      "prime",
-      "minister"
     ]
   }
 ]
