@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Miami Little",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "miami",
+      "havana",
+      "celebrate",
+      "cubans",
+      "strikes",
+      "cuban"
+    ]
+  },
+  {
     "label": "Military Strikes",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "tensions",
       "military",
       "struck"
-    ]
-  },
-  {
-    "label": "Student Movement",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "serbia",
-      "student",
-      "movement",
-      "radomir",
-      "saicic",
-      "presidential"
     ]
   }
 ]
