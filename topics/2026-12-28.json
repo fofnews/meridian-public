@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Trump Cuba",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "cuba",
+      "way",
+      "free",
+      "strike",
+      "direct"
+    ]
+  },
+  {
     "label": "Part China",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "cubans",
       "strikes",
       "cuban"
-    ]
-  },
-  {
-    "label": "Military Strikes",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "strikes",
-      "havana",
-      "cuba",
-      "trump",
-      "military",
-      "bay"
     ]
   }
 ]
