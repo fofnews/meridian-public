@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Israel Eisenkot",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "israel",
+      "eisenkot",
+      "protests",
+      "firm",
+      "hand",
+      "violent"
+    ]
+  },
+  {
     "label": "Lawmakers Warn",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "warn",
       "trump",
       "strike"
-    ]
-  },
-  {
-    "label": "French Rapper",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "rapper",
-      "least",
-      "stampede",
-      "french",
-      "concert",
-      "kills"
     ]
   }
 ]
