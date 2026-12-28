@@ -1,15 +1,15 @@
 [
   {
     "label": "Against Cuba",
-    "count": 6,
-    "sources": 5,
+    "count": 7,
+    "sources": 6,
     "keywords": [
       "cuba",
       "trump",
       "against",
       "military",
-      "launches",
-      "strike"
+      "strike",
+      "launches"
     ]
   },
   {
@@ -23,6 +23,19 @@
       "chips",
       "charges",
       "case"
+    ]
+  },
+  {
+    "label": "Cuba Trump",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "cuba",
+      "trump",
+      "military",
+      "announces",
+      "strike",
+      "hit"
     ]
   }
 ]
