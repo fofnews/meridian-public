@@ -39,6 +39,32 @@
     ]
   },
   {
+    "label": "Cuba Drone",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "cuba",
+      "trump",
+      "military",
+      "strikes",
+      "drone",
+      "program"
+    ]
+  },
+  {
+    "label": "Military Strikes",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "strikes",
+      "havana",
+      "cuba",
+      "trump",
+      "military",
+      "bay"
+    ]
+  },
+  {
     "label": "Cuba News",
     "count": 4,
     "sources": 3,
@@ -75,32 +101,6 @@
       "china",
       "calls",
       "rejects"
-    ]
-  },
-  {
-    "label": "Sikh Temple",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "sikh",
-      "temple",
-      "injured",
-      "shooting",
-      "california",
-      "people"
-    ]
-  },
-  {
-    "label": "Trump Cuba",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "cuba",
-      "strikes",
-      "weapons",
-      "destroyed",
-      "military"
     ]
   }
 ]
