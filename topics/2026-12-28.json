@@ -76,5 +76,31 @@
       "destroyed",
       "military"
     ]
+  },
+  {
+    "label": "Cuba Know",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "cuba",
+      "know",
+      "tensions",
+      "news",
+      "struck",
+      "far"
+    ]
+  },
+  {
+    "label": "Miami Little",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "miami",
+      "havana",
+      "celebrate",
+      "strikes",
+      "cuban",
+      "little"
+    ]
   }
 ]
