@@ -14,8 +14,8 @@
   },
   {
     "label": "Singapore Charges",
-    "count": 9,
-    "sources": 7,
+    "count": 10,
+    "sources": 8,
     "keywords": [
       "megaspeed",
       "nvidia",
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Strikes Cuba",
-    "count": 7,
-    "sources": 4,
+    "label": "Celebrate Miami",
+    "count": 5,
+    "sources": 5,
     "keywords": [
-      "strikes",
-      "cuba",
       "miami",
-      "action",
-      "trump",
-      "cubans"
+      "celebrate",
+      "havana",
+      "strikes",
+      "cuban",
+      "cuba"
     ]
   }
 ]
