@@ -426,5 +426,25 @@
     "categories": [],
     "collectRun": "2026-12-28T06:00:00.000Z",
     "collectedAt": "2026-12-28T06:00:01.776Z"
+  },
+  {
+    "title": "Woman killed, 3 teens shot after argument on Baltimore basketball court",
+    "description": "A 41-year-old woman was killed and three teens, ages 14, 15 and 18, were shot after an argument on a Baltimore basketball court, police said.",
+    "link": "https://www.foxnews.com/us/woman-killed-3-teens-shot-after-argument-baltimore-basketball-court",
+    "pubDate": "Mon, 28 Dec 2026 00:57:53 -0500",
+    "source": "Fox News",
+    "categories": [
+      "1b505e33-bcb7-598f-a607-8a3885d505f9",
+      "fnc",
+      "fox news",
+      "fox-news/crime",
+      "fox-news/topic/baltimore-crime-and-corruption",
+      "fox-news/us",
+      "fox-news/us/us-regions/northeast/maryland",
+      "fox-news/us",
+      "article"
+    ],
+    "collectRun": "2026-12-28T06:15:00.000Z",
+    "collectedAt": "2026-12-28T06:15:01.949Z"
   }
 ]
