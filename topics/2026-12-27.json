@@ -54,6 +54,19 @@
   {
     "label": "Lawmakers Warn",
     "count": 4,
+    "sources": 4,
+    "keywords": [
+      "lawmakers",
+      "trump",
+      "cuba",
+      "warn",
+      "against",
+      "military"
+    ]
+  },
+  {
+    "label": "Lawmakers Warn",
+    "count": 4,
     "sources": 3,
     "keywords": [
       "against",
@@ -88,19 +101,6 @@
       "skenes",
       "engaged",
       "years"
-    ]
-  },
-  {
-    "label": "Kirk Cousins",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "commanders",
-      "kirk",
-      "cousins",
-      "interception",
-      "vikings",
-      "keep"
     ]
   }
 ]
