@@ -1,5 +1,18 @@
 [
   {
+    "label": "Against Cuba",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "cuba",
+      "trump",
+      "against",
+      "military",
+      "launches",
+      "strike"
+    ]
+  },
+  {
     "label": "Nvidia Chips",
     "count": 4,
     "sources": 4,
@@ -10,19 +23,6 @@
       "chips",
       "charges",
       "case"
-    ]
-  },
-  {
-    "label": "Against Cuba",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "cuba",
-      "against",
-      "military",
-      "launches",
-      "announces"
     ]
   }
 ]
