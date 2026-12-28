@@ -27,15 +27,15 @@
   },
   {
     "label": "Cuba Trump",
-    "count": 5,
+    "count": 6,
     "sources": 4,
     "keywords": [
       "cuba",
       "trump",
       "military",
+      "strike",
       "reuters",
-      "announces",
-      "strike"
+      "announces"
     ]
   },
   {
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Sikh Temple",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "sikh",
+      "temple",
+      "injured",
+      "shooting",
+      "california",
+      "people"
+    ]
+  },
+  {
     "label": "Trump Cuba",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "news",
       "struck",
       "far"
-    ]
-  },
-  {
-    "label": "Miami Little",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "miami",
-      "havana",
-      "celebrate",
-      "strikes",
-      "cuban",
-      "little"
     ]
   }
 ]
