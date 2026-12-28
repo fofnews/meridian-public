@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Student Movement",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "serbia",
+      "student",
+      "movement",
+      "radomir",
+      "saicic",
+      "presidential"
+    ]
+  },
+  {
     "label": "Sheikh Hasina",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "former",
       "prime",
       "minister"
-    ]
-  },
-  {
-    "label": "Part China",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "taiwan",
-      "part",
-      "china",
-      "calls",
-      "rejects"
     ]
   }
 ]
