@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Strikes Cuba",
+    "count": 6,
+    "sources": 4,
+    "keywords": [
+      "strikes",
+      "cuba",
+      "miami",
+      "action",
+      "trump",
+      "cubans"
+    ]
+  },
+  {
     "label": "Part China",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "china",
       "calls",
       "rejects"
-    ]
-  },
-  {
-    "label": "Miami Little",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "miami",
-      "havana",
-      "celebrate",
-      "cubans",
-      "strikes",
-      "cuban"
     ]
   }
 ]
