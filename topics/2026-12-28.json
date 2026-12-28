@@ -1,15 +1,28 @@
 [
   {
-    "label": "Singapore Charges",
-    "count": 3,
-    "sources": 3,
+    "label": "Nvidia Chips",
+    "count": 4,
+    "sources": 4,
     "keywords": [
       "megaspeed",
       "nvidia",
       "singapore",
+      "chips",
       "charges",
-      "alleged",
-      "illegal"
+      "case"
+    ]
+  },
+  {
+    "label": "Against Cuba",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "cuba",
+      "against",
+      "military",
+      "launches",
+      "announces"
     ]
   }
 ]
