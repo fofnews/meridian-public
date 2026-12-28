@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Cuba Trump",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "cuba",
+      "trump",
+      "military",
+      "reuters",
+      "announces",
+      "strike"
+    ]
+  },
+  {
     "label": "Nvidia Chips",
     "count": 4,
     "sources": 4,
@@ -23,19 +36,6 @@
       "chips",
       "charges",
       "case"
-    ]
-  },
-  {
-    "label": "Cuba Trump",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "cuba",
-      "trump",
-      "military",
-      "announces",
-      "strike",
-      "hit"
     ]
   },
   {
