@@ -1,5 +1,18 @@
 [
   {
+    "label": "Become Law",
+    "count": 8,
+    "sources": 7,
+    "keywords": [
+      "trump",
+      "bill",
+      "export",
+      "sign",
+      "become",
+      "law"
+    ]
+  },
+  {
     "label": "Money Transfers",
     "count": 7,
     "sources": 7,
@@ -10,19 +23,6 @@
       "money",
       "transfers",
       "seeks"
-    ]
-  },
-  {
-    "label": "Export Control",
-    "count": 7,
-    "sources": 6,
-    "keywords": [
-      "trump",
-      "bill",
-      "export",
-      "sign",
-      "control",
-      "become"
     ]
   },
   {
@@ -40,15 +40,28 @@
   },
   {
     "label": "Presidential Election",
-    "count": 5,
+    "count": 6,
     "sources": 5,
     "keywords": [
       "serbia",
       "presidential",
       "election",
       "saicic",
-      "votes",
-      "wake"
+      "win",
+      "votes"
+    ]
+  },
+  {
+    "label": "Sign Chip",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "bill",
+      "sign",
+      "chip",
+      "export",
+      "weather"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "french",
       "concert",
       "kills"
-    ]
-  },
-  {
-    "label": "Livvy Dunne",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "livvy",
-      "dunne",
-      "paul",
-      "skenes",
-      "engaged",
-      "years"
     ]
   }
 ]
