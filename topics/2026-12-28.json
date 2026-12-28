@@ -1,14 +1,14 @@
 [
   {
     "label": "Against Cuba",
-    "count": 7,
-    "sources": 6,
+    "count": 9,
+    "sources": 8,
     "keywords": [
-      "cuba",
       "trump",
+      "cuba",
       "against",
-      "military",
       "strike",
+      "military",
       "launches"
     ]
   },
@@ -36,6 +36,19 @@
       "announces",
       "strike",
       "hit"
+    ]
+  },
+  {
+    "label": "Sheikh Hasina",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "sheikh",
+      "hasina",
+      "bangladesh",
+      "former",
+      "prime",
+      "minister"
     ]
   }
 ]
