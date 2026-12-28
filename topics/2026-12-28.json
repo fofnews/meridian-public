@@ -27,7 +27,7 @@
   },
   {
     "label": "Cuba Trump",
-    "count": 6,
+    "count": 7,
     "sources": 4,
     "keywords": [
       "cuba",
@@ -36,6 +36,19 @@
       "strike",
       "reuters",
       "announces"
+    ]
+  },
+  {
+    "label": "Cuba News",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "cuba",
+      "know",
+      "news",
+      "tensions",
+      "military",
+      "struck"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "weapons",
       "destroyed",
       "military"
-    ]
-  },
-  {
-    "label": "Cuba Know",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "cuba",
-      "know",
-      "tensions",
-      "news",
-      "struck",
-      "far"
     ]
   }
 ]
