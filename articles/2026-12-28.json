@@ -635,5 +635,93 @@
     "categories": [],
     "collectRun": "2026-12-28T07:15:00.000Z",
     "collectedAt": "2026-12-28T07:15:01.869Z"
+  },
+  {
+    "title": "U.S. launches strikes against Cuba, Trump announces",
+    "description": "The strikes were launched following weeks of anticipated action from the Trump administration.",
+    "link": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+    "pubDate": "Mon, 28 Dec 2026 02:26:13 -0500",
+    "source": "CBS News",
+    "categories": [],
+    "collectRun": "2026-12-28T07:30:00.000Z",
+    "collectedAt": "2026-12-28T07:30:01.353Z"
+  },
+  {
+    "title": "Israeli air strike interrupts live report in eastern Lebanon",
+    "description": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+    "pubDate": "Mon, 28 Dec 2026 07:12:14 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "show types"
+    ],
+    "collectRun": "2026-12-28T07:30:00.000Z",
+    "collectedAt": "2026-12-28T07:30:01.353Z"
+  },
+  {
+    "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+    "description": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+    "pubDate": "Mon, 28 Dec 2026 07:11:29 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-28T07:30:00.000Z",
+    "collectedAt": "2026-12-28T07:30:01.353Z"
+  },
+  {
+    "title": "Glimmer of hope for Manchester United amid fan protests",
+    "description": "Protest groups have called for Manchester United fans worldwide to boycott sponsors of the English Premier League club.",
+    "link": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
+    "pubDate": "Mon, 28 Dec 2026 07:10:07 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "sport"
+    ],
+    "collectRun": "2026-12-28T07:30:00.000Z",
+    "collectedAt": "2026-12-28T07:30:01.353Z"
+  },
+  {
+    "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters",
+    "description": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips  Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+    "pubDate": "Mon, 28 Dec 2026 06:17:10 GMT",
+    "source": "Reuters",
+    "categories": [],
+    "collectRun": "2026-12-28T07:30:00.000Z",
+    "collectedAt": "2026-12-28T07:30:01.353Z"
+  },
+  {
+    "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
+    "description": "President Donald Trump ordered a U.S. military operation against Cuba as opposition figures described a population desperate for change amid blackouts.",
+    "link": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime",
+    "pubDate": "Mon, 28 Dec 2026 02:17:38 -0500",
+    "source": "Fox News",
+    "categories": [
+      "61862a13-24c6-591b-8574-9758c9050f3b",
+      "fnc",
+      "fox news",
+      "fox-news/world/world-regions/cuba",
+      "fox-news/person/donald-trump",
+      "fox-news/person/marco-rubio",
+      "fox-news/politics/executive/national-security",
+      "fox-news/politics/foreign-policy",
+      "fox-news/politics/finance/sanctions",
+      "fox-news/world",
+      "article"
+    ],
+    "collectRun": "2026-12-28T07:30:00.000Z",
+    "collectedAt": "2026-12-28T07:30:01.353Z"
+  },
+  {
+    "title": "Trump announces military strike against Cuba",
+    "description": "The US has launched a military attack on Cuba after members of the Trump administration warned that the regime's days were numbered.",
+    "link": "https://nypost.com/2026/12/28/world-news/us-forces-launch-military-strike-against-cuba/",
+    "pubDate": "Mon, 28 Dec 2026 02:28:36 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-28T07:30:00.000Z",
+    "collectedAt": "2026-12-28T07:30:01.353Z"
   }
 ]
