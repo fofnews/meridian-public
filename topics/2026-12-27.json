@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Sikh Temple",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "shooting",
+      "california",
+      "sikh",
+      "temple",
+      "hospitalized",
+      "arrested"
+    ]
+  },
+  {
     "label": "Sign Chip",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "firm",
       "hand",
       "violent"
-    ]
-  },
-  {
-    "label": "Sikh Temple",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "shooting",
-      "california",
-      "sikh",
-      "temple",
-      "arrested",
-      "hospitalized"
     ]
   }
 ]
