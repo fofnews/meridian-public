@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Cuba Drone",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "cuba",
+      "trump",
+      "drone",
+      "program",
+      "military",
+      "strikes"
+    ]
+  },
+  {
     "label": "Part China",
     "count": 4,
     "sources": 4,
@@ -49,19 +62,6 @@
       "china",
       "calls",
       "rejects"
-    ]
-  },
-  {
-    "label": "Cuba Drone",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "cuba",
-      "trump",
-      "military",
-      "strikes",
-      "drone",
-      "program"
     ]
   },
   {
