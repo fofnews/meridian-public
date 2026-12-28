@@ -63,5 +63,18 @@
       "calls",
       "rejects"
     ]
+  },
+  {
+    "label": "Trump Cuba",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "cuba",
+      "strikes",
+      "weapons",
+      "destroyed",
+      "military"
+    ]
   }
 ]
