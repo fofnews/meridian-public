@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Lawmakers Warn",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "cuba",
+      "lawmakers",
+      "trump",
+      "warn",
+      "against",
+      "military"
+    ]
+  },
+  {
     "label": "Sign Chip",
     "count": 4,
     "sources": 4,
@@ -62,19 +75,6 @@
       "chip",
       "export",
       "weather"
-    ]
-  },
-  {
-    "label": "Lawmakers Warn",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "lawmakers",
-      "trump",
-      "cuba",
-      "warn",
-      "against",
-      "military"
     ]
   },
   {
