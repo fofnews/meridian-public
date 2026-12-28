@@ -723,5 +723,47 @@
     "categories": [],
     "collectRun": "2026-12-28T07:30:00.000Z",
     "collectedAt": "2026-12-28T07:30:01.353Z"
+  },
+  {
+    "title": "US launched 'precision strike against Cuba,' Trump says",
+    "description": "President Donald Trump said in a post to social media on Monday morning that the U.S. had launched \"a precision strike against Cuba.\"",
+    "link": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+    "pubDate": "Mon, 28 Dec 2026 02:39:34 -0500",
+    "source": "ABC News",
+    "categories": [
+      "international"
+    ],
+    "collectRun": "2026-12-28T07:45:00.000Z",
+    "collectedAt": "2026-12-28T07:45:01.274Z"
+  },
+  {
+    "title": "U.S. launches military strike on Cuba",
+    "description": "The United States has conducted a military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
+    "link": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+    "pubDate": "Mon, 28 Dec 2026 07:24:25 GMT",
+    "source": "NBC News",
+    "categories": [],
+    "collectRun": "2026-12-28T07:45:00.000Z",
+    "collectedAt": "2026-12-28T07:45:01.274Z"
+  },
+  {
+    "title": "US hit military targets in Cuba, says Trump - Reuters",
+    "description": "US hit military targets in Cuba, says Trump  Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+    "pubDate": "Mon, 28 Dec 2026 07:32:00 GMT",
+    "source": "Reuters",
+    "categories": [],
+    "collectRun": "2026-12-28T07:45:00.000Z",
+    "collectedAt": "2026-12-28T07:45:01.274Z"
+  },
+  {
+    "title": "Trump Announces US Strike On Cuba",
+    "description": "Trump said the U.S. carried out precision strikes against Cuba in the Port of Havana.",
+    "link": "https://www.newsweek.com/trump-announces-us-strike-on-cuba-12879084",
+    "pubDate": "Mon, 28 Dec 2026 02:27:59 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2026-12-28T07:45:00.000Z",
+    "collectedAt": "2026-12-28T07:45:01.274Z"
   }
 ]
