@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Sikh Temple",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "sikh",
+      "temple",
+      "shooting",
+      "california",
+      "injured",
+      "leaves"
+    ]
+  },
+  {
     "label": "Cuba Drone",
     "count": 5,
     "sources": 5,
@@ -49,19 +62,6 @@
       "program",
       "military",
       "strikes"
-    ]
-  },
-  {
-    "label": "Sikh Temple",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "sikh",
-      "temple",
-      "shooting",
-      "california",
-      "injured",
-      "leaves"
     ]
   },
   {
