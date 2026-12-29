@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "East Coast",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "east",
+      "coast",
+      "rain",
+      "snow",
+      "several",
+      "dead"
+    ]
+  },
+  {
     "label": "Fidel Castro",
     "count": 4,
     "sources": 4,
@@ -52,29 +65,16 @@
     ]
   },
   {
-    "label": "Strikes Cuba",
-    "count": 4,
+    "label": "Protests Erupt",
+    "count": 5,
     "sources": 3,
     "keywords": [
-      "strikes",
       "cuba",
-      "next",
+      "strikes",
       "protests",
       "erupt",
+      "next",
       "reuters"
-    ]
-  },
-  {
-    "label": "East Coast",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "east",
-      "coast",
-      "rain",
-      "snow",
-      "several",
-      "dead"
     ]
   },
   {
