@@ -1,13 +1,13 @@
 [
   {
     "label": "Pope Leo",
-    "count": 7,
+    "count": 8,
     "sources": 6,
     "keywords": [
       "chow",
       "pope",
-      "puppy",
       "welcomes",
+      "puppy",
       "leo",
       "max"
     ]
@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Shot Oregon",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "woman",
+      "oregon",
+      "police",
+      "shot",
+      "officer",
+      "unarmed"
+    ]
+  },
+  {
     "label": "Security Council",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "erupt",
       "next",
       "reuters"
-    ]
-  },
-  {
-    "label": "Cuba Strikes",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "strikes",
-      "americans",
-      "cuba",
-      "trump",
-      "cuban",
-      "hit"
     ]
   }
 ]
