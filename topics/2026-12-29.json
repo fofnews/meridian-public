@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Cuba Strikes",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "strikes",
+      "cuba",
+      "americans",
+      "trump",
+      "cuban",
+      "hands"
+    ]
+  },
+  {
     "label": "Testify Congress",
     "count": 5,
     "sources": 4,
@@ -88,19 +101,6 @@
       "shot",
       "officer",
       "unarmed"
-    ]
-  },
-  {
-    "label": "Security Council",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "cuba",
-      "trump",
-      "security",
-      "council",
-      "emergency",
-      "meeting"
     ]
   }
 ]
