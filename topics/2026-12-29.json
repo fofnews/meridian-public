@@ -1,5 +1,18 @@
 [
   {
+    "label": "Fidel Castro",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "cuba",
+      "strikes",
+      "fidel",
+      "castro",
+      "daughter",
+      "mixed"
+    ]
+  },
+  {
     "label": "Russian Missile",
     "count": 4,
     "sources": 4,
@@ -36,19 +49,6 @@
       "snow",
       "several",
       "dead"
-    ]
-  },
-  {
-    "label": "Strikes Cuba",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "strikes",
-      "cuba",
-      "mixed",
-      "fidel",
-      "castro",
-      "daughter"
     ]
   },
   {
