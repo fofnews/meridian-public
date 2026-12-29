@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Security Council",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "cuba",
+      "security",
+      "council",
+      "emergency",
+      "meeting",
+      "trump"
+    ]
+  },
+  {
     "label": "Cuba Strikes",
     "count": 5,
     "sources": 4,
@@ -88,19 +101,6 @@
       "castro",
       "daughter",
       "mixed"
-    ]
-  },
-  {
-    "label": "War Powers",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "democrats",
-      "trump",
-      "cuba",
-      "push",
-      "war",
-      "powers"
     ]
   }
 ]
