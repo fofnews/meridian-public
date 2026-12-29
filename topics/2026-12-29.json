@@ -1,8 +1,8 @@
 [
   {
     "label": "Pope Leo",
-    "count": 5,
-    "sources": 4,
+    "count": 6,
+    "sources": 5,
     "keywords": [
       "chow",
       "pope",
@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Cuba Strikes",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "strikes",
+      "americans",
+      "cuba",
+      "trump",
+      "cuban",
+      "hit"
+    ]
+  },
+  {
     "label": "Trump Cuba",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "strikes",
       "push",
       "war"
-    ]
-  },
-  {
-    "label": "Attack Cuba",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "cuba",
-      "year",
-      "china",
-      "attack",
-      "hails",
-      "historic"
     ]
   }
 ]
