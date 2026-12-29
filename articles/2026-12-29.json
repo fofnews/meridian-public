@@ -968,5 +968,35 @@
     "categories": [],
     "collectRun": "2026-12-29T09:30:00.000Z",
     "collectedAt": "2026-12-29T09:30:01.937Z"
+  },
+  {
+    "title": "Best Buy has hundreds of post-holiday deals, with up to 53% off TVs, Macbooks and more",
+    "description": "Best Buy’s Year-End Sale runs Dec. 25 to 31 with deals on LG OLED TVs, MacBook Air, Sony headphones and Dyson vacuums. Shop our favorite picks.",
+    "link": "https://www.nbcnews.com/select/shopping/best-buy-year-end-2026-rcna616803",
+    "pubDate": "Mon, 28 Dec 2026 19:31:36 GMT",
+    "source": "NBC News",
+    "categories": [],
+    "collectRun": "2026-12-29T09:45:00.000Z",
+    "collectedAt": "2026-12-29T09:45:01.188Z"
+  },
+  {
+    "title": "Inside the $200 million Texas facility helping NASA prepare to build a home on the moon",
+    "description": "Texas A&M opens a $200M Houston space lab with indoor moon and Mars simulators to test rovers, suits and landers as NASA prepares for Artemis IV and a permanent lunar base.",
+    "link": "https://www.foxnews.com/science/inside-200-million-texas-facility-helping-nasa-prepare-build-home-moon",
+    "pubDate": "Tue, 29 Dec 2026 04:23:58 -0500",
+    "source": "Fox News",
+    "categories": [
+      "c92d3c1a-de2b-5623-a52d-b3079c6c8775",
+      "fnc",
+      "fox news",
+      "fox-news/sports/ncaa/texas-am-aggies",
+      "fox-news/science/air-and-space/nasa",
+      "fox-news/science/air-and-space",
+      "fox-news/topic/fox-news-multimedia-reporters",
+      "fox-news/science",
+      "article"
+    ],
+    "collectRun": "2026-12-29T09:45:00.000Z",
+    "collectedAt": "2026-12-29T09:45:01.188Z"
   }
 ]
