@@ -852,5 +852,47 @@
     "categories": [],
     "collectRun": "2026-12-29T09:00:00.000Z",
     "collectedAt": "2026-12-29T09:00:01.804Z"
+  },
+  {
+    "title": "Satellite imagery reveals damage from US airstrikes on Cuban military targets in Havana",
+    "description": "Newly released satellite images reveal the damage after U.S. F-35 jets dropped 32 precision-guided bombs on Cuban military targets in the Port of Havana.",
+    "link": "https://www.foxnews.com/us/satellite-imagery-reveals-damage-us-airstrikes-cuban-military-targets-havana",
+    "pubDate": "Tue, 29 Dec 2026 04:03:17 -0500",
+    "source": "Fox News",
+    "categories": [
+      "9b1055f8-1c3b-562f-9de3-baf07e15d9c9",
+      "fnc",
+      "fox news",
+      "fox-news/us/military",
+      "fox-news/world/world-regions/cuba",
+      "fox-news/us/terror/bombings",
+      "fox-news/tech/technologies/drones",
+      "fox-news/us",
+      "fox-news/us",
+      "article"
+    ],
+    "collectRun": "2026-12-29T09:15:00.000Z",
+    "collectedAt": "2026-12-29T09:15:01.707Z"
+  },
+  {
+    "title": "Thousands of communist exiles chant ‘we want to be free from communists,' slander DSA Democrats",
+    "description": "Thousands of Cuban Americans in Miami's Little Havana chanted for freedom from communism as U.S. strikes hit the regime's drones and missiles.",
+    "link": "https://www.foxnews.com/politics/watch-thousands-communist-exiles-chant-we-want-be-free-communists-slander-dsa-democrats",
+    "pubDate": "Tue, 29 Dec 2026 04:02:47 -0500",
+    "source": "Fox News",
+    "categories": [
+      "0153772b-f634-5c64-839a-8da0ce5d45a0",
+      "fnc",
+      "fox news",
+      "fox-news/politics",
+      "fox-news/world/world-regions/cuba",
+      "fox-news/us/miami",
+      "fox-news/politics/foreign-policy",
+      "fox-news/politics/executive/national-security",
+      "fox-news/politics",
+      "article"
+    ],
+    "collectRun": "2026-12-29T09:15:00.000Z",
+    "collectedAt": "2026-12-29T09:15:01.707Z"
   }
 ]
