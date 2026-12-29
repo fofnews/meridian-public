@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Testify Congress",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "testify",
+      "congress",
+      "february",
+      "companies",
+      "ceos",
+      "major"
+    ]
+  },
+  {
     "label": "East Coast",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "council",
       "emergency",
       "meeting"
-    ]
-  },
-  {
-    "label": "Declares State",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "state",
-      "wyoming",
-      "emergency",
-      "declares",
-      "cyberattacks",
-      "becomes"
     ]
   }
 ]
