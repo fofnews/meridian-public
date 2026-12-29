@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Miami Little",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "miami",
+      "havana",
+      "celebrate",
+      "strikes",
+      "cuban",
+      "cuba"
+    ]
+  },
+  {
     "label": "Part China",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "program",
       "military",
       "strikes"
-    ]
-  },
-  {
-    "label": "Celebrate Miami",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "miami",
-      "celebrate",
-      "havana",
-      "strikes",
-      "cuban",
-      "cuba"
     ]
   }
 ]
