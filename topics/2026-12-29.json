@@ -11,5 +11,18 @@
       "erupt",
       "reuters"
     ]
+  },
+  {
+    "label": "East Coast",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "east",
+      "coast",
+      "rain",
+      "snow",
+      "several",
+      "dead"
+    ]
   }
 ]
