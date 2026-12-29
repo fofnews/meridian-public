@@ -24,5 +24,31 @@
       "several",
       "dead"
     ]
+  },
+  {
+    "label": "Trump Cuba",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "democrats",
+      "trump",
+      "cuba",
+      "strikes",
+      "push",
+      "war"
+    ]
+  },
+  {
+    "label": "Cuba Strikes",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "trump",
+      "cuba",
+      "strikes",
+      "step",
+      "toward",
+      "regime"
+    ]
   }
 ]
