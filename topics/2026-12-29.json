@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "War Powers",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "democrats",
+      "trump",
+      "cuba",
+      "push",
+      "war",
+      "powers"
+    ]
+  },
+  {
     "label": "Russian Missile",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "trump",
       "cuban",
       "hit"
-    ]
-  },
-  {
-    "label": "Cuba Strikes",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "cuba",
-      "trump",
-      "strikes",
-      "regime",
-      "change",
-      "step"
     ]
   }
 ]
