@@ -78,16 +78,29 @@
     ]
   },
   {
-    "label": "Cuba Strikes",
+    "label": "Trump Cuba",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "trump",
+      "cuba",
+      "attack",
+      "security",
+      "council",
+      "emergency"
+    ]
+  },
+  {
+    "label": "Trump Cuban",
     "count": 3,
     "sources": 2,
     "keywords": [
       "trump",
-      "cuba",
+      "cuban",
       "strikes",
-      "step",
-      "toward",
-      "regime"
+      "americans",
+      "cuba",
+      "hit"
     ]
   }
 ]
