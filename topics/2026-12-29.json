@@ -1,5 +1,18 @@
 [
   {
+    "label": "Pope Leo",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "chow",
+      "pope",
+      "puppy",
+      "welcomes",
+      "leo",
+      "max"
+    ]
+  },
+  {
     "label": "Fidel Castro",
     "count": 4,
     "sources": 4,
@@ -23,6 +36,19 @@
       "finland",
       "crossed",
       "incursion"
+    ]
+  },
+  {
+    "label": "Security Council",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "cuba",
+      "trump",
+      "security",
+      "council",
+      "emergency",
+      "meeting"
     ]
   },
   {
@@ -75,32 +101,6 @@
       "attack",
       "hails",
       "historic"
-    ]
-  },
-  {
-    "label": "Trump Cuba",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "cuba",
-      "attack",
-      "security",
-      "council",
-      "emergency"
-    ]
-  },
-  {
-    "label": "Trump Cuban",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "trump",
-      "cuban",
-      "strikes",
-      "americans",
-      "cuba",
-      "hit"
     ]
   }
 ]
