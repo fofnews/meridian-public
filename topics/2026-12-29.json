@@ -13,6 +13,32 @@
     ]
   },
   {
+    "label": "Protests Erupt",
+    "count": 6,
+    "sources": 4,
+    "keywords": [
+      "cuba",
+      "strikes",
+      "next",
+      "protests",
+      "erupt",
+      "reuters"
+    ]
+  },
+  {
+    "label": "Shot Oregon",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "woman",
+      "oregon",
+      "police",
+      "shot",
+      "officer",
+      "unarmed"
+    ]
+  },
+  {
     "label": "Cuba Strikes",
     "count": 5,
     "sources": 4,
@@ -75,32 +101,6 @@
       "push",
       "war",
       "powers"
-    ]
-  },
-  {
-    "label": "Russian Missile",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "putin",
-      "missile",
-      "russian",
-      "finland",
-      "crossed",
-      "incursion"
-    ]
-  },
-  {
-    "label": "Shot Oregon",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "woman",
-      "oregon",
-      "police",
-      "shot",
-      "officer",
-      "unarmed"
     ]
   }
 ]
