@@ -1,5 +1,18 @@
 [
   {
+    "label": "Russian Missile",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "putin",
+      "missile",
+      "russian",
+      "finland",
+      "crossed",
+      "incursion"
+    ]
+  },
+  {
     "label": "Strikes Cuba",
     "count": 4,
     "sources": 3,
@@ -49,19 +62,6 @@
       "strikes",
       "push",
       "war"
-    ]
-  },
-  {
-    "label": "Russian Missile",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "putin",
-      "missile",
-      "finland",
-      "russian",
-      "crossed",
-      "admits"
     ]
   },
   {
