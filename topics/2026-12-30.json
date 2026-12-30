@@ -1,5 +1,18 @@
 [
   {
+    "label": "Russia Ukraine",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "russia",
+      "ukraine",
+      "year",
+      "swap",
+      "strikes",
+      "trump"
+    ]
+  },
+  {
     "label": "Cuba Live",
     "count": 5,
     "sources": 5,
@@ -10,19 +23,6 @@
       "rubio",
       "talks",
       "updates"
-    ]
-  },
-  {
-    "label": "Russia Ukraine",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "russia",
-      "ukraine",
-      "strikes",
-      "year",
-      "swap",
-      "deadly"
     ]
   },
   {
