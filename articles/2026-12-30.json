@@ -763,5 +763,69 @@
     "categories": [],
     "collectRun": "2026-12-30T07:00:00.000Z",
     "collectedAt": "2026-12-30T07:00:01.677Z"
+  },
+  {
+    "title": "Massive storm moves into California with blizzard conditions and heavy rain likely",
+    "description": "A massive winter storm is expected to bring several days of soaking rains and extraordinary amounts of snow to California",
+    "link": "https://abcnews.com/US/wireStory/massive-storm-moves-california-blizzard-conditions-heavy-rain-139253500",
+    "pubDate": "Wed, 30 Dec 2026 01:58:37 -0500",
+    "source": "ABC News",
+    "categories": [
+      "us"
+    ],
+    "collectRun": "2026-12-30T07:15:00.000Z",
+    "collectedAt": "2026-12-30T07:15:01.553Z"
+  },
+  {
+    "title": "Elizabeth Holmes gets chance to overturn conviction",
+    "description": "Holmes’ new legal team alleges prosecutors withheld critical Theranos data that could have helped her defense, as longtime partner Billy Evans speaks out. NBC News’ Morgan Chesky reports.",
+    "link": "https://www.nbcnews.com/nightly-news/video/elizabeth-holmes-gets-chance-to-overturn-conviction-276060741655",
+    "pubDate": "Tue, 29 Dec 2026 23:48:49 GMT",
+    "source": "NBC News",
+    "categories": [],
+    "collectRun": "2026-12-30T07:15:00.000Z",
+    "collectedAt": "2026-12-30T07:15:01.553Z"
+  },
+  {
+    "title": "Meet Max, the Vatican’s new papal puppy",
+    "description": "The Vatican is welcoming a new four-legged member of the papal household: Max, a 6-month-old Chow Chow officials say was gifted to Pope Leo XIV by an anonymous donor. The puppy is already capturing hearts online. NBC News’ Hallie Jackson reports.",
+    "link": "https://www.nbcnews.com/nightly-news/video/meet-max-the-vatican-s-new-papal-puppy-276060741687",
+    "pubDate": "Wed, 30 Dec 2026 00:03:37 GMT",
+    "source": "NBC News",
+    "categories": [],
+    "collectRun": "2026-12-30T07:15:00.000Z",
+    "collectedAt": "2026-12-30T07:15:01.553Z"
+  },
+  {
+    "title": "Student loan delinquencies are soaring. Here’s how to avoid default. - The Washington Post",
+    "description": "Student loan delinquencies are soaring. Here’s how to avoid default.  The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORk5hUTR6RHlkbnhLT3RETVZhZUlYeFhjaXBTNHpHTkY1bzdJQnBkYVk3dXFtN1JWcWZybDQ3dk1HSXNTVXRzZEY0WDdXTTZrV2F3QUpvQWUwZG8wb2J5VHhyV0REVXVHMTBKaWdqaENhU0tXb053SGdEeE9LRmZkWjJFMDFMY2JqNlVjeThsWEFQcndiSm5WamhjOUtfbmQ0WjZWMHNubXRnRHVJa3dPTFhPeS0?oc=5",
+    "pubDate": "Tue, 29 Dec 2026 18:00:00 GMT",
+    "source": "Washington Post",
+    "categories": [],
+    "collectRun": "2026-12-30T07:15:00.000Z",
+    "collectedAt": "2026-12-30T07:15:01.553Z"
+  },
+  {
+    "title": "New Zealand denied historic Test series win over Australia by rain",
+    "description": "The Kiwis, leading the four-Test clash 1-0 after a win in Adelaide, have not won a series in Australia since 1985-86.",
+    "link": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
+    "pubDate": "Wed, 30 Dec 2026 06:56:51 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "sport"
+    ],
+    "collectRun": "2026-12-30T07:15:00.000Z",
+    "collectedAt": "2026-12-30T07:15:01.553Z"
+  },
+  {
+    "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies - Reuters",
+    "description": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies  Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+    "pubDate": "Wed, 30 Dec 2026 06:32:38 GMT",
+    "source": "Reuters",
+    "categories": [],
+    "collectRun": "2026-12-30T07:15:00.000Z",
+    "collectedAt": "2026-12-30T07:15:01.553Z"
   }
 ]
