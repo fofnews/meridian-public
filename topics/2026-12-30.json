@@ -1,5 +1,18 @@
 [
   {
+    "label": "Trump Cuba",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "2028",
+      "trump",
+      "cuba",
+      "strikes",
+      "potential",
+      "vance"
+    ]
+  },
+  {
     "label": "Cuba Live",
     "count": 3,
     "sources": 3,
@@ -13,16 +26,16 @@
     ]
   },
   {
-    "label": "Trump Cuba",
+    "label": "Diogenes Missing",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "2028",
-      "trump",
-      "cuba",
-      "strikes",
-      "vance",
-      "potential"
+      "diogenes",
+      "missing",
+      "accident",
+      "santos",
+      "goalkeeper",
+      "speedboat"
     ]
   },
   {
@@ -52,6 +65,19 @@
     ]
   },
   {
+    "label": "Cuba Strike",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "cuba",
+      "strike",
+      "trump",
+      "iranian",
+      "connection",
+      "opinion"
+    ]
+  },
+  {
     "label": "Uae Orders",
     "count": 3,
     "sources": 3,
@@ -75,19 +101,6 @@
       "celebrations",
       "little",
       "havana"
-    ]
-  },
-  {
-    "label": "Russian 400",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "400",
-      "russian",
-      "systems",
-      "country",
-      "turkey",
-      "defence"
     ]
   }
 ]
