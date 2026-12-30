@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Meta Chief",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "meta",
+      "chief",
+      "apologizes",
+      "slur",
+      "calling",
+      "humans"
+    ]
+  },
+  {
     "label": "Santos Goalkeeper",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "goalkeeper",
       "missing",
       "speedboat"
-    ]
-  },
-  {
-    "label": "Truth Social",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "judge",
-      "trump",
-      "likely",
-      "posts",
-      "truth",
-      "social"
     ]
   }
 ]
