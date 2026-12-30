@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "500 Million",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "pay",
+      "500",
+      "million",
+      "safety",
+      "settlement",
+      "snapchat"
+    ]
+  },
+  {
     "label": "Soccer Star",
     "count": 6,
     "sources": 3,
@@ -88,19 +101,6 @@
       "brazilian",
       "genes",
       "vinicius"
-    ]
-  },
-  {
-    "label": "Meta Chief",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "meta",
-      "chief",
-      "apologizes",
-      "slur",
-      "calling",
-      "humans"
     ]
   }
 ]
