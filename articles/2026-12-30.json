@@ -827,5 +827,37 @@
     "categories": [],
     "collectRun": "2026-12-30T07:15:00.000Z",
     "collectedAt": "2026-12-30T07:15:01.553Z"
+  },
+  {
+    "title": "Yosemite to close as storm expected to drench California",
+    "description": "The national park said it would close Wednesday morning and reopen on Friday.",
+    "link": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888",
+    "pubDate": "Wed, 30 Dec 2026 02:25:55 -0500",
+    "source": "ABC News",
+    "categories": [
+      "us"
+    ],
+    "collectRun": "2026-12-30T07:30:00.000Z",
+    "collectedAt": "2026-12-30T07:30:01.269Z"
+  },
+  {
+    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+    "description": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+    "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Wed, 30 Dec 2026 07:09:20 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2026-12-30T07:30:00.000Z",
+    "collectedAt": "2026-12-30T07:30:01.269Z"
+  },
+  {
+    "title": "Massachusetts boater David Merry’s body found in pond on Martha’s Vineyard after Christmas search: report",
+    "description": "Merry was reported missing by his family shortly after 6 p.m. Christmas Eve.",
+    "link": "https://nypost.com/2026/12/30/us-news/massachusetts-boater-david-merrys-body-found-in-pond-on-marthas-vineyard-after-christmas-search-report/",
+    "pubDate": "Wed, 30 Dec 2026 02:15:55 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-30T07:30:00.000Z",
+    "collectedAt": "2026-12-30T07:30:01.269Z"
   }
 ]
