@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Early Access",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "judge",
+      "trump",
+      "posts",
+      "likely",
+      "early",
+      "access"
+    ]
+  },
+  {
     "label": "Trump Cuba",
     "count": 4,
     "sources": 4,
@@ -52,6 +65,19 @@
     ]
   },
   {
+    "label": "Respect Cuban",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "cuba",
+      "pope",
+      "talks",
+      "urgent",
+      "respect",
+      "sovereignty"
+    ]
+  },
+  {
     "label": "Cuba Strike",
     "count": 4,
     "sources": 4,
@@ -75,32 +101,6 @@
       "pilot",
       "orders",
       "suicide"
-    ]
-  },
-  {
-    "label": "500 Million",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "pay",
-      "500",
-      "million",
-      "safety",
-      "settlement",
-      "snapchat"
-    ]
-  },
-  {
-    "label": "Soccer Star",
-    "count": 6,
-    "sources": 3,
-    "keywords": [
-      "accident",
-      "soccer",
-      "star",
-      "brazilian",
-      "genes",
-      "vinicius"
     ]
   }
 ]
