@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Russia Ukraine",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "russia",
+      "ukraine",
+      "swap",
+      "deadly",
+      "strikes",
+      "year"
+    ]
+  },
+  {
     "label": "Santos Goalkeeper",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "posts",
       "truth",
       "social"
-    ]
-  },
-  {
-    "label": "Trap Miners",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "russian",
-      "trap",
-      "miners",
-      "strikes",
-      "hometown",
-      "hours"
     ]
   }
 ]
