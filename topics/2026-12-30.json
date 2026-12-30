@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Truth Social",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "judge",
+      "trump",
+      "likely",
+      "posts",
+      "truth",
+      "social"
+    ]
+  },
+  {
     "label": "Trap Miners",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "strikes",
       "hometown",
       "hours"
-    ]
-  },
-  {
-    "label": "Condemn Military",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "strikes",
-      "cuba",
-      "condemn",
-      "military",
-      "amsterdam",
-      "protesters"
     ]
   }
 ]
