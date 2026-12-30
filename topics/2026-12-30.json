@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Condemn Military",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "strikes",
+      "cuba",
+      "condemn",
+      "military",
+      "amsterdam",
+      "protesters"
+    ]
+  },
+  {
     "label": "Cuba Strike",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "iranian",
       "connection",
       "opinion"
-    ]
-  },
-  {
-    "label": "Strikes Cuba",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "strikes",
-      "cuba",
-      "news",
-      "celebrations",
-      "little",
-      "havana"
     ]
   }
 ]
