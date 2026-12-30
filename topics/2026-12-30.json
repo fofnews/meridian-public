@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Flydubai Pilot",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "trial",
+      "flydubai",
+      "pilot",
+      "uae",
+      "orders",
+      "suicide"
+    ]
+  },
+  {
     "label": "500 Million",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "urgent",
       "respect",
       "sovereignty"
-    ]
-  },
-  {
-    "label": "Cuba Strike",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "cuba",
-      "strike",
-      "trump",
-      "leaders",
-      "condemn",
-      "iranian"
     ]
   }
 ]
