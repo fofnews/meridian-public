@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Soccer Star",
+    "count": 6,
+    "sources": 3,
+    "keywords": [
+      "accident",
+      "soccer",
+      "star",
+      "brazilian",
+      "genes",
+      "vinicius"
+    ]
+  },
+  {
     "label": "Meta Chief",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "slur",
       "calling",
       "humans"
-    ]
-  },
-  {
-    "label": "Santos Goalkeeper",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "diogenes",
-      "accident",
-      "santos",
-      "goalkeeper",
-      "missing",
-      "speedboat"
     ]
   }
 ]
