@@ -1,5 +1,18 @@
 [
   {
+    "label": "Russia Ukraine",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "russia",
+      "ukraine",
+      "strikes",
+      "year",
+      "swap",
+      "deadly"
+    ]
+  },
+  {
     "label": "Cuba Live",
     "count": 4,
     "sources": 4,
@@ -62,19 +75,6 @@
       "pilot",
       "orders",
       "suicide"
-    ]
-  },
-  {
-    "label": "Russia Ukraine",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "russia",
-      "ukraine",
-      "swap",
-      "deadly",
-      "strikes",
-      "year"
     ]
   },
   {
