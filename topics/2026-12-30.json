@@ -1,5 +1,18 @@
 [
   {
+    "label": "Cuba Live",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "cuba",
+      "trump",
+      "live",
+      "rubio",
+      "talks",
+      "updates"
+    ]
+  },
+  {
     "label": "Russia Ukraine",
     "count": 5,
     "sources": 5,
@@ -10,19 +23,6 @@
       "year",
       "swap",
       "deadly"
-    ]
-  },
-  {
-    "label": "Cuba Live",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "cuba",
-      "trump",
-      "live",
-      "rubio",
-      "updates",
-      "talks"
     ]
   },
   {
