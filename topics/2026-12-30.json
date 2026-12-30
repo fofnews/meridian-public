@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Gemini Code",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "google",
+      "code",
+      "gemini",
+      "stole",
+      "models",
+      "christmas"
+    ]
+  },
+  {
     "label": "German Police",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "suspect",
       "eight",
       "deliberate"
-    ]
-  },
-  {
-    "label": "Respect Cuban",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "cuba",
-      "pope",
-      "talks",
-      "urgent",
-      "respect",
-      "sovereignty"
     ]
   }
 ]
