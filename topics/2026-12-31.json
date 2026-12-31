@@ -11,5 +11,18 @@
       "kelly",
       "did"
     ]
+  },
+  {
+    "label": "Bus Crash",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "kills",
+      "people",
+      "bus",
+      "crash",
+      "least",
+      "injures"
+    ]
   }
 ]
