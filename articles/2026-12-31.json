@@ -1071,5 +1071,61 @@
     "categories": [],
     "collectRun": "2026-12-31T09:00:00.000Z",
     "collectedAt": "2026-12-31T09:00:01.571Z"
+  },
+  {
+    "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
+    "description": "At ​least 23 people were killed and another 25 injured when a tourist bus rolled off a cliff in icy conditions in eastern Turkey, officials in the country said.",
+    "link": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200",
+    "pubDate": "Thu, 31 Dec 2026 09:10:06 GMT",
+    "source": "NBC News",
+    "categories": [],
+    "collectRun": "2026-12-31T09:15:00.000Z",
+    "collectedAt": "2026-12-31T09:15:02.867Z"
+  },
+  {
+    "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+    "description": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+    "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+    "pubDate": "Thu, 31 Dec 2026 08:39:21 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-31T09:15:00.000Z",
+    "collectedAt": "2026-12-31T09:15:02.867Z"
+  },
+  {
+    "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+    "description": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
+    "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+    "pubDate": "Thu, 31 Dec 2026 08:36:54 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2026-12-31T09:15:00.000Z",
+    "collectedAt": "2026-12-31T09:15:02.867Z"
+  },
+  {
+    "title": "Dozens killed after tour bus plunges down slope in Turkiye",
+    "description": "23 people were killed and 25 more injured after a tour bus veered off an icy mountain road and plunged down a slope.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+    "pubDate": "Thu, 31 Dec 2026 08:30:17 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "show types"
+    ],
+    "collectRun": "2026-12-31T09:15:00.000Z",
+    "collectedAt": "2026-12-31T09:15:02.867Z"
+  },
+  {
+    "title": "Iran says new US attack would threaten whole region",
+    "description": "Iran FM Abbas Araqchi warned that any new US military strikes under Donald Trump would threaten the entire Middle East, sending oil prices up 4%.",
+    "link": "https://nypost.com/2026/12/31/world-news/iran-says-new-us-attack-would-threaten-whole-region/",
+    "pubDate": "Thu, 31 Dec 2026 04:06:19 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2026-12-31T09:15:00.000Z",
+    "collectedAt": "2026-12-31T09:15:02.867Z"
   }
 ]
