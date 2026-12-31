@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Year Ceasefire",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "russia",
+      "ukraine",
+      "year",
+      "ceasefire",
+      "swap",
+      "prisoners"
+    ]
+  },
+  {
     "label": "2026 Photos",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "mark",
       "kelly",
       "did"
-    ]
-  },
-  {
-    "label": "Money Transfers",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "order",
-      "money",
-      "transfers",
-      "somalia",
-      "signs"
     ]
   }
 ]
