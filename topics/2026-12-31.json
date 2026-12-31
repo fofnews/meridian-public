@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Acting Ambassador",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "trump",
+      "zeldin",
+      "acting",
+      "ambassador",
+      "lee",
+      "names"
+    ]
+  },
+  {
     "label": "Money Transfers",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "bar",
       "series",
       "showing"
-    ]
-  },
-  {
-    "label": "Least Trapped",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "least",
-      "avalanche",
-      "kashmir",
-      "himalayan",
-      "trapped",
-      "sweeps"
     ]
   }
 ]
