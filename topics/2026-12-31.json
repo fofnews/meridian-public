@@ -1,5 +1,18 @@
 [
   {
+    "label": "Dozens Feared",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "feared",
+      "avalanche",
+      "kashmir",
+      "dozens",
+      "dead",
+      "indian"
+    ]
+  },
+  {
     "label": "Bus Crash",
     "count": 4,
     "sources": 3,
@@ -23,19 +36,6 @@
       "mark",
       "kelly",
       "did"
-    ]
-  },
-  {
-    "label": "Dozens Feared",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "feared",
-      "avalanche",
-      "kashmir",
-      "dozens",
-      "dead",
-      "buried"
     ]
   }
 ]
