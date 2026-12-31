@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Pope Calls",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "cuba",
+      "pope",
+      "talks",
+      "calls",
+      "urgent",
+      "respect"
+    ]
+  },
+  {
     "label": "Flydubai Pilot",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "likely",
       "early",
       "access"
-    ]
-  },
-  {
-    "label": "German Police",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "german",
-      "killed",
-      "police",
-      "suspect",
-      "eight",
-      "deliberate"
     ]
   }
 ]
