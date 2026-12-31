@@ -39,6 +39,32 @@
     ]
   },
   {
+    "label": "Year Ceasefire",
+    "count": 6,
+    "sources": 4,
+    "keywords": [
+      "russia",
+      "ukraine",
+      "ceasefire",
+      "swap",
+      "prisoners",
+      "year"
+    ]
+  },
+  {
+    "label": "Year Eve",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "year",
+      "open",
+      "eve",
+      "day",
+      "2026",
+      "closed"
+    ]
+  },
+  {
     "label": "Dozens Feared",
     "count": 5,
     "sources": 4,
@@ -49,19 +75,6 @@
       "feared",
       "dead",
       "indian"
-    ]
-  },
-  {
-    "label": "Year Ceasefire",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "russia",
-      "ukraine",
-      "ceasefire",
-      "prisoners",
-      "year",
-      "swap"
     ]
   },
   {
@@ -88,19 +101,6 @@
       "himalayan",
       "trapped",
       "sweeps"
-    ]
-  },
-  {
-    "label": "Cuba Strikes",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "cuba",
-      "strikes",
-      "trump",
-      "reuters",
-      "mark",
-      "kelly"
     ]
   }
 ]
