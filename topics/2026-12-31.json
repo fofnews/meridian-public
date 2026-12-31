@@ -1,8 +1,8 @@
 [
   {
     "label": "Oil Prices",
-    "count": 5,
-    "sources": 5,
+    "count": 6,
+    "sources": 6,
     "keywords": [
       "strikes",
       "iran",
@@ -52,6 +52,32 @@
     ]
   },
   {
+    "label": "Trump Signs",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "signs",
+      "bill",
+      "banning",
+      "chinese",
+      "autos"
+    ]
+  },
+  {
+    "label": "Cuba Strikes",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "cuba",
+      "strikes",
+      "trump",
+      "reuters",
+      "mark",
+      "kelly"
+    ]
+  },
+  {
     "label": "Year Eve",
     "count": 4,
     "sources": 3,
@@ -75,32 +101,6 @@
       "crash",
       "injures",
       "least"
-    ]
-  },
-  {
-    "label": "Year Ceasefire",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "russia",
-      "ukraine",
-      "year",
-      "ceasefire",
-      "swap",
-      "prisoners"
-    ]
-  },
-  {
-    "label": "Iran Ready",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "iran",
-      "ready",
-      "war",
-      "strikes",
-      "foreign",
-      "minister"
     ]
   }
 ]
