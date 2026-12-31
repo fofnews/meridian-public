@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Year Ceasefire",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "russia",
+      "ukraine",
+      "ceasefire",
+      "prisoners",
+      "year",
+      "swap"
+    ]
+  },
+  {
     "label": "Least Trapped",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "day",
       "2026",
       "2027"
-    ]
-  },
-  {
-    "label": "Bus Crash",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "kills",
-      "people",
-      "bus",
-      "crash",
-      "injures",
-      "least"
     ]
   }
 ]
