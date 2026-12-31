@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Harry Potter",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "harry",
+      "potter",
+      "gay",
+      "bar",
+      "series",
+      "showing"
+    ]
+  },
+  {
     "label": "Least Trapped",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "reuters",
       "mark",
       "kelly"
-    ]
-  },
-  {
-    "label": "Year Eve",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "year",
-      "open",
-      "eve",
-      "day",
-      "2026",
-      "2027"
     ]
   }
 ]
