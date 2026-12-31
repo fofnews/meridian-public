@@ -1,5 +1,18 @@
 [
   {
+    "label": "Bus Crash",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "kills",
+      "people",
+      "bus",
+      "crash",
+      "injures",
+      "least"
+    ]
+  },
+  {
     "label": "Cuba Strikes",
     "count": 3,
     "sources": 3,
@@ -10,19 +23,6 @@
       "mark",
       "kelly",
       "did"
-    ]
-  },
-  {
-    "label": "Bus Crash",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "kills",
-      "people",
-      "bus",
-      "crash",
-      "least",
-      "injures"
     ]
   }
 ]
