@@ -1,5 +1,18 @@
 [
   {
+    "label": "Trump Signs",
+    "count": 7,
+    "sources": 7,
+    "keywords": [
+      "trump",
+      "signs",
+      "bill",
+      "banning",
+      "chinese",
+      "least"
+    ]
+  },
+  {
     "label": "Oil Prices",
     "count": 6,
     "sources": 6,
@@ -10,19 +23,6 @@
       "prices",
       "trump",
       "jump"
-    ]
-  },
-  {
-    "label": "Trump Signs",
-    "count": 6,
-    "sources": 6,
-    "keywords": [
-      "trump",
-      "signs",
-      "bill",
-      "banning",
-      "chinese",
-      "cars"
     ]
   },
   {
