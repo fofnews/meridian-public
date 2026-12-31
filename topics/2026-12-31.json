@@ -1,5 +1,18 @@
 [
   {
+    "label": "Oil Prices",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "strikes",
+      "iran",
+      "oil",
+      "prices",
+      "trump",
+      "jump"
+    ]
+  },
+  {
     "label": "Dozens Feared",
     "count": 5,
     "sources": 4,
@@ -10,19 +23,6 @@
       "feared",
       "dead",
       "indian"
-    ]
-  },
-  {
-    "label": "Oil Prices",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "strikes",
-      "iran",
-      "trump",
-      "oil",
-      "prices",
-      "reportedly"
     ]
   },
   {
