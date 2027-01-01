@@ -1,5 +1,18 @@
 [
   {
+    "label": "Israeli Strikes",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "israeli",
+      "gaza",
+      "kill",
+      "strikes",
+      "people",
+      "officials"
+    ]
+  },
+  {
     "label": "Worship Power",
     "count": 4,
     "sources": 4,
@@ -23,19 +36,6 @@
       "imminent",
       "strikes",
       "live"
-    ]
-  },
-  {
-    "label": "Israeli Strikes",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "israeli",
-      "gaza",
-      "kill",
-      "strikes",
-      "attacks",
-      "including"
     ]
   },
   {
@@ -88,6 +88,19 @@
       "strict",
       "controls",
       "curb"
+    ]
+  },
+  {
+    "label": "Iran Host",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "iran",
+      "host",
+      "regional",
+      "five",
+      "talks",
+      "foreign"
     ]
   }
 ]
