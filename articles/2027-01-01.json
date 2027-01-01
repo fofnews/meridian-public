@@ -550,5 +550,48 @@
     "categories": [],
     "collectRun": "2027-01-01T07:00:00.000Z",
     "collectedAt": "2027-01-01T07:00:01.838Z"
+  },
+  {
+    "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+    "description": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+    "pubDate": "Fri, 01 Jan 2027 06:48:22 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "show types"
+    ],
+    "collectRun": "2027-01-01T07:15:00.000Z",
+    "collectedAt": "2027-01-01T07:15:02.511Z"
+  },
+  {
+    "title": "Mary Bell, notorious British child killer, has died, BBC reports - Reuters",
+    "description": "Mary Bell, notorious British child killer, has died, BBC reports  Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTWRmWEhGc1ZiQnUtUkpZbmRjVl9Cd2s3MnNUZnBiY1dLM0hTVmVqY2ZlTmxISDBtSkVtQm5IcVl0a2xYcU5Kd24yckJKSjY3SHRrWHBYTk9sMHU2MWQzSFkwRGgtak9xejd2bENRNFAySDdLLTgzTjYySzRzYTE0R0NxOE0yamdBT25GUV94NGtLUGhIRENySkVyZVBPOHFUWVlMRlI0N3p0UQ?oc=5",
+    "pubDate": "Thu, 31 Dec 2026 22:21:00 GMT",
+    "source": "Reuters",
+    "categories": [],
+    "collectRun": "2027-01-01T07:15:00.000Z",
+    "collectedAt": "2027-01-01T07:15:02.511Z"
+  },
+  {
+    "title": "Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban",
+    "description": "The Second Amendment Foundation seeks summary judgment against New York's public transit gun ban, arguing the law leaves law-abiding riders defenseless.",
+    "link": "https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban",
+    "pubDate": "Fri, 01 Jan 2027 02:00:15 -0500",
+    "source": "Fox News",
+    "categories": [
+      "7888be1e-7de2-5007-afad-4b74195774d0",
+      "fnc",
+      "fox news",
+      "fox-news/politics",
+      "fox-news/us/personal-freedoms/second-amendment",
+      "fox-news/us/us-regions/northeast/new-york",
+      "fox-news/us/new-york-city",
+      "fox-news/politics/judiciary/state-and-local",
+      "fox-news/politics",
+      "article"
+    ],
+    "collectRun": "2027-01-01T07:15:00.000Z",
+    "collectedAt": "2027-01-01T07:15:02.511Z"
   }
 ]
