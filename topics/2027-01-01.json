@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "York City",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "truck",
+      "york",
+      "city",
+      "injured",
+      "box",
+      "explodes"
+    ]
+  },
+  {
     "label": "China Calls",
     "count": 4,
     "sources": 3,
@@ -88,19 +101,6 @@
       "resort",
       "year",
       "deadly"
-    ]
-  },
-  {
-    "label": "Winter Storm",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "storm",
-      "california",
-      "winter",
-      "drenches",
-      "blizzard",
-      "mountains"
     ]
   }
 ]
