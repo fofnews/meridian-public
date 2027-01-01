@@ -11,5 +11,18 @@
       "strikes",
       "live"
     ]
+  },
+  {
+    "label": "China Calls",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "calls",
+      "china",
+      "news",
+      "strict",
+      "controls",
+      "curb"
+    ]
   }
 ]
