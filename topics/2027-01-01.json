@@ -1,5 +1,18 @@
 [
   {
+    "label": "Worship Power",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "pope",
+      "power",
+      "year",
+      "worship",
+      "message",
+      "urges"
+    ]
+  },
+  {
     "label": "Nothing Imminent",
     "count": 3,
     "sources": 3,
@@ -26,28 +39,15 @@
     ]
   },
   {
-    "label": "Power Year",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "pope",
-      "power",
-      "year",
-      "message",
-      "worship",
-      "leo"
-    ]
-  },
-  {
     "label": "Welcomes 2027",
-    "count": 3,
+    "count": 4,
     "sources": 2,
     "keywords": [
       "2027",
       "world",
       "welcomes",
-      "fireworks",
       "year",
+      "fireworks",
       "music"
     ]
   },
