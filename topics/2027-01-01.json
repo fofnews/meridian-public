@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Year Day",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "open",
+      "year",
+      "day",
+      "closed",
+      "2027",
+      "here"
+    ]
+  },
+  {
     "label": "Welcomes 2027",
     "count": 4,
     "sources": 2,
@@ -88,19 +101,6 @@
       "year",
       "fireworks",
       "music"
-    ]
-  },
-  {
-    "label": "Year Ahead",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "year",
-      "world",
-      "2027",
-      "ahead",
-      "can",
-      "expect"
     ]
   }
 ]
