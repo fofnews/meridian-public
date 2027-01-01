@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Dozens Feared",
+    "count": 6,
+    "sources": 4,
+    "keywords": [
+      "avalanche",
+      "kashmir",
+      "dozens",
+      "feared",
+      "dead",
+      "buries"
+    ]
+  },
+  {
     "label": "Year Ceasefire",
     "count": 6,
     "sources": 4,
@@ -88,19 +101,6 @@
       "swap",
       "prisoners",
       "year"
-    ]
-  },
-  {
-    "label": "Year Eve",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "year",
-      "open",
-      "eve",
-      "day",
-      "2026",
-      "closed"
     ]
   }
 ]
