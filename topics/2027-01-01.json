@@ -1,5 +1,18 @@
 [
   {
+    "label": "Israeli Strikes",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "israeli",
+      "gaza",
+      "kill",
+      "strikes",
+      "people",
+      "officials"
+    ]
+  },
+  {
     "label": "Worship Power",
     "count": 5,
     "sources": 5,
@@ -23,19 +36,6 @@
       "updates",
       "nothing",
       "imminent"
-    ]
-  },
-  {
-    "label": "Israeli Strikes",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "israeli",
-      "gaza",
-      "kill",
-      "strikes",
-      "people",
-      "officials"
     ]
   },
   {
