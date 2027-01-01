@@ -1,5 +1,18 @@
 [
   {
+    "label": "York City",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "truck",
+      "york",
+      "city",
+      "injured",
+      "box",
+      "explodes"
+    ]
+  },
+  {
     "label": "Southern California",
     "count": 6,
     "sources": 5,
@@ -62,19 +75,6 @@
       "worship",
       "leo",
       "message"
-    ]
-  },
-  {
-    "label": "York City",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "truck",
-      "york",
-      "city",
-      "explosion",
-      "injured",
-      "box"
     ]
   },
   {
