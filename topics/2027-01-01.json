@@ -65,6 +65,19 @@
     ]
   },
   {
+    "label": "Court Rejects",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "california",
+      "court",
+      "request",
+      "commute",
+      "death",
+      "sentences"
+    ]
+  },
+  {
     "label": "During Year",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "controls",
       "curb",
       "extreme"
-    ]
-  },
-  {
-    "label": "Ski Resort",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "swiss",
-      "fire",
-      "ski",
-      "resort",
-      "year",
-      "deadly"
     ]
   }
 ]
