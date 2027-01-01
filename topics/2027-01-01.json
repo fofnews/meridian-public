@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Florida Airport",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "airport",
+      "jetblue",
+      "gear",
+      "florida",
+      "nose",
+      "plane"
+    ]
+  },
+  {
     "label": "Louie Rez",
     "count": 5,
     "sources": 5,
@@ -75,19 +88,6 @@
       "worship",
       "leo",
       "message"
-    ]
-  },
-  {
-    "label": "Nose Gear",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "gear",
-      "airport",
-      "jetblue",
-      "nose",
-      "florida",
-      "plane"
     ]
   },
   {
