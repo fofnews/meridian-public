@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Year Eve",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "projects",
+      "year",
+      "eve",
+      "planning",
+      "construction"
+    ]
+  },
+  {
     "label": "Around World",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "day",
       "2026",
       "closed"
-    ]
-  },
-  {
-    "label": "Bus Crash",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "kills",
-      "people",
-      "bus",
-      "crash",
-      "injures",
-      "highway"
     ]
   }
 ]
