@@ -78,29 +78,29 @@
     ]
   },
   {
-    "label": "Year Day",
-    "count": 3,
+    "label": "Ski Resort",
+    "count": 4,
     "sources": 3,
     "keywords": [
-      "open",
+      "swiss",
+      "fire",
+      "ski",
+      "resort",
       "year",
-      "day",
-      "closed",
-      "2027",
-      "here"
+      "deadly"
     ]
   },
   {
-    "label": "Welcomes 2027",
-    "count": 4,
-    "sources": 2,
+    "label": "Winter Storm",
+    "count": 3,
+    "sources": 3,
     "keywords": [
-      "2027",
-      "world",
-      "welcomes",
-      "year",
-      "fireworks",
-      "music"
+      "storm",
+      "california",
+      "winter",
+      "drenches",
+      "blizzard",
+      "mountains"
     ]
   }
 ]
