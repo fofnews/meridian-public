@@ -13061,5 +13061,68 @@
     "categories": [],
     "collectRun": "2027-01-01T02:30:00.000Z",
     "collectedAt": "2027-01-01T02:30:01.879Z"
+  },
+  {
+    "title": "12/31: CBS Evening News",
+    "description": "California storms bring record rain and heavy snow; high-stakes security efforts are in Times Square on New Year's Eve.",
+    "link": "https://www.cbsnews.com/video/123126-cbs-evening-news/",
+    "pubDate": "Thu, 31 Dec 2026 18:30:00 -0500",
+    "source": "CBS News",
+    "categories": [],
+    "collectRun": "2027-01-01T02:45:00.000Z",
+    "collectedAt": "2027-01-01T02:45:01.217Z"
+  },
+  {
+    "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+    "description": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
+    "link": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+    "pubDate": "Fri, 01 Jan 2027 02:29:07 +0000",
+    "source": "NY Times",
+    "categories": [
+      "capital punishment",
+      "decisions and verdicts",
+      "newsom, gavin",
+      "california"
+    ],
+    "collectRun": "2027-01-01T02:45:00.000Z",
+    "collectedAt": "2027-01-01T02:45:01.217Z"
+  },
+  {
+    "title": "Lincoln Riley’s bold national championship claim leaves USC fans skeptical: ‘We’re right there’",
+    "description": "LAS VEGAS — Lincoln Riley apparently sees a national championship somewhere on the horizon. The problem is that five years into his tenure at USC, many Trojans fans are still squinting to see it. Following USC’s 35-24 loss to Ole Miss in Thursday’s Las Vegas Bowl at Allegiant Stadium, Riley was asked how close the...",
+    "link": "https://nypost.com/2026/12/31/sports/uscs-lincoln-riley-raises-eyebrows-with-bold-national-championship-claim-after-las-vegas-bowl-loss-to-ole-miss/",
+    "pubDate": "Thu, 31 Dec 2026 21:42:25 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2027-01-01T02:45:00.000Z",
+    "collectedAt": "2027-01-01T02:45:01.217Z"
+  },
+  {
+    "title": "Giants could get three key defenders back for cricual Cowboys showdown",
+    "description": "The Giants secondary might go from ravaged to whole in one week’s time.",
+    "link": "https://nypost.com/2026/12/31/sports/giants-could-get-three-key-defenders-back-for-cowboys-game/",
+    "pubDate": "Thu, 31 Dec 2026 21:29:58 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2027-01-01T02:45:00.000Z",
+    "collectedAt": "2027-01-01T02:45:01.217Z"
+  },
+  {
+    "title": "Federal planning commission approves Trump’s DC golf course overhaul",
+    "description": "The National Capital Planning Commission voted to approve President Donald Trump’s plan to overhaul Washington, D.C.’s East Potomac Golf Links. The committee voted 7-4 to approve the plan to update and remodel the public course into a new championship-level 18-hole course and driving range. Washington, D.C., Attorney General Brian Schwalb filed a lawsuit seeking to […]",
+    "link": "https://www.washingtonexaminer.com/news/white-house/4849504/federal-planning-commission-approves-trump-dc-golf-course/",
+    "pubDate": "Fri, 01 Jan 2027 02:35:53 +0000",
+    "source": "Washington Examiner",
+    "categories": [
+      "white house",
+      "construction",
+      "donald trump",
+      "golf",
+      "infrastructure",
+      "sports",
+      "washington d.c."
+    ],
+    "collectRun": "2027-01-01T02:45:00.000Z",
+    "collectedAt": "2027-01-01T02:45:01.217Z"
   }
 ]
