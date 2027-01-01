@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Louie Rez",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "louie",
+      "rez",
+      "founder",
+      "los",
+      "lobos",
+      "dies"
+    ]
+  },
+  {
     "label": "During Year",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "ahead",
       "can",
       "expect"
-    ]
-  },
-  {
-    "label": "Iran Host",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "iran",
-      "host",
-      "regional",
-      "five",
-      "talks",
-      "foreign"
     ]
   }
 ]
