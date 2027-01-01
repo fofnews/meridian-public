@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Nose Gear",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "gear",
+      "airport",
+      "jetblue",
+      "nose",
+      "florida",
+      "plane"
+    ]
+  },
+  {
     "label": "Live Updates",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "updates",
       "nothing",
       "imminent"
-    ]
-  },
-  {
-    "label": "Winter Storm",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "storm",
-      "california",
-      "massive",
-      "winter",
-      "drenches",
-      "southern"
     ]
   }
 ]
