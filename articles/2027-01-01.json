@@ -877,5 +877,25 @@
     "categories": [],
     "collectRun": "2027-01-01T09:00:00.000Z",
     "collectedAt": "2027-01-01T09:00:03.223Z"
+  },
+  {
+    "title": "Morning news brief",
+    "description": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
+    "pubDate": "Fri, 01 Jan 2027 04:03:42 -0500",
+    "source": "NPR",
+    "categories": [],
+    "collectRun": "2027-01-01T09:15:00.000Z",
+    "collectedAt": "2027-01-01T09:15:01.579Z"
+  },
+  {
+    "title": "Andy Cohen squashes beef with ex-NYC Mayor Bill de Blasio — 5 years after viral New Year’s rant",
+    "description": "Andy Cohen shared a shot with former NYC Mayor Bill de Blasio, exactly five years after the TV host eviscerated the politician in a drunken rant on CNN's \"New Year's Eve Live.\"",
+    "link": "https://nypost.com/2027/01/01/us-news/andy-cohen-squashes-beef-with-ex-nyc-mayor-bill-de-blasio-5-years-after-viral-new-years-rant/",
+    "pubDate": "Fri, 01 Jan 2027 04:13:43 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2027-01-01T09:15:00.000Z",
+    "collectedAt": "2027-01-01T09:15:01.579Z"
   }
 ]
