@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "California Supreme",
+    "count": 6,
+    "sources": 6,
+    "keywords": [
+      "california",
+      "court",
+      "newsom",
+      "death",
+      "supreme",
+      "rejects"
+    ]
+  },
+  {
     "label": "Money Transfers",
     "count": 5,
     "sources": 5,
@@ -75,19 +88,6 @@
       "year",
       "celebrations",
       "ring"
-    ]
-  },
-  {
-    "label": "California Supreme",
-    "count": 5,
-    "sources": 5,
-    "keywords": [
-      "california",
-      "court",
-      "newsom",
-      "death",
-      "supreme",
-      "row"
     ]
   },
   {
