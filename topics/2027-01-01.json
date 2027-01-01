@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "York City",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "truck",
+      "york",
+      "city",
+      "explosion",
+      "injured",
+      "box"
+    ]
+  },
+  {
     "label": "Live Updates",
     "count": 4,
     "sources": 4,
@@ -62,19 +75,6 @@
       "during",
       "year",
       "ceasefire"
-    ]
-  },
-  {
-    "label": "York City",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "truck",
-      "york",
-      "city",
-      "injured",
-      "box",
-      "explodes"
     ]
   },
   {
