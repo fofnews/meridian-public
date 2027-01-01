@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "California Supreme",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "california",
+      "court",
+      "newsom",
+      "death",
+      "supreme",
+      "row"
+    ]
+  },
+  {
     "label": "Dozens Feared",
     "count": 6,
     "sources": 4,
@@ -88,19 +101,6 @@
       "feared",
       "dead",
       "buries"
-    ]
-  },
-  {
-    "label": "Year Ceasefire",
-    "count": 6,
-    "sources": 4,
-    "keywords": [
-      "russia",
-      "ukraine",
-      "ceasefire",
-      "swap",
-      "prisoners",
-      "year"
     ]
   }
 ]
