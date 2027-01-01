@@ -52,6 +52,19 @@
     ]
   },
   {
+    "label": "Powerful Storm",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "storm",
+      "california",
+      "rose",
+      "powerful",
+      "southern",
+      "bowl"
+    ]
+  },
+  {
     "label": "Live Updates",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "winter",
       "drenches",
       "southern"
-    ]
-  },
-  {
-    "label": "During Year",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "ukraine",
-      "russia",
-      "six",
-      "during",
-      "year",
-      "ceasefire"
     ]
   }
 ]
