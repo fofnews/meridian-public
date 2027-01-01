@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Winter Storm",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "storm",
+      "california",
+      "massive",
+      "winter",
+      "drenches",
+      "southern"
+    ]
+  },
+  {
     "label": "During Year",
     "count": 4,
     "sources": 4,
@@ -88,19 +101,6 @@
       "during",
       "year",
       "ceasefire"
-    ]
-  },
-  {
-    "label": "China Calls",
-    "count": 4,
-    "sources": 3,
-    "keywords": [
-      "calls",
-      "china",
-      "strict",
-      "controls",
-      "curb",
-      "extreme"
     ]
   }
 ]
