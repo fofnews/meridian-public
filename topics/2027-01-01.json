@@ -1,5 +1,18 @@
 [
   {
+    "label": "Southern California",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "storm",
+      "california",
+      "rose",
+      "southern",
+      "bowl",
+      "game"
+    ]
+  },
+  {
     "label": "Louie Rez",
     "count": 5,
     "sources": 5,
@@ -49,19 +62,6 @@
       "explosion",
       "injured",
       "box"
-    ]
-  },
-  {
-    "label": "Powerful Storm",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "storm",
-      "california",
-      "rose",
-      "powerful",
-      "southern",
-      "bowl"
     ]
   },
   {
