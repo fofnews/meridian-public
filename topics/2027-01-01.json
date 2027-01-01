@@ -1,5 +1,18 @@
 [
   {
+    "label": "Live Updates",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "iran",
+      "trump",
+      "live",
+      "updates",
+      "nothing",
+      "imminent"
+    ]
+  },
+  {
     "label": "Israeli Strikes",
     "count": 4,
     "sources": 4,
@@ -23,19 +36,6 @@
       "worship",
       "message",
       "urges"
-    ]
-  },
-  {
-    "label": "Nothing Imminent",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "iran",
-      "trump",
-      "nothing",
-      "imminent",
-      "strikes",
-      "live"
     ]
   },
   {
