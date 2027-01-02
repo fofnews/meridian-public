@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "Mojtaba Khamenei",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "mojtaba",
+      "khamenei",
+      "iran",
+      "supreme",
+      "leader",
+      "war"
+    ]
+  },
+  {
     "label": "Strikes Iran",
     "count": 4,
     "sources": 4,
@@ -65,42 +78,29 @@
     ]
   },
   {
-    "label": "Mojtaba Khamenei",
+    "label": "Mother Bombs",
     "count": 3,
     "sources": 3,
     "keywords": [
-      "mojtaba",
-      "khamenei",
+      "mother",
+      "bombs",
       "iran",
-      "supreme",
-      "leader",
-      "war"
+      "powerful",
+      "weapon",
+      "moab"
     ]
   },
   {
-    "label": "Iran Now",
+    "label": "Iran Launches",
     "count": 4,
     "sources": 2,
     "keywords": [
       "iran",
-      "trump",
-      "now",
-      "free",
-      "press",
-      "did"
-    ]
-  },
-  {
-    "label": "Israeli Strikes",
-    "count": 4,
-    "sources": 2,
-    "keywords": [
-      "israeli",
-      "strikes",
-      "iran",
-      "retaliates",
-      "iranians",
-      "rally"
+      "israel",
+      "newsmax",
+      "launches",
+      "retaliatory",
+      "strikes"
     ]
   }
 ]
