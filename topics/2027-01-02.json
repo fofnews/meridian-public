@@ -1,5 +1,18 @@
 [
   {
+    "label": "Mojtaba Khamenei",
+    "count": 8,
+    "sources": 7,
+    "keywords": [
+      "mojtaba",
+      "khamenei",
+      "iran",
+      "supreme",
+      "leader",
+      "trump"
+    ]
+  },
+  {
     "label": "Chemical Weapons",
     "count": 6,
     "sources": 5,
@@ -13,19 +26,6 @@
     ]
   },
   {
-    "label": "Mojtaba Khamenei",
-    "count": 6,
-    "sources": 5,
-    "keywords": [
-      "mojtaba",
-      "khamenei",
-      "iran",
-      "supreme",
-      "leader",
-      "trump"
-    ]
-  },
-  {
     "label": "Strikes Iran",
     "count": 5,
     "sources": 5,
@@ -36,6 +36,19 @@
       "massive",
       "end",
       "game"
+    ]
+  },
+  {
+    "label": "Press Conference",
+    "count": 5,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "conference",
+      "iran",
+      "strikes",
+      "press",
+      "news"
     ]
   },
   {
@@ -62,19 +75,6 @@
       "resume",
       "happens",
       "next"
-    ]
-  },
-  {
-    "label": "News Conference",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "trump",
-      "conference",
-      "iran",
-      "strikes",
-      "news",
-      "holds"
     ]
   },
   {
