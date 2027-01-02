@@ -864,5 +864,41 @@
     "categories": [],
     "collectRun": "2027-01-02T09:30:00.000Z",
     "collectedAt": "2027-01-02T09:30:03.792Z"
+  },
+  {
+    "title": "Colombia’s president says strike on drug trafficking group kills 31",
+    "description": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+    "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+    "pubDate": "Sat, 02 Jan 2027 09:48:13 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2027-01-02T10:00:00.000Z",
+    "collectedAt": "2027-01-02T10:00:03.877Z"
+  },
+  {
+    "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+    "description": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
+    "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+    "pubDate": "Sat, 02 Jan 2027 09:43:48 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2027-01-02T10:00:00.000Z",
+    "collectedAt": "2027-01-02T10:00:03.877Z"
+  },
+  {
+    "title": "Brighton vs Manchester United LIVE: Premier League",
+    "description": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+    "link": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+    "pubDate": "Sat, 02 Jan 2027 09:32:50 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "sport"
+    ],
+    "collectRun": "2027-01-02T10:00:00.000Z",
+    "collectedAt": "2027-01-02T10:00:03.877Z"
   }
 ]
