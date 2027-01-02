@@ -1,15 +1,15 @@
 [
   {
-    "label": "Mojtaba Khamenei",
-    "count": 8,
-    "sources": 7,
+    "label": "Supreme Leader",
+    "count": 12,
+    "sources": 8,
     "keywords": [
-      "mojtaba",
       "khamenei",
-      "iran",
       "supreme",
       "leader",
-      "trump"
+      "mojtaba",
+      "trump",
+      "iran"
     ]
   },
   {
@@ -91,16 +91,16 @@
     ]
   },
   {
-    "label": "Mother Bombs",
-    "count": 3,
+    "label": "Iran War",
+    "count": 4,
     "sources": 3,
     "keywords": [
-      "mother",
-      "bombs",
+      "waltz",
       "iran",
-      "powerful",
-      "weapon",
-      "moab"
+      "press",
+      "debut",
+      "war",
+      "conference"
     ]
   }
 ]
