@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Israeli Strikes",
+    "count": 4,
+    "sources": 2,
+    "keywords": [
+      "israeli",
+      "strikes",
+      "iran",
+      "retaliates",
+      "iranians",
+      "rally"
+    ]
+  },
+  {
     "label": "Iran Now",
     "count": 3,
     "sources": 2,
@@ -88,19 +101,6 @@
       "free",
       "press",
       "did"
-    ]
-  },
-  {
-    "label": "Retaliatory Attacks",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "attacks",
-      "embassies",
-      "iran",
-      "retaliatory",
-      "iraq",
-      "qatar"
     ]
   }
 ]
