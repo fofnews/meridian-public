@@ -1060,5 +1060,88 @@
     "categories": [],
     "collectRun": "2027-01-02T10:45:00.000Z",
     "collectedAt": "2027-01-02T10:45:01.883Z"
+  },
+  {
+    "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+    "description": "Extreme weather including tornadoes slammed California on New Year's Day, leading officials to cancel the Rose Bowl Game.",
+    "link": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+    "pubDate": "Sat, 02 Jan 2027 05:51:47 -0500",
+    "source": "CBS News",
+    "categories": [],
+    "collectRun": "2027-01-02T11:00:00.000Z",
+    "collectedAt": "2027-01-02T11:00:01.221Z"
+  },
+  {
+    "title": "Among ICE’s New Hires, Dozens With Red Flags, Including Agent in N.Y. Shooting",
+    "description": "A New York Times analysis identified 44 officers with troubling backgrounds. One was Jason Delgado, the agent who shot an immigrant in New York in October.",
+    "link": "https://www.nytimes.com/2027/01/02/us/ice-agent-hiring-problems.html",
+    "pubDate": "Sat, 02 Jan 2027 10:00:50 +0000",
+    "source": "NY Times",
+    "categories": [],
+    "collectRun": "2027-01-02T11:00:00.000Z",
+    "collectedAt": "2027-01-02T11:00:01.221Z"
+  },
+  {
+    "title": "Key Democrats of the New Congress: Chuck Schumer, Elizabeth Warren and More",
+    "description": "Long-serving lawmakers and a few newer faces will lead Democrats’ efforts to push through major policy changes and drive investigations of the Trump administration.",
+    "link": "https://www.nytimes.com/2027/01/02/us/politics/congress-key-democrats.html",
+    "pubDate": "Sat, 02 Jan 2027 10:01:01 +0000",
+    "source": "NY Times",
+    "categories": [
+      "united states politics and government",
+      "democratic party",
+      "house of representatives",
+      "senate"
+    ],
+    "collectRun": "2027-01-02T11:00:00.000Z",
+    "collectedAt": "2027-01-02T11:00:01.221Z"
+  },
+  {
+    "title": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+    "description": "Millions of Trump accounts remain unclaimed, even though they already contain funds.",
+    "link": "https://www.nytimes.com/2027/01/02/us/trump-accounts-parent-politics.html",
+    "pubDate": "Sat, 02 Jan 2027 10:01:20 +0000",
+    "source": "NY Times",
+    "categories": [
+      "one big beautiful bill act (2025)",
+      "trump, donald j",
+      "dell, michael s",
+      "musk, elon",
+      "parenting",
+      "personal finances",
+      "child savings accounts"
+    ],
+    "collectRun": "2027-01-02T11:00:00.000Z",
+    "collectedAt": "2027-01-02T11:00:01.221Z"
+  },
+  {
+    "title": "Denis Villeneuve Says Goodbye to Paul Atreides and Hello to Bond",
+    "description": "The director is “at peace” with the “Dune” trilogy, even if he thinks it isn’t perfect. He admits his heart is still with Arrakis as he heads to 007.",
+    "link": "https://www.nytimes.com/2027/01/02/movies/denis-villeneuves-dune-james-bond.html",
+    "pubDate": "Sat, 02 Jan 2027 10:00:34 +0000",
+    "source": "NY Times",
+    "categories": [
+      "movies",
+      "books and literature",
+      "bond, james (fictional character)",
+      "coleman, zendaya",
+      "chalamet, timothee (1995- )",
+      "villeneuve, denis",
+      "dune (book)",
+      "dune: part three (movie)",
+      "dune (movie)"
+    ],
+    "collectRun": "2027-01-02T11:00:00.000Z",
+    "collectedAt": "2027-01-02T11:00:01.221Z"
+  },
+  {
+    "title": "Middle East conflict could tip world closer to recession, economist warns",
+    "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sat, 02 Jan 2027 10:51:56 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2027-01-02T11:00:00.000Z",
+    "collectedAt": "2027-01-02T11:00:01.221Z"
   }
 ]
