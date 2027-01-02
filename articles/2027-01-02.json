@@ -2391,5 +2391,57 @@
     "categories": [],
     "collectRun": "2027-01-02T14:15:00.000Z",
     "collectedAt": "2027-01-02T14:15:01.557Z"
+  },
+  {
+    "title": "Trump holds news conference after new strikes on Iran",
+    "description": "24/7 coverage of breaking news and live events",
+    "link": "https://abcnews.com/video/41463246/",
+    "pubDate": "Sat, 02 Jan 2027 08:51:21 -0500",
+    "source": "ABC News",
+    "categories": [
+      "live"
+    ],
+    "collectRun": "2027-01-02T14:30:00.000Z",
+    "collectedAt": "2027-01-02T14:30:01.498Z"
+  },
+  {
+    "title": "UK flights to Middle East disrupted as travel warnings issued",
+    "description": "British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.",
+    "link": "https://www.bbc.co.uk/news/articles/cw77715y23r2o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sat, 02 Jan 2027 14:21:03 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2027-01-02T14:30:00.000Z",
+    "collectedAt": "2027-01-02T14:30:01.498Z"
+  },
+  {
+    "title": "John Fetterman vs. Abdul El-Sayed: Iran Strike Reactions Compared",
+    "description": "Fetterman defended Friday's joint United States-Israel operation, while El-Sayed condemned the strikes as illegal.",
+    "link": "https://www.newsweek.com/john-fetterman-vs-abdul-el-sayed-iran-strike-reactions-compared-12913156",
+    "pubDate": "Sat, 02 Jan 2027 09:20:27 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2027-01-02T14:30:00.000Z",
+    "collectedAt": "2027-01-02T14:30:01.498Z"
+  },
+  {
+    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+    "description": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+    "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+    "pubDate": "Sat, 02 Jan 2027 14:15:00 GMT",
+    "source": "Wall Street Journal",
+    "categories": [],
+    "collectRun": "2027-01-02T14:30:00.000Z",
+    "collectedAt": "2027-01-02T14:30:01.498Z"
+  },
+  {
+    "title": "Nick Cannon’s girlfriends Bre Tiesi and Alyssa Scott take aim at each other in messy online feud",
+    "description": "Tiesi and Scott traded digs on social media after the latter flaunted Cannon's tattoo of her.",
+    "link": "https://pagesix.com/2027/01/02/celebrity-news/nick-cannons-girlfriends-bre-tiesi-and-alyssa-scott-feud-on-social-media/",
+    "pubDate": "Sat, 02 Jan 2027 09:21:16 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2027-01-02T14:30:00.000Z",
+    "collectedAt": "2027-01-02T14:30:01.498Z"
   }
 ]
