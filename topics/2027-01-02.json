@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Iran Now",
+    "count": 4,
+    "sources": 2,
+    "keywords": [
+      "iran",
+      "trump",
+      "now",
+      "free",
+      "press",
+      "did"
+    ]
+  },
+  {
     "label": "Israeli Strikes",
     "count": 4,
     "sources": 2,
@@ -88,19 +101,6 @@
       "retaliates",
       "iranians",
       "rally"
-    ]
-  },
-  {
-    "label": "Iran Now",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "iran",
-      "trump",
-      "now",
-      "free",
-      "press",
-      "did"
     ]
   }
 ]
