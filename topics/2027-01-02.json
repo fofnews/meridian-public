@@ -1,5 +1,18 @@
 [
   {
+    "label": "Mother Bombs",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "iran",
+      "mother",
+      "bombs",
+      "time",
+      "newsmax",
+      "trump"
+    ]
+  },
+  {
     "label": "Strikes Iran",
     "count": 3,
     "sources": 3,
@@ -23,19 +36,6 @@
       "free",
       "press",
       "did"
-    ]
-  },
-  {
-    "label": "Mother Bombs",
-    "count": 3,
-    "sources": 2,
-    "keywords": [
-      "iran",
-      "mother",
-      "bombs",
-      "time",
-      "newsmax",
-      "drops"
     ]
   }
 ]
