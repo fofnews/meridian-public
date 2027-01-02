@@ -1,5 +1,18 @@
 [
   {
+    "label": "Strikes Iran",
+    "count": 5,
+    "sources": 5,
+    "keywords": [
+      "trump",
+      "strikes",
+      "iran",
+      "massive",
+      "end",
+      "game"
+    ]
+  },
+  {
     "label": "Mother Bombs",
     "count": 5,
     "sources": 4,
@@ -10,19 +23,6 @@
       "mother",
       "bombs",
       "time"
-    ]
-  },
-  {
-    "label": "Strikes Iran",
-    "count": 4,
-    "sources": 4,
-    "keywords": [
-      "trump",
-      "strikes",
-      "iran",
-      "massive",
-      "end",
-      "imminent"
     ]
   },
   {
