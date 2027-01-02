@@ -9035,5 +9035,98 @@
     "categories": [],
     "collectRun": "2027-01-02T00:30:00.000Z",
     "collectedAt": "2027-01-02T00:30:06.156Z"
+  },
+  {
+    "title": "Explosions reported in Tel Aviv and Jerusalem",
+    "description": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+    "pubDate": "Sat, 02 Jan 2027 00:24:43 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2027-01-02T00:45:00.000Z",
+    "collectedAt": "2027-01-02T00:45:09.436Z"
+  },
+  {
+    "title": "Jeffries, Schumer vow to end ‘reckless’ war after renewed Iran strikes",
+    "description": "The incoming Democratic leaders of the 120th Congress swiftly decried the U.S.’s New Year’s Day attacks on Iran and vowed to use their upcoming legislative majority to curtail these military operations.  Speaker-designate Hakeem Jeffries (D-N.Y.) said the House will vote to advance a war powers resolution to urge the end of these “reckless and costly”…",
+    "link": "https://thehill.com/the-120/6312272-schumer-jeffries-slam-iran-strikes/",
+    "pubDate": "\n\t\tSat, 02 Jan 2027 00:41:18 +0000\t\t",
+    "source": "The Hill",
+    "categories": [
+      "house",
+      "news",
+      "senate",
+      "the 120th congress"
+    ],
+    "collectRun": "2027-01-02T00:45:00.000Z",
+    "collectedAt": "2027-01-02T00:45:09.436Z"
+  },
+  {
+    "title": "BYU came to Atlanta chasing a miracle — Georgia made sure the fairytale ended, and now awaits its next victim",
+    "description": "The Georgia Bulldogs overcame turnovers and a Gunner Stockton interception to smother BYU in Atlanta, with Kirby Smart's team now eyeing a Miami semifinal.",
+    "link": "https://www.foxnews.com/outkick-sports/byu-came-atlanta-chasing-miracle-georgia-made-sure-fairytale-ended-now-awaits-next-victim",
+    "pubDate": "Fri, 01 Jan 2027 19:38:43 -0500",
+    "source": "Fox News",
+    "categories": [
+      "59fbfa8d-9ea8-5c91-8903-6b0cf4684dfa",
+      "fnc",
+      "fox news",
+      "fox-news/outkick/outkick-sports",
+      "fox-news/sports/ncaa-fb",
+      "fox-news/sports/ncaa/georgia-bulldogs",
+      "fox-news/sports/ncaa/byu-cougars",
+      "fox-news/us/us-regions/southeast/georgia",
+      "fox-news/sports/ncaa/college-football-bowl-season",
+      "fox-news/us/atlanta",
+      "fox-news/outkick/betting",
+      "fox-news/outkick-sports",
+      "article"
+    ],
+    "collectRun": "2027-01-02T00:45:00.000Z",
+    "collectedAt": "2027-01-02T00:45:09.436Z"
+  },
+  {
+    "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
+    "description": "Donald Trump's new strikes on Iran sparked fury from Democrats, with Hakeem Jeffries vowing binding legislation to end the war early next week.",
+    "link": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
+    "pubDate": "Fri, 01 Jan 2027 19:23:08 -0500",
+    "source": "Fox News",
+    "categories": [
+      "3da6a32c-3443-55b4-a96e-f82f3258a811",
+      "fnc",
+      "fox news",
+      "fox-news/politics",
+      "fox-news/person/donald-trump",
+      "fox-news/politics/defense/wars/war-with-iran",
+      "fox-news/us/congress",
+      "fox-news/world/conflicts/iran",
+      "fox-news/politics/foreign-policy",
+      "fox-news/politics",
+      "article"
+    ],
+    "collectRun": "2027-01-02T00:45:00.000Z",
+    "collectedAt": "2027-01-02T00:45:09.436Z"
+  },
+  {
+    "title": "Arch Manning shares cold 6-word verdict on brutal Rose Bowl weather",
+    "description": "Arch Manning and the Texas Longhorns were supposed to be playing against Wake Forest in the Rose Bowl College Football Playoff quarterfinal on Friday night. But the Rose Bowl was postponed for the first time in its history because of torrential downpours in Los Angeles, which have caused problems for the Rose Bowl stadium’s natural...",
+    "link": "https://nypost.com/2027/01/01/sports/arch-mannings-weather-advice-before-rose-bowl-postponement/",
+    "pubDate": "Fri, 01 Jan 2027 19:39:20 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2027-01-02T00:45:00.000Z",
+    "collectedAt": "2027-01-02T00:45:09.436Z"
+  },
+  {
+    "title": "Rams lose defensive superstar with season on the line",
+    "description": "The Rams will have to save their season without their most prized offseason acquisition. Star pass rusher Myles Garrett has been ruled out for Sunday’s must-win matchup against the Buccaneers as the Rams cling to their rapidly fading playoff hopes. Rams coach Sean McVay confirmed Friday that Garrett would miss the Week 17 contest after...",
+    "link": "https://nypost.com/2027/01/01/sports/rams-rule-out-myles-garrett-for-must-win-buccaneers-game/",
+    "pubDate": "Fri, 01 Jan 2027 19:35:52 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2027-01-02T00:45:00.000Z",
+    "collectedAt": "2027-01-02T00:45:09.436Z"
   }
 ]
