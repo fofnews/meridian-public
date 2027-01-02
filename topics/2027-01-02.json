@@ -13,6 +13,19 @@
     ]
   },
   {
+    "label": "Middle East",
+    "count": 4,
+    "sources": 3,
+    "keywords": [
+      "iran",
+      "middle",
+      "east",
+      "strikes",
+      "air",
+      "across"
+    ]
+  },
+  {
     "label": "Strikes Iran",
     "count": 3,
     "sources": 3,
@@ -39,6 +52,19 @@
     ]
   },
   {
+    "label": "Strikes Iran",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "israel",
+      "strikes",
+      "iran",
+      "resume",
+      "happens",
+      "next"
+    ]
+  },
+  {
     "label": "Iran Now",
     "count": 3,
     "sources": 2,
@@ -52,16 +78,16 @@
     ]
   },
   {
-    "label": "Middle East",
+    "label": "Retaliatory Attacks",
     "count": 3,
     "sources": 2,
     "keywords": [
+      "attacks",
+      "embassies",
       "iran",
-      "middle",
-      "east",
-      "strikes",
-      "air",
-      "reuters"
+      "retaliatory",
+      "iraq",
+      "qatar"
     ]
   }
 ]
