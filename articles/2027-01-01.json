@@ -10376,5 +10376,57 @@
     "categories": [],
     "collectRun": "2027-01-02T03:30:00.000Z",
     "collectedAt": "2027-01-02T03:30:02.138Z"
+  },
+  {
+    "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sat, 02 Jan 2027 03:28:53 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2027-01-02T03:45:00.000Z",
+    "collectedAt": "2027-01-02T03:45:01.344Z"
+  },
+  {
+    "title": "What we know about US and Israel's latest strikes on Iran",
+    "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sat, 02 Jan 2027 03:30:48 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2027-01-02T03:45:00.000Z",
+    "collectedAt": "2027-01-02T03:45:01.344Z"
+  },
+  {
+    "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+    "description": "Donald Trump says the Iran campaign is \"not finished by a long shot\" as the U.S. drops the MOAB, the \"mother of all bombs,\" in a dramatic escalation.",
+    "link": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+    "pubDate": "Fri, 01 Jan 2027 22:29:27 -0500",
+    "source": "Fox News",
+    "categories": [
+      "dca44913-b947-54d9-b739-b79798a36f7d",
+      "fnc",
+      "fox news",
+      "fox-news/politics/foreign-policy/middle-east",
+      "fox-news/person/donald-trump",
+      "fox-news/politics/defense/wars/war-with-iran",
+      "fox-news/world/conflicts/iran",
+      "fox-news/us/terror/bombings",
+      "fox-news/politics",
+      "fox-news/politics",
+      "article"
+    ],
+    "collectRun": "2027-01-02T03:45:00.000Z",
+    "collectedAt": "2027-01-02T03:45:01.344Z"
+  },
+  {
+    "title": "Wake Forest going to movies to see ‘Avengers: Doomsday’ before rescheduled Rose Bowl",
+    "description": "Wake Forest had to find something else to do on New Year's Day.",
+    "link": "https://nypost.com/2027/01/01/sports/wake-forest-to-see-avengers-doomsday-before-rescheduled-rose-bowl/",
+    "pubDate": "Fri, 01 Jan 2027 22:43:44 -0500",
+    "source": "New York Post",
+    "categories": [],
+    "collectRun": "2027-01-02T03:45:00.000Z",
+    "collectedAt": "2027-01-02T03:45:01.344Z"
   }
 ]
