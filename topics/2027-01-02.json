@@ -1,5 +1,18 @@
 [
   {
+    "label": "Chemical Weapons",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "iran",
+      "trump",
+      "strikes",
+      "chemical",
+      "weapons",
+      "mother"
+    ]
+  },
+  {
     "label": "Strikes Iran",
     "count": 5,
     "sources": 5,
@@ -10,19 +23,6 @@
       "massive",
       "end",
       "game"
-    ]
-  },
-  {
-    "label": "Mother Bombs",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "iran",
-      "trump",
-      "strikes",
-      "mother",
-      "bombs",
-      "time"
     ]
   },
   {
@@ -78,6 +78,19 @@
     ]
   },
   {
+    "label": "Chemical Weapons",
+    "count": 3,
+    "sources": 3,
+    "keywords": [
+      "iran",
+      "chemical",
+      "weapons",
+      "chiefs",
+      "intelligence",
+      "accelerating"
+    ]
+  },
+  {
     "label": "Mother Bombs",
     "count": 3,
     "sources": 3,
@@ -88,19 +101,6 @@
       "powerful",
       "weapon",
       "moab"
-    ]
-  },
-  {
-    "label": "Iran Launches",
-    "count": 4,
-    "sources": 2,
-    "keywords": [
-      "iran",
-      "israel",
-      "newsmax",
-      "launches",
-      "retaliatory",
-      "strikes"
     ]
   }
 ]
