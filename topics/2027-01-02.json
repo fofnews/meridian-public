@@ -37,5 +37,18 @@
       "press",
       "did"
     ]
+  },
+  {
+    "label": "Middle East",
+    "count": 3,
+    "sources": 2,
+    "keywords": [
+      "iran",
+      "middle",
+      "east",
+      "strikes",
+      "air",
+      "reuters"
+    ]
   }
 ]
