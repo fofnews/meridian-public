@@ -39,6 +39,19 @@
     ]
   },
   {
+    "label": "Israel Launched",
+    "count": 6,
+    "sources": 5,
+    "keywords": [
+      "strikes",
+      "iran",
+      "israel",
+      "trump",
+      "launched",
+      "against"
+    ]
+  },
+  {
     "label": "Louie Rez",
     "count": 5,
     "sources": 5,
@@ -88,19 +101,6 @@
       "worship",
       "leo",
       "message"
-    ]
-  },
-  {
-    "label": "Strikes Iran",
-    "count": 5,
-    "sources": 4,
-    "keywords": [
-      "strikes",
-      "iran",
-      "israel",
-      "trump",
-      "newsmax",
-      "launched"
     ]
   }
 ]
