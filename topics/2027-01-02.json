@@ -1,5 +1,31 @@
 [
   {
+    "label": "Strikes Iran",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "strikes",
+      "iran",
+      "massive",
+      "end",
+      "imminent"
+    ]
+  },
+  {
+    "label": "Strikes Iran",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "israel",
+      "strikes",
+      "iran",
+      "resume",
+      "happens",
+      "next"
+    ]
+  },
+  {
     "label": "Mother Bombs",
     "count": 4,
     "sources": 3,
@@ -26,19 +52,6 @@
     ]
   },
   {
-    "label": "Strikes Iran",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "strikes",
-      "iran",
-      "end",
-      "imminent",
-      "tehran"
-    ]
-  },
-  {
     "label": "Mojtaba Khamenei",
     "count": 3,
     "sources": 3,
@@ -49,19 +62,6 @@
       "supreme",
       "leader",
       "war"
-    ]
-  },
-  {
-    "label": "Strikes Iran",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "israel",
-      "strikes",
-      "iran",
-      "resume",
-      "happens",
-      "next"
     ]
   },
   {
