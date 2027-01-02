@@ -26,6 +26,19 @@
     ]
   },
   {
+    "label": "News Conference",
+    "count": 4,
+    "sources": 4,
+    "keywords": [
+      "trump",
+      "conference",
+      "iran",
+      "strikes",
+      "news",
+      "holds"
+    ]
+  },
+  {
     "label": "Mother Bombs",
     "count": 4,
     "sources": 3,
@@ -62,19 +75,6 @@
       "supreme",
       "leader",
       "war"
-    ]
-  },
-  {
-    "label": "News Conference",
-    "count": 3,
-    "sources": 3,
-    "keywords": [
-      "trump",
-      "conference",
-      "iran",
-      "news",
-      "holds",
-      "strikes"
     ]
   },
   {
