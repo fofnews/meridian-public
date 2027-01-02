@@ -27,15 +27,15 @@
   },
   {
     "label": "Florida Airport",
-    "count": 6,
+    "count": 7,
     "sources": 6,
     "keywords": [
       "airport",
       "jetblue",
-      "gear",
       "florida",
-      "nose",
-      "plane"
+      "gear",
+      "plane",
+      "lands"
     ]
   },
   {
