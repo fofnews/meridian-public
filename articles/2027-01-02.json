@@ -742,5 +742,41 @@
     "categories": [],
     "collectRun": "2027-01-02T08:45:00.000Z",
     "collectedAt": "2027-01-02T08:45:01.270Z"
+  },
+  {
+    "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+    "description": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+    "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+    "pubDate": "Sat, 02 Jan 2027 08:42:48 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2027-01-02T09:00:00.000Z",
+    "collectedAt": "2027-01-02T09:00:01.357Z"
+  },
+  {
+    "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+    "description": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+    "pubDate": "Sat, 02 Jan 2027 08:37:02 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "show types"
+    ],
+    "collectRun": "2027-01-02T09:00:00.000Z",
+    "collectedAt": "2027-01-02T09:00:01.357Z"
+  },
+  {
+    "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+    "description": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+    "pubDate": "Sat, 02 Jan 2027 08:32:40 +0000",
+    "source": "Al Jazeera",
+    "categories": [
+      "news"
+    ],
+    "collectRun": "2027-01-02T09:00:00.000Z",
+    "collectedAt": "2027-01-02T09:00:01.357Z"
   }
 ]
