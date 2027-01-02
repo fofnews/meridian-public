@@ -1040,5 +1040,25 @@
     ],
     "collectRun": "2027-01-02T10:30:00.000Z",
     "collectedAt": "2027-01-02T10:30:01.794Z"
+  },
+  {
+    "title": "Arrests after 52 dogs stolen from research site",
+    "description": "Police detain seven people after dogs are taken from a company that breeds beagles for testing.",
+    "link": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sat, 02 Jan 2027 10:39:16 GMT",
+    "source": "BBC News",
+    "categories": [],
+    "collectRun": "2027-01-02T10:45:00.000Z",
+    "collectedAt": "2027-01-02T10:45:01.883Z"
+  },
+  {
+    "title": "Map Shows Countries Targeted by Iran After US-Israeli Strikes",
+    "description": "Iranian retaliation has targeted Israel, Saudi Arabia, Qatar, the UAE, and Kuwait.",
+    "link": "https://www.newsweek.com/map-countries-targeted-iran-us-israeli-strikes-12912950",
+    "pubDate": "Sat, 02 Jan 2027 05:30:08 -0500",
+    "source": "Newsweek",
+    "categories": [],
+    "collectRun": "2027-01-02T10:45:00.000Z",
+    "collectedAt": "2027-01-02T10:45:01.883Z"
   }
 ]
